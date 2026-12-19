@@ -12,6 +12,13 @@ Cinderace
 [bg height]
 0.65
 
+[menu offset]
+0
+
+[berries]
+cheri
+[end berries]
+
 [gender]
 mf
 
@@ -43,3 +50,280 @@ anal
 [phases]
 5
 [end mode]
+
+[[Sprites:]]
+
+[spr camp]
+cinderace\Camp.png
+
+[male]
+[spr interact new]
+cinderace\male\spr_new.png
+[spr interact new happy]
+cinderace\male\spr_new_happy.png
+[spr interact new angry]
+cinderace\male\spr_new_angry.png
+[spr interact]
+cinderace\male\spr_neutral.png
+[spr interact x cover]
+cinderace\male\spr_low_x.png
+[spr interact x]
+cinderace\male\spr_neutral_x.png
+[spr interact happy]
+cinderace\male\spr_neutral_happy.png
+[spr interact happy x cover]
+cinderace\male\spr_low_happy_x.png
+[spr interact happy x]
+cinderace\male\spr_neutral_happy_x.png
+[spr interact angry]
+cinderace\male\spr_neutral_angry.png
+[spr showoff]
+cinderace\male\spr_showoff_low.png
+[spr showoff x]
+cinderace\male\spr_showoff_low_x.png
+[spr play 1]
+cinderace\male\spr_intimate.png
+[spr play 2]
+cinderace\male\spr_intimate_2.png
+[spr interact max]
+cinderace\male\spr_high.png
+[spr interact max x]
+cinderace\male\spr_high_x.png
+[spr interact max happy]
+cinderace\male\spr_high_happy.png
+[spr interact max happy x]
+cinderace\male\spr_high_happy_x.png
+[spr interact max angry]
+cinderace\male\spr_high_angry.png
+[spr showoff max]
+cinderace\male\spr_showoff.png
+[spr showoff max x]
+cinderace\male\spr_showoff_x.png
+[spr play max 1]
+cinderace\male\spr_intimate_high.png
+[spr play max 2]
+cinderace\male\spr_intimate_high_2.png
+
+
+[female]
+[spr interact new]
+cinderace\female\spr_new.png
+[spr interact new happy]
+cinderace\female\spr_new_happy.png
+[spr interact new angry]
+cinderace\female\spr_new_angry.png
+[spr interact]
+cinderace\female\spr_neutral.png
+[spr interact x cover]
+cinderace\female\spr_low_x.png
+[spr interact x]
+cinderace\female\spr_neutral_x.png
+[spr interact happy]
+cinderace\female\spr_neutral_happy.png
+[spr interact happy x cover]
+cinderace\female\spr_low_happy_x.png
+[spr interact happy x]
+cinderace\female\spr_neutral_happy_x.png
+[spr interact angry]
+cinderace\female\spr_neutral_angry.png
+[spr showoff]
+cinderace\female\spr_showoff_low.png
+[spr showoff x]
+cinderace\female\spr_showoff_low_x.png
+[spr play 1]
+cinderace\female\spr_intimate.png
+[spr play 2]
+cinderace\female\spr_intimate_2.png
+[spr interact max]
+cinderace\female\spr_high.png
+[spr interact max x]
+cinderace\female\spr_high_x.png
+[spr interact max happy]
+cinderace\female\spr_high_happy.png
+[spr interact max happy x]
+cinderace\female\spr_high_happy_x.png
+[spr interact max angry]
+cinderace\female\spr_high_angry.png
+[spr showoff max]
+cinderace\female\spr_showoff.png
+[spr showoff max x]
+cinderace\female\spr_showoff_x.png
+[spr play max 1]
+cinderace\female\spr_intimate_high.png
+[spr play max 2]
+cinderace\female\spr_intimate_high_2.png
+
+
+[nongendered]
+
+
+[[Localisation:]]
+
+
+[txt chat new]
+I get a ball from my tent and kick it towards NAME. HE_SHE looks down and kicks it back gently from a distance. Playing ball for a bit made us bond a little!
+FAIL I get closer to NAME to let HER_HIM_L get used to my smell, but HE_SHE_L feints kicks at me to back me off!
+[end txt chat new]
+
+[txt chat low]
+I get a ball from my tent and NAME gets excited!\nWe kick the ball back and forth, HE_SHE_L's shockingly good at keeping posession of the ball and aiming HIS_HER_L shots!
+I notice NAME's pants are sagging a bit and I politely pull them back up for HIM_HER_L. HE_SHE blushes and looks a little embarrased about it!
+[end txt chat low]
+
+[txt chat medium]
+I get a ball from my tent and NAME gets excited!\nWe kick the ball back and forth, HE_SHE_L's shockingly good at keeping posession of the ball and aiming HIS_HER_L shots!
+NAME seems hot and sweaty, so I take off my pants and offer to do a pants-less afternoon! HE_SHE flusters, but joins in and enjoys some open nudity with me!
+[end txt chat medium]
+
+[txt chat high]
+I get my phone and put on a soccer match that's currently live, NAME watches is religiously... We chat about what's happening and cheer whenever a goal is made!
+NAME seems hot and sweaty, so I take off my pants and offer to do a pants-less afternoon! HE_SHE flusters, but joins in and enjoys some open nudity with me!
+[end txt chat high]
+
+[txt chat max]
+I get my phone and put on a soccer match that's currently live, NAME watches is religiously... We chat about what's happening and cheer whenever a goal is made!
+NAME seems hot and sweaty, so I take off my pants and offer to do a pants-less afternoon! HE_SHE flusters, but joins in and enjoys some open nudity with me!
+[end txt chat max]
+
+
+[txt examine new]
+The way NAME behaves reminds me of a high school sports jock... I'm gonna need to soften HIM_HER_L up to me if I don't want to get bullied!
+NAME is trying to keep a pebble high with HIS_HER_L feet, HE_SHE_L looks a little bored... Maybe I should go and hang out\nwith HIM_HER_L or something.
+SPECIES used to be rare in the wild, but their numbers spiked due to breeding. I don't mind though, the way their 'pants' can undo makes them VERY attractive to humans...
+[end txt examine new]
+
+[txt examine low]
+I've been playing soccer with NAME a few times now and HE_SHE_L loves having a someone to play with! It's really speeding up bonding with HIM_HER_L.
+NAME is trying to keep a pebble high with HIS_HER_L feet, HE_SHE_L looks a little bored... Maybe I should go and hang out\nwith HIM_HER_L or something.
+SPECIES used to be rare in the wild, but their numbers spiked due to breeding. I don't mind though, the way their 'pants' can undo makes them VERY attractive to humans...
+[end txt examine low]
+
+[txt examine medium]
+NAME has started to really look out for me! HE_SHE's like my team captain, HE_SHE_L often brings food and water to make sure I stay healthy and content. It's incredibly sweet!
+Playing ball with NAME has started to get more and more intense! NAME show affection primarily through play, so I'm pretty sure HE_SHE_L's into me...
+[end txt examine medium]
+
+[txt examine high]
+NAME is always really looking out for me! HE_SHE's like my team captain, HE_SHE_L often brings food and water to make sure I stay healthy and content. It's incredibly sweet!
+I play soccer with NAME pretty often now, but most of the time it just turns into wrestling, laughing and hanging out together. We've become true companions!
+I've really fallen in love with NAME and I'm SO tempted to just rip HIS_HER_L pants off, grab HIS_HER_L hips and fuck HIM_HER_L absolutely senseless...
+[end txt examine high]
+
+[txt examine max]
+NAME is always really looking out for me! HE_SHE's like my team captain, HE_SHE_L often brings food and water to make sure I stay healthy and content. It's incredibly sweet!
+I play soccer with NAME pretty often now, but most of the time it just turns into wrestling, laughing and hanging out together. We've become true companions!
+I've really fallen in love with NAME and I'm SO tempted to just rip HIS_HER_L pants off, grab HIS_HER_L hips and fuck HIM_HER_L absolutely senseless...
+[end txt examine max]
+
+
+[txt pet new]
+NAME tripped during a training session and got HIS_HER_L knee scratched. HE_SHE allows me to treat it with some first aid and lets me pet HIM_HER_L as thanks!
+[end txt pet new]
+
+[txt pet low]
+NAME seems to have some muscle pain in HIS_HER_L legs,\nso I offer to massage them. HE_SHE reluctantly lets me,\nbut then groans in relief and profusely thanks me after!
+[end txt pet low]
+
+[txt pet medium]
+I've come to learn NAME really loves massages, so I lay HIM_HER_L down and apply some skills I learned to give HIM_HER_L a rejuvinating treatment. HE_SHE's absolutely loving it!
+[end txt pet medium]
+
+[txt pet high]
+I lay NAME down on HIS_HER_L belly and get some hot stones to put on HIS_HER_L back... HE_SHE whines in pleasure as I use the hot stones and massaging to treat HIS_HER_L sore muscles!
+[end txt pet high]
+
+[txt pet max]
+I lay NAME down on HIS_HER_L belly and get some hot stones to put on HIS_HER_L back... HE_SHE whines in pleasure as I use the hot stones and massaging to treat HIS_HER_L sore muscles!
+[end txt pet max]
+
+
+[txt showoff low]
+I do a quick workout with NAME and offer to wash HIS_HER_L pants after! HE_SHE acts embarassed as HE_SHE_L takes them off, but seems to secretly enjoy doing so!
+[end txt showoff low]
+
+[txt showoff medium]
+I put my hands on NAME's hips and ask if I can take HIS_HER_L pants off... HE_SHE nods and blushes as I slide it down, after which HE_SHE_L strikes a sexy pose for me!
+[end txt showoff medium]
+
+[txt showoff medium x]
+I put my hands on NAME's hips and ask if I can take HIS_HER_L pants off... HE_SHE nods and blushes as I slide it down, after which HE_SHE_L strikes a sexy pose for me!
+[end txt showoff medium x]
+
+[txt showoff high]
+NAME notices me staring at HIS_HER_L groin area and gives me a taunting look, taking off HIS_HER_L pants and putting HIS_HER_L privates on full display. Man, what an incredible body...
+[end txt showoff high]
+
+[txt showoff max]
+NAME notices me staring at HIS_HER_L groin area and gives me a taunting look, taking off HIS_HER_L pants and putting HIS_HER_L privates on full display. Man, what an incredible body...
+[end txt showoff max]
+
+
+[txt intimate high]
+[male]
+I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.|I lube up my hand with some spit and start jerking HIM_HER_L off, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...|NAME reaches HIS_HER_L limit at around 155 bpm and cums all over my face, after which I jerk off and cum to the sound of HIS_HER_L heartbeat going crazy. That was strangely hot!
+[female]
+I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.|I lube up my hand with some spit and start rubbing HIM_HER_L clit, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...|NAME reaches HIM_HER_L limit at around 155 bpm and squirts all over my face, after which I jerk off and cum to the sound of HIM_HER_L heartbeat going crazy. That was strangely hot!
+[end txt intimate high]
+
+[txt intimate max]
+[nongendered]
+[group]
+3
+NAME always wins when we play soccer with everyone, so I conspire with my other 'Mons and wait out the game. After NAME heads off to change we ambush HIM_HER_L!|Caught with HIM_HER_L pants down in the tent, we coördinate a nice locker room gangbang and dogpile NAME, fucking HIM_HER_L using every available hole, paw and foot!|NAME yells out in pleasure and cums multiple times, while me and the assailants keep fucking and finishing on HIS_HER_L ravaged body. The tent smells like sweat and sex!
+[male]
+I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.|I lube up my hand with some spit and start jerking HIM_HER_L off, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...|NAME reaches HIS_HER_L limit at around 155 bpm and cums all over my face, after which I jerk off and cum to the sound of HIS_HER_L heartbeat going crazy. That was strangely hot!
+[female]
+I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.|I lube up my hand with some spit and start rubbing HIM_HER_L clit, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...|NAME reaches HIM_HER_L limit at around 155 bpm and squirts all over my face, after which I jerk off and cum to the sound of HIM_HER_L heartbeat going crazy. That was strangely hot!
+[end txt intimate max]
+
+[nongendered]
+
+
+[txt scene start high]
+NAME's confidence dampens now that things are getting real, so I help HIM_HER_L undress and calmingly caress HIS_HER_L body. When HE_SHE_L's ready, I kneel HIM_HER_L down...
+[end txt scene start high]
+
+[txt scene start max]
+With the tent closed, NAME seductively strips naked to get me going. HE_SHE_L makes out with me while I grope HIS_HER_L perfect ass, before getting HIM_HER_L on HIS_HER_L knees for me...
+[end txt scene start max]
+
+[txt scene end a high]
+Ah, h-hah... Wow! It's amazing how real of a connection there is when mating humanoid Mons, especially with first times... It's crazy how close they are to humans.
+S-shit, ahh... I am not equipped to describe how it feels to deflower a SPECIES, the companionship of them just... Makes it feel like we've sealed a true bond for life!
+[end txt scene end a high]
+
+[txt scene end a max]
+Huff, hah... S-shit dude, this demon has damn near infinite stamina. I'm gonna have to go to round 2 to satisfy HIM_HER_L, is this why sports jocks were so popular in college?
+[male]
+A-ah, fuck man...... I need a breather after that... NAME's juicy dick and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...
+[female]
+A-ah, fuck man...... I need a breather after that... NAME's tight pussy and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...
+[end txt scene end a max]
+
+[nongendered]
+
+[txt scene end b high]
+NAME and I full-body spoon while we catch our breaths, my semi-hard dick sandwiched in between HIS_HER_L thighs. After some sultry post-sex intimacy, we crawl outside...
+I play with NAME's long bunny ears while we cuddle up and lovingly stare into each other's eyes... It's rare to see HIM_HER_L be this dreamy! We put on our pants and get up.
+[end txt scene end b high]
+
+[txt scene end b max]
+NAME bolsters HIS_HER_L athletic stamina by riding my dick for 2 more rounds, I'm clinically dead by the time HE_SHE_L's done with me! HE_SHE_L drags my sweaty carcass outside...
+[male]
+I'm not yet satisfied and grab NAME's hips, making HIS_HER_L cock bounce while I aggressively fuck and pump another fat load inside HIS_HER_L ass! H-hah, better than humans...
+[female]
+I'm not yet satisfied and grab NAME's hips, making HIM_HER_L tits bounce while I aggressively fuck and pump another fat load inside HIM_HER_L womb! H-hah, better than humans...
+[end txt scene end b max]
+
+[nongendered]
+
+[[Sounds:]]
+
+[cry]
+cinderace\snd_cinderace_default.ogg
+[cry happy]
+cinderace\snd_cinderace_happy.ogg
+[cry x]
+cinderace\snd_cinderace_aroused.ogg
+[cry sad]
+cinderace\snd_cinderace_sad.ogg

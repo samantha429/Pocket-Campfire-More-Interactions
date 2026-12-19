@@ -70,39 +70,6 @@ function scr_generate_text_prompt(_type, _name)
 						array_push(_lines, "I give NAME a sweet piece of fruit to eat. It's a great way to show female 'Mons you're a provider!");
 						array_push(_lines, "I take a piece of my clothing and offer NAME to smell it. HE_SHE does and looks up at me with interest. Females smelling male scents can get them interested!");
 					}
-					
-					// Species Specific
-					switch(_species)
-					{
-						case SPECIES.ALOLANVULPIX:
-							array_push(_lines, "I take some of the snow NAME scattered around and put it on my head. HE_SHE seems amused at my silly attempt to communicate!");
-							array_push(_lines, "FAIL I reach my hand out to let NAME sniff my hand,\nbut HE_SHE huffs an icy gust at it! COLD!");
-						break;
-						case SPECIES.BRAIXEN:
-							array_push(_lines, "I pick up a stick and make some sweeping motions with it. NAME looks puzzled at first, but joins in to mimic me! This trick is a great way to bond with their species.");
-							array_push(_lines, "FAIL I try and reach my hand to NAME so SHE can sniff it, but HE_SHE_L whacks it with HIM_HER_L stick! Ouch, rude!");
-						break;
-						case SPECIES.CINDERACE:
-							array_push(_lines, "I get a ball from my tent and kick it towards NAME. HE_SHE looks down and kicks it back gently from a distance. Playing ball for a bit made us bond a little!");
-							array_push(_lines, "FAIL I get closer to NAME to let HE_HIM_L get used to my smell, but HE_HIM_L feints kicks at me to back me off!");
-						break;
-						case SPECIES.LUCARIO:
-							array_push(_lines, "I see NAME do some yoga poses and I join in. HE_SHE looks at me weird at first, but quickly starts to sync up to my calm aura and grows a bit friendlier!");
-							array_push(_lines, "FAIL I try to sync up with NAME's aura, but apparently a bit too eagerly... HE_SHE sends a shock to tell me to back off!");
-						break;
-						case SPECIES.NICKIT:
-							array_push(_lines, "I get a broom from my tent and start sweeping the campsite, mimicking NAME cleaning HIS_HER_L tracks with HIS_HER_L tail. HE_SHE enjoys the exchange, it's almost like a little dance!");
-							array_push(_lines, "FAIL I reach my hand for NAME to get HIM_HER_L used to my smell. I was too fast and got my face whacked with HIS_HER_L big tail!");
-						break;
-						case SPECIES.VULPIX:
-							array_push(_lines, "I give a spicy berry to NAME, their species loves them. Giving one is a token of appreciation, and it seems to work like a charm! This should definitely help us bond.");
-							array_push(_lines, "FAIL I try to approach NAME with my hand, but HE_SHE_L shoots cinders at it! Ouch, quick! Lukewarm water!");
-						break;
-						case SPECIES.ZOROARK:
-							array_push(_lines, "NAME is occasionally performing illusions of other 'Mons in the forest. In turn I try to mimick HIS_HER_L illusions, which turns into a funny bonding exercise!");
-							array_push(_lines, "FAIL I lower to a crouch and try to get closer to NAME, but HE_SHE_L's not having it and snarls at me!");
-						break;
-					}
 				break;
 				
 				case AFFECTION_LEVEL.LOW:
@@ -137,39 +104,6 @@ function scr_generate_text_prompt(_type, _name)
 						{
 							array_push(_lines, "I help NAME groom and HE_SHE_L tries to groom my hair in return! Despite not being very touchy yet, grooming seems less out-of-bounds.");
 							array_push(_lines, "I put on some music for me and NAME and HE_SHE_L's wobbling along to it! It's curious how females tend to be especially receptive to music.");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I ask NAME for some help with re-freezing my cool box, and HE_SHE_L obliges. HE_SHE looks proud and I've got cool drinks again!");
-								array_push(_lines, "It's especially hot outside today, so I hang out close to NAME to cool off. It works wonderfully, but HE_SHE_L's pouting about personal space!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME is doing a little dance rehearsal and I join in.\nShe giggles and we have a silly little dance session!");
-								array_push(_lines, "I find a stick from the woods and challenge NAME to a swordfight! HE_SHE accepts and proceeds to kick my ass at it... The bruises were worth the fun!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I get a ball from my tent and NAME gets excited!\nWe kick the ball back and forth, HE_SHE_L's shockingly good at keeping posession of the ball and aiming HIS_HER_L shots!");
-								array_push(_lines, "I notice NAME's pants are sagging a bit and I politely pull them back up for HIM_HER_L. HE_SHE blushes and looks a little embarrased about it!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I notice NAME practising some stances and movements.\nI try to join in but it ends in disaster, much to NAME's uproarious amusement!");
-								array_push(_lines, "NAME and I sit down to meditate at the pond together. We share a nice moment of quiet and we can feel our auras meld together for just a moment!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I catch NAME red-handed stealing snacks from my tent again... I decide to be nice and let HIM_HER_L keep it and HE_SHE_L's grateful enough to do a cat-like love headbutt!");
-								array_push(_lines, "NAME and I continue our habit of sweeping the camping grounds together and playfully whip some sand at each other! It's a very fun ritual.");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "I give NAME a ball of red yarn for the occasion a one would show up, HE_SHE_L starts playing with it immediately! They're not really feline, but NAMEes love this stuff.");
-								array_push(_lines, "I ask NAME to help me light up the campfire and HE_SHE_L takes care of it without much effort. HE_SHE gloats proudly, that saves a lot of work!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "NAME is occasionally performing illusions of other 'Mons in the forest. I try to mimick HIS_HER_L illusions as well, which turns into a funny bonding exercise!");
-								array_push(_lines, "NAME and I try to climb a nearby tree for fun, but HE_SHE_L's way better at it than me... I can hear HIM_HER_L snicker from above as I slide back to the ground!");
-								array_push(_lines, "NAME and I play a game of hide and seek, it's much like that prop hunting game I recently saw... Needless to say, I lost this one embarassingly hard.");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -229,40 +163,6 @@ function scr_generate_text_prompt(_type, _name)
 							array_push(_lines, "NAME and I have an extensive grooming session and I use some 'Mon-friendly product to make HIM_HER_L gleam. HE_SHE's incredibly thankful and relaxed now!");
 							array_push(_lines, "I put some music on speaker and NAME seems to really enjoy listening to it! Females just seem to love music, it might have some evolutionary reason.");
 							array_push(_lines, "I swoon over and worship NAME over how gorgeous HE_SHE_L is. HE_SHE smiles and blushes like crazy, putting HIM_HER_L paw on my mouth to stop!");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I ask NAME for some help with re-freezing my cool box, and HE_SHE_L obliges. HE_SHE looks proud and I've got cool drinks again!");
-								array_push(_lines, "I get some snow NAME sneezed up earlier and throw a snowball at HIM_HER_L. HE_SHE looks shocked, but then smirks and proceeds to kick my ass in a snow fight!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME stares at my portable speaker and looks at me with puppy eyes... I turn the thing on, put on a playlist and dance to a few songs with HIM_HER_L! ");
-								array_push(_lines, "I find a stick from the woods and challenge NAME to a swordfight! HE_SHE accepts and proceeds to kick my ass at it... The bruises were worth the fun!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I get a ball from my tent and NAME gets excited!\nWe kick the ball back and forth, HE_SHE_L's shockingly good at keeping posession of the ball and aiming HIS_HER_L shots!");
-								array_push(_lines, "NAME seems hot and sweaty, so I take off my pants and offer to do a pants-less afternoon! HE_SHE flusters, but joins in and enjoys some open nudity with me!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I offer NAME to train together and HE_SHE_L hesitantly agrees! We trade held-back punches and kicks, but it's obvious I don't stand a chance. NAME treats my injuries after!");
-								array_push(_lines, "NAME and I sit down to meditate at the pond together. We share a nice moment of quiet, and we can feel our auras meld intimately! It makes NAME blush profusely...");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I challenge NAME to a game of cops and robbers:\nI let HIM_HER_L keep berries HE_SHE_L steals if HE_SHE_L can get past me untouched! HE_SHE's quite fast and keeps winning though...");
-								array_push(_lines, "NAME and I continue our habit of sweeping the camping grounds together and playfully whip some sand at each other! It's a very fun pastime.");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "I give NAME a ball of red yarn for the occasion a one would show up, HE_SHE_L starts playing with it immediately! They're not really feline, but NAMEes love this stuff.");
-								array_push(_lines, "I get a fantasy book I've been reading from my tent and narrate for NAME while HE_SHE_L lays on my lap. HE_SHE pays close attention at first, but starts nodding off after a while!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "NAME and I try to climb a nearby tree for fun, but HE_SHE_L's way better at it than me... I can hear HIM_HER_L snicker from above as I slide back to the ground!");
-								array_push(_lines, "NAME and I play a game of hide and seek, it's much like that prop hunting game I recently saw... Needless to say,\nI lost this one embarassingly hard.");
-								if(_mon_count > 2)
-									array_push(_lines, "NAME and I help resolve some petty fights and groom other 'Mons together. It's almost as if we're parents, it gives me a strange sense of butterflies in my stomach!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -332,40 +232,6 @@ function scr_generate_text_prompt(_type, _name)
 							
 							if(_mon_count > 2)
 								array_push(_lines, "NAME and I sit back and look at the other 'Mons, sharing which ones we're hot for!. We enjoy a bit of girl talk and feel a real sense of connection!");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I ask NAME if HE_SHE_L wants to build a snowman and HE_SHE_L excitedly blasts snow everywhere! I roll the big parts and NAME does the head... I'd say we did a good job!");
-								array_push(_lines, "I get some snow NAME sneezed up earlier and throw a snowball at HIM_HER_L. HE_SHE looks shocked, but then smirks and proceeds to kick my ass in a snow fight!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME stares at my portable speaker and looks at me with puppy eyes... I turn the thing on, put on a playlist and dance to a few songs with HIM_HER_L! ");
-								array_push(_lines, "I remember I brought this fictional spellbook I borrowed and study it with NAME. We play pretend wizards, but NAME ACTUALLY manages to pulls off a few fire spells!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I get my phone and put on a soccer match that's currently live, NAME watches is religiously... We chat about what's happening and cheer whenever a goal is made!");
-								array_push(_lines, "NAME seems hot and sweaty, so I take off my pants and offer to do a pants-less afternoon! HE_SHE flusters, but joins in and enjoys some open nudity with me!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I offer NAME to train together and HE_SHE_L hesitantly agrees! We trade held-back punches and kicks, but it's obvious I don't stand a chance. NAME treats my injuries after!");
-								array_push(_lines, "NAME and I communicate better physically, so I put on a yoga workout tape on my phone and do a 20 minute session with HIM_HER_L! It's a very relaxing shared experience.");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I challenge NAME to a game of cops and robbers: I let HIM_HER_L keep the berries HE_SHE_L steals if HE_SHE_L can get past me untouched! HE_SHE's quite fast and keeps winning though...");
-								array_push(_lines, "I try to chatter with NAME for a bit, but HE_SHE_L's too energetic! We just end up play-wrestling a bit and I get a few light bite marks out of it. Good fun!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME seems more interested in playing rather than talking, so I get a feather-like string toy from my tent and play with HIM_HER_L! Man, NAMEes really are just fire cats...");
-								array_push(_lines, "I get a fantasy book I've been reading from my tent and narrate for NAME while HE_SHE_L lays on my lap. HE_SHE pays close attention at first, but starts nodding off after a while!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "NAME and I talk about stuff to do and we're feeling a little mischievous. We go to a nearby route and prank some unsuspecting travelers with NAME's illusions!");
-								array_push(_lines, "NAME and I play a game of hide and seek, it's much like that prop hunting game I recently saw... Needless to say, I lost this one embarassingly hard.");
-								if(_mon_count > 2)
-									array_push(_lines, "NAME and I help resolve some petty fights and groom other 'Mons together. It's almost as if we're parents, it gives me a strange sense of butterflies in my stomach!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -439,40 +305,6 @@ function scr_generate_text_prompt(_type, _name)
 							if(_mon_count > 2)
 								array_push(_lines, "NAME and I sit back and look at the other 'Mons, sharing which ones we're hot for!. We enjoy a bit of girl talk and feel a real sense of connection!");
 						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I ask NAME if HE_SHE_L wants to build a snowman and HE_SHE_L excitedly blasts snow everywhere! I roll the big parts and NAME does the head... I'd say we did a good job!");
-								array_push(_lines, "I get some snow NAME sneezed up earlier and throw a snowball at HIM_HER_L. HE_SHE looks shocked, but then smirks and proceeds to kick my ass in a snow fight!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME stares at my portable speaker and looks at me with puppy eyes... I turn the thing on, put on a playlist and dance to a few songs with HIM_HER_L! ");
-								array_push(_lines, "I remember I brought this fictional spellbook I borrowed and study it with NAME. We play pretend wizards, but NAME ACTUALLY manages to pulls off a few fire spells!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I get my phone and put on a soccer match that's currently live, NAME watches is religiously... We chat about what's happening and cheer whenever a goal is made!");
-								array_push(_lines, "NAME seems hot and sweaty, so I take off my pants and offer to do a pants-less afternoon! HE_SHE flusters, but joins in and enjoys some open nudity with me!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I offer NAME to train together and HE_SHE_L hesitantly agrees! We trade held-back punches and kicks, but it's obvious I don't stand a chance. NAME treats my injuries after!");
-								array_push(_lines, "NAME and I communicate better physically, so I put on a yoga workout tape on my phone and do a 20 minute session with HIM_HER_L! It's a very relaxing shared experience.");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I challenge NAME to a game of cops and robbers: I let HIM_HER_L keep the berries HE_SHE_L steals if HE_SHE_L can get past me untouched! HE_SHE's quite fast and keeps winning though...");
-								array_push(_lines, "I try to chatter with NAME for a bit, but HE_SHE_L's too energetic! We just end up play-wrestling a bit and I get a few light bite marks out of it. Good fun!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME seems more interested in playing rather than talking, so I get a feather-like string toy from my tent and play with HIM_HER_L! Man, NAMEes really are just fire cats...");
-								array_push(_lines, "I get a fantasy book I've been reading from my tent and narrate for NAME while HE_SHE_L lays on my lap. HE_SHE pays close attention at first, but starts nodding off after a while!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "NAME and I talk about stuff to do and we're feeling a little mischievous. We go to a nearby route and prank some unsuspecting travelers with NAME's illusions!");
-								array_push(_lines, "NAME and I play a game of hide and seek, it's much like that prop hunting game I recently saw... Needless to say, I lost this one embarassingly hard.");
-								if(_mon_count > 2)
-									array_push(_lines, "NAME and I help resolve some petty fights and groom other 'Mons together. It's almost as if we're parents, it gives me a strange sense of butterflies in my stomach!");
-							break;
-						}
 					}
 					// High Arousal Mode
 					else
@@ -531,49 +363,6 @@ function scr_generate_text_prompt(_type, _name)
 						array_push(_lines, "NAME is showing me a pretty vain attitude... This happens often with females, it's because HE_SHE_L doesn't consider me worthy of HIM_HER_L attention yet.");
 						array_push(_lines, "I can't help but glance at NAME's pussy between HIM_HER_L legs, but HE_SHE_L gives me a VERY angry look when HE_SHE_L catches me staring...");
 					}
-					
-					// Species Specific
-					switch(_species)
-					{
-						case SPECIES.ALOLANVULPIX:
-							array_push(_lines, "Poetically, NAME are know for initially showing a cold demeanor towards humans. This one's no exception...\nHowever, when they warm up they become mates for life!");
-							array_push(_lines, "NAME blows ice cold snow in my face whenever I get too close to HIM_HER_L... Yep, needs more time.");
-							array_push(_lines, "I'm surprised I lured an NAME around these parts. Their cold insides provide an AMAZING experience when you fuck them... Can't wait until HE_SHE_L's ready.");
-						break;
-						case SPECIES.BRAIXEN:
-							array_push(_lines, "I definitely know what people mean with NAME generally having a fiery temper at first... HE_SHE scolds me constantly!");
-							array_push(_lines, "NAME is sitting alone on a treestump, drawing some scribbles in the sand with HIS_HER_L stick. Maybe I should go chat a bit with HIM_HER_L.");
-							array_push(_lines, "NAME are somewhat common around these woods. I've had sex with them before, something about their charismatic energy is so incredibly captivating...");
-						break;
-						case SPECIES.CINDERACE:
-							array_push(_lines, "The way NAME behaves reminds me of a high school sports jock... I'm gonna need to soften HIM_HER_L up to me if I don't want to get bullied!");
-							array_push(_lines, "NAME is trying to keep a pebble high with HIS_HER_L feet, HE_SHE_L looks a little bored... Maybe I should go and hang out\nwith HIM_HER_L or something.");
-							array_push(_lines, "NAME used to be rare in the wild, but their numbers spiked due to breeding. I don't mind though, the way their 'pants' can undo makes them VERY attractive to humans...");
-						break;
-						case SPECIES.LUCARIO:
-							array_push(_lines, "NAME can sense the auras of 'Mons and humans, it's like a less accurate form of telepathy. HE_SHE's giving me the stink eye when dirty thoughts about HIM_HER_L pop up...");
-							array_push(_lines, "NAME is acting quite territorial, which is normal for them. It does mean HE_SHE_L doesn't trust me yet though, I should take it easy with HIM_HER_L and show I'm no threat.");
-							array_push(_lines, "NAME are quite rare, especially in the wild! Such a shame, they make for amazing sexual partners. They can use their aura to share their own pleasure with you!");
-						break;
-						case SPECIES.NICKIT:
-							array_push(_lines, "NAMEs are known for being little thieves, I already caught HIM_HER_L stealing from my tent... It's a sign HE_SHE_L doesn't respect me yet, I should interact with HIM_HER_L more.");
-							array_push(_lines, "NAME is sniffing around the campsite, looking for stuff to store in HIS_HER_L big tail. Maybe by interacting with HIM_HER_L I can distract HIM_HER_L from stealing my stuff...");
-							array_push(_lines, "NAMEs are super common in these woods, but that doesn't make them any less fun! I love having angry sex with them as punishment for stealing my shit...");
-						break;
-						case SPECIES.VULPIX:
-							array_push(_lines, "NAME are known for being vain and skittish in the wild, but they can become very faithful mates if given time. This one? Yeah, definitely still vain.");
-							array_push(_lines, "NAME is spewing cinders at the grass in boredom...\nI should distract HIM_HER_L with some attention before my camp goes up in flames.");
-							array_push(_lines, "NAME are common around here and a personal favourite of mine! Their internal body heat always makes me cum almost instantly, it's like they're MADE to be fucked...");
-						break;
-						case SPECIES.ZOROARK:
-							array_push(_lines, "Wow, a NAME! Never thought I'd find one, they are masters at hiding where they live. They can be dangerous though, I should approach this one with caution.");
-							array_push(_lines, "NAME is trying to untangle some of the clumps that formed in HIS_HER_L hair, but to little avail. Maybe I can earn HIM_HER_L trust by helping out?");
-							if(_gender == GENDERS.F)
-								array_push(_lines, "It's weird seeing a female NAME without HIM_HER_L young.\nLikely means HE_SHE_L's a virgin, which is turning me on...\nI'd gladly help put some kids inside HIM_HER_L!");
-							else
-								array_push(_lines, "It's weird seeing a male NAME without HIS_HER_L mate.\nLikely means HE_SHE_L's a virgin, which is turning me on...\nI'd gladly help HIM_HER_L get HIS_HER_L dick wet!");
-						break;
-					}
 				break;
 				
 				case AFFECTION_LEVEL.LOW:
@@ -607,48 +396,6 @@ function scr_generate_text_prompt(_type, _name)
 							array_push(_lines, "NAME is getting more curious of scent and changed HIM_HER_L attitude significantly. I'm slowly starting to become worthy of HIM_HER_L attention!");
 							array_push(_lines, "Now that HE_SHE_L's not covering up anymore, I can get a way better look at NAME's cute pussy and ass.\nIt's incredibly hypnotizing to watch...");
 							array_push(_lines, "I'm starting to have thoughts about fingering NAME's cute little pussy and have HIM_HER_L orgasm until HIM_HER_L head spins. Need to resist the urge a little longer...");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "NAME has grown to trust me with fixing HIS_HER_L tail fur with a hairbrush. Very good progress!");
-								array_push(_lines, "NAME still blows ice cold snow in my face whenever I get too close to HIM_HER_L... Tough crowd.");
-								array_push(_lines, "I'm surprised I lured an NAME around these parts. Their cold insides provide an AMAZING experience when you fuck them... Can't wait until HE_SHE_L's ready!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME and I occasionaly get together for little dance performances now! We're not on hugging terms yet, but we're bonding rapidly!");
-								array_push(_lines, "NAME is sitting alone on a treestump, drawing some scribbles in the sand with HIS_HER_L stick. Maybe I should go chat a bit with HIM_HER_L.");
-								array_push(_lines, "NAME are somewhat common around these woods. I've had sex with them before, something about their charismatic energy is so incredibly captivating...");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I've been playing soccer with NAME a few times now and HE_SHE_L loves having a someone to play with! It's really speeding up bonding with HIM_HER_L.");
-								array_push(_lines, "NAME is trying to keep a pebble high with HIS_HER_L feet, HE_SHE_L looks a little bored... Maybe I should go and hang out\nwith HIM_HER_L or something.");
-								array_push(_lines, "NAME used to be rare in the wild, but their numbers spiked due to breeding. I don't mind though, the way their 'pants' can undo makes them VERY attractive to humans...");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "NAME can sense the auras of 'Mons and humans, it's like a less accurate form of telepathy. HE_SHE's giving me the stink eye when dirty thoughts about HIM_HER_L pop up...");
-								array_push(_lines, "I've been continuing to meditate so NAME can attune to me, HE_SHE_L's joined in a few times now! I'm no NAME, but I can kind of feel our auras starting to play nice!");
-								array_push(_lines, "NAME are quite rare, especially in the wild! Such a shame, they make for amazing sexual partners. They can use their aura to share their own pleasure with you!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "NAME has started helping out with cleaning up and sweeping around the campsite. Doing chores together is a fun way to bond, and the help is appreciated!");
-								array_push(_lines, "NAME is sniffing around the campsite, looking for stuff to store in HIS_HER_L big tail. Maybe by interacting with HIM_HER_L I can distract HIM_HER_L from stealing my stuff...");
-								array_push(_lines, "NAMEs are super common in these woods, but that doesn't make them any less fun! I love having angry sex with them as punishment for stealing my shit...");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME has recently shown a tendency to sit on my lap when I pull out the comfy blanket. Taking naps together has been a great bonding experience!");
-								array_push(_lines, "NAME is spewing cinders at the grass in boredom...\nI should distract HIM_HER_L with some attention before my camp goes up in flames.");
-								array_push(_lines, "NAME are common around here and a personal favourite of mine! Their internal body heat always makes me cum almost instantly, it's like they're MADE to be fucked...");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "Still can't believe I found a NAME, they are masters at hiding their habitat. They can be dangerous though, I should approach this one with caution.");
-								array_push(_lines, "I didn't expect NAME to get along so well with the other 'Mons, it seems to take a kind of nurturing position towards them, it's very cute!");
-								if(_gender == GENDERS.F)
-									array_push(_lines, "It's weird seeing a female NAME without HIM_HER_L young.\nLikely means HE_SHE_L's a virgin, which is turning me on...\nI'd gladly help put some kids inside HIM_HER_L!");
-								else
-									array_push(_lines, "It's weird seeing a male NAME without HIS_HER_L mate.\nLikely means HE_SHE_L's a virgin, which is turning me on...\nI'd gladly help HIM_HER_L get HIS_HER_L dick wet!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -704,38 +451,6 @@ function scr_generate_text_prompt(_type, _name)
 							array_push(_lines, "NAME definitely deems me worthy of HIM_HER_L attention now, HE_SHE_L's asking for it constantly. HE_SHE's such a sweet girl!");
 							array_push(_lines, "I get an unobstructed view of NAME's pussy and ass by default now, it's getting incredibly hard to ignore...\nMaybe I can try stuff once HE_SHE_L's aroused enough!");
 						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "NAME has become quite affectionate towards me! It's a rare feat for their kind to bond with humans, they usually live in secluded mountain areas.");
-								array_push(_lines, "NAME is displaying signs of seeing me as a potential mate, you can tell from their posture and the way they start swaying their big white tails when they walk!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME has become very prolific at hugging me and dragging me off to show things! It's incredibly cute.");
-								array_push(_lines, "It's becoming increasingly obvious that NAME has a crush on me! HIM_HER species shows signs of attraction very similarly to humans, but with more energy and excitement.");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "NAME has started to really look out for me! HE_SHE's like my team captain, HE_SHE_L often brings food and water to make sure I stay healthy and content. It's incredibly sweet!");
-								array_push(_lines, "Playing ball with NAME has started to get more and more intense! NAME show affection primarily through play, so I'm pretty sure HE_SHE_L's into me...");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "Me and NAME have started to form a really strong bond, it feels like such an honor for a NAME to respect you like this! Lucarios are known for being quite judgemental.");
-								array_push(_lines, "Meditation sessions have become a frequent pastime for me and NAME. I imagine jamming with a band gives a similar non-verbal sensation, it's a very special feeling!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "NAME has actually made me look forward to sweeping and cleaning up the campsite! The way HE_SHE_L helps out with chores is so cute, I could watch it for hours...");
-								array_push(_lines, "NAME has started to bring me little gifts from the forest!\nI always fear they haven't been obtained ethically, but this behavior is a pretty clear sign a NAME really likes you!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME has started to sneak into my tent at night to lay together with me on my comfy bed! HE_SHE's just like a cat, and HE_SHE_L's so warm... I absolutely love it.");
-								array_push(_lines, "NAME has started to help out with maintaining the campfire more often. NAMEes are normally pretty lazy,\nso HIM_HER_L putting in the effort like that is a sign of respect!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "NAME has started to act kind of like a parent to me and the other 'Mons! HE_SHE grooms us, snarls to stop fights and helps me do the cooking. Such a misunderstood species!");
-								array_push(_lines, "I've gotten to the point where I'm allowed to take naps on NAME's hair! It's so incredibly soft and comforting, it makes me feel like a sleepy little Zorua...");
-							break;
-						}
 					}
 					// High Arousal Mode
 					else
@@ -788,45 +503,6 @@ function scr_generate_text_prompt(_type, _name)
 						{
 							array_push(_lines, "NAME has really turned from a cold vain female into a cuddle bug! We groom and cuddle with each other often, it really feels like I'm HIM_HER_L mate!");
 							array_push(_lines, "Ever since getting intimate with NAME I can't stop staring at HIM_HER_L pussy and rear... I've had a taste of them already, but I keep wanting more!");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I can't believe how reluctant and vain NAME used to be when I see HIM_HER_L now... It's such a rewarding transformation to see!");
-								array_push(_lines, "It's now pretty obvious NAME has accepted me as HIS_HER_L mate, which is a huge deal for HIS_HER_L species! I feel incredibly honored, rest assured we'll be mates for life!");
-								array_push(_lines, "I've really fallen in love with NAME and can't wait to have some fun with HIM_HER_L... The cold tingling sensation of fucking one is so incredibly nice!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME is constantly excited to do things with me and lights up whever I'm near. I think HE_SHE_L's my biggest fan, it's incredibly flattering!");
-								array_push(_lines, "I'm absolutely positively sure NAME is into me now, HE_SHE_L's asking for my attention constantly and holds my hand whenever HE_SHE_L can!");
-								array_push(_lines, "I've really fallen in love with NAME's bubbly personality and I'm melting at the thought of slamming my fat dick inside such a charismatic sweetheart...");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "NAME is always really looking out for me! HE_SHE's like my team captain, HE_SHE_L often brings food and water to make sure I stay healthy and content. It's incredibly sweet!");
-								array_push(_lines, "I play soccer with NAME pretty often now, but most of the time it just turns into wrestling, laughing and hanging out together. We've become true companions!");
-								array_push(_lines, "I've really fallen in love with NAME and I'm SO tempted to just rip HIS_HER_L pants off, grab HIS_HER_L hips and fuck HIM_HER_L absolutely senseless...");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I can feel a strange warm feeling come over me when NAME comes up to me... I think that's HIS_HER_L way of saying HE_SHE_L loves me using telepathy!");
-								array_push(_lines, "I've become so in tune with NAME, I actually feel like we can communicate non-verbally now! I don't really hear anything, but can understand NAME's thoughts somehow.");
-								array_push(_lines, "I've really fallen in love with NAME, I get butterflies in my stomach thinking about feeling each other's auras while I make love to HIM_HER_L... It's such an intimate experience!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "NAME is definitely the most mischievous of the 'Mons I've had at my camp so far, but I can never stay mad at a face like that...");
-								array_push(_lines, "One time, NAME left for a few hours and returned with a wedding ring of all things... I don't want to know where or how HE_SHE_L got it, but the gesture is clear!");
-								array_push(_lines, "I've really fallen in love with NAME, the little troublemaker has poëtically stolen my heart... Though I can't wait to 'punish' HIM_HER_L for all the OTHER stuff HE_SHE_L's stolen!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME no longer has to sneak into my tent anymore, it's now normal for HIM_HER_L to sleep against my naked body during the night or naps. It's so incredibly cute and pleasant!");
-								array_push(_lines, "I'm pretty sure I've fully earned NAME's respect, which is no small feat considering HIM_HER_L species' usually vain temper!");
-								array_push(_lines, "I've really fallen in love with NAME, I feel like I can't sleep without HIS_HER_L soft warm body anymore! That, and I'm REALLY excited to stick my dick in it as well...");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I've gotten to the point where I'm allowed to sleep on NAME's hair during the night! It's so incredibly soft and comforting, it makes me feel like a sleepy little Zorua...");
-								array_push(_lines, "NAME and I have basically become the unofficial parents of all 'Mons at the camp, it makes me feel so attracted to HIM_HER_L... It's a very fulfilling feeling!");
-								array_push(_lines, "I've really fallen in love with NAME, HIS_HER_L parental nature and loving personality awaken a feeling inside me... I can't wait to take HIS_HER_L virginity, I'd have kids with HIM_HER_L if I could...");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -881,45 +557,6 @@ function scr_generate_text_prompt(_type, _name)
 							array_push(_lines, "NAME has really turned from a cold vain female into a cuddle bug! We groom and cuddle with each other often, it really feels like I'm HIM_HER_L mate!");
 							array_push(_lines, "Ever since mating with NAME I can't stop staring at HIM_HER_L pussy and rear... I've had a taste of them already, but I keep wanting more!");
 						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I can't believe how reluctant and vain NAME used to be when I see HIM_HER_L now... It's such a rewarding transformation to see!");
-								array_push(_lines, "It's now pretty obvious NAME has accepted me as HIS_HER_L mate, which is a huge deal for HIS_HER_L species! I feel incredibly honored, rest assured we'll be mates for life!");
-								array_push(_lines, "I've really fallen in love with NAME and can't wait to have some fun with HIM_HER_L... The cold tingling sensation of fucking one is so incredibly nice!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "NAME is constantly excited to do things with me and lights up whever I'm near. I think HE_SHE_L's my biggest fan, it's incredibly flattering!");
-								array_push(_lines, "I'm absolutely positively sure NAME is into me now, HE_SHE_L's asking for my attention constantly and holds my hand whenever HE_SHE_L can!");
-								array_push(_lines, "I've really fallen in love with NAME's bubbly personality and I'm melting at the thought of slamming my fat dick inside such a charismatic sweetheart...");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "NAME is always really looking out for me! HE_SHE's like my team captain, HE_SHE_L often brings food and water to make sure I stay healthy and content. It's incredibly sweet!");
-								array_push(_lines, "I play soccer with NAME pretty often now, but most of the time it just turns into wrestling, laughing and hanging out together. We've become true companions!");
-								array_push(_lines, "I've really fallen in love with NAME and I'm SO tempted to just rip HIS_HER_L pants off, grab HIS_HER_L hips and fuck HIM_HER_L absolutely senseless...");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I can feel a strange warm feeling come over me when NAME comes up to me... I think that's HIS_HER_L way of saying HE_SHE_L loves me using telepathy!");
-								array_push(_lines, "I've become so in tune with NAME, I actually feel like we can communicate non-verbally now! I don't really hear anything, but can understand NAME's thoughts somehow.");
-								array_push(_lines, "I've really fallen in love with NAME, I get butterflies in my stomach thinking about feeling each other's auras while I make love to HIM_HER_L... It's such an intimate experience!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "NAME is definitely the most mischievous of the 'Mons I've had at my camp so far, but I can never stay mad at a face like that...");
-								array_push(_lines, "One time, NAME left for a few hours and returned with a wedding ring of all things... I don't want to know where or how HE_SHE_L got it, but the gesture is clear!");
-								array_push(_lines, "I've really fallen in love with NAME, the little troublemaker has poëtically stolen my heart... Though I can't wait to 'punish' HIM_HER_L for all the OTHER stuff HE_SHE_L's stolen!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME no longer has to sneak into my tent anymore, it's now normal for HIM_HER_L to sleep against my naked body during the night or naps. It's so incredibly cute and pleasant!");
-								array_push(_lines, "I'm pretty sure I've fully earned NAME's respect, which is no small feat considering HIM_HER_L species' usually vain temper!");
-								array_push(_lines, "I've really fallen in love with NAME, I feel like I can't sleep without HIS_HER_L soft warm body anymore! That, and I'm REALLY excited to stick my dick in it as well...");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I've gotten to the point where I'm allowed to sleep on NAME's hair during the night! It's so incredibly soft and comforting, it makes me feel like a sleepy little Zorua...");
-								array_push(_lines, "NAME and I have basically become the unofficial parents of all 'Mons at the camp, it makes me feel so attracted to HIM_HER_L... It's a very fulfilling feeling!");
-								array_push(_lines, "I've really fallen in love with NAME, HIS_HER_L parental nature and loving personality awaken a feeling inside me... I can't wait to take HIS_HER_L virginity, I'd have kids with HIM_HER_L if I could...");
-							break;
-						}
 					}
 					// High Arousal Mode
 					else
@@ -961,31 +598,6 @@ function scr_generate_text_prompt(_type, _name)
 					array_push(_lines, "FAIL NAME is facing away as I try to pet HIM_HER_L... HE_SHE_L instantly jumps up and scolds me for trying!");
 					array_push(_lines, "FAIL NAME frowns at me as soon as I raise my hand, letting me know HE_SHE_L's NOT in the mood. Okay, noted.");
 					
-					// Species Specific
-					switch(_species)
-					{
-						case SPECIES.ALOLANVULPIX:
-							array_push(_lines, "NAME seems a bit wobbly and overheated... I get an ice pack and cooled water bottle for HIM_HER_L, HE_SHE_L's so thankful HE_SHE_L lets me pet HIM_HER_L all over!");
-						break;
-						case SPECIES.BRAIXEN:
-							array_push(_lines, "NAME dropped HIS_HER_L stick, so I walk up to HIM_HER_L to return it. I put it back in HIS_HER_L tail and give HIM_HER_L a head pat. HE_SHE looks both embarassed and grateful!");
-						break;
-						case SPECIES.CINDERACE:
-							array_push(_lines, "NAME tripped during a training session and got HIS_HER_L knee scratched. HE_SHE allows me to treat it with some first aid and lets me pet HIM_HER_L as thanks!");
-						break;
-						case SPECIES.LUCARIO:
-							array_push(_lines, "I try some meditation to calm my aura for NAME and it seems to work. HE_SHE carefully comes to inspect me and lets me briefly scritch HIS_HER_L head!");
-						break;
-						case SPECIES.NICKIT:
-							array_push(_lines, "NAME has a piece of garbage stuck in HIS_HER_L tail and I offer to help. HE_SHE's very wary, but lets me remove it and gently pet HIS_HER_L tail. Seems like HE_SHE_L's starting to trust me!");
-						break;
-						case SPECIES.VULPIX:
-							array_push(_lines, "NAME's fur has been rough and tangled since HE_SHE_L came to the camp! HE_SHE lets me carefully fix it up with a comb... Rare for a NAME to be this trusting right away!");
-						break;
-						case SPECIES.ZOROARK:
-							array_push(_lines, "NAME got HIS_HER_L hair all tangled up, so I get a comb.\nHE_SHE seems to understand my intention and reluctantly lets me fix it, not really petting but still great for bonding!");
-						break;
-					}
 				break;
 				
 				case AFFECTION_LEVEL.LOW:
@@ -1008,31 +620,6 @@ function scr_generate_text_prompt(_type, _name)
 						else 
 						{
 							array_push(_lines, "I get on my knees and rub NAME's face with two hands, calling HIM_HER_L pretty and a good girl. HE_SHE's enjoying it and beaming with pride!");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I notice NAME's tail fur got all tangly and messy.\nI gently pretty HIM_HER_L up again with a hairbrush while I pet HIM_HER_L, it's a pretty intimate and therapeutic experience!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "I gently stroke NAME's long ears and ruffle HIS_HER_L white cheek fur, HE_SHE_L's trying hard to not show HE_SHE_L's loving it!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "NAME seems to have some muscle pain in HIS_HER_L legs,\nso I offer to massage them. HE_SHE reluctantly lets me,\nbut then groans in relief and profusely thanks me after!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I pet NAME and then gently reach for HIS_HER_L hands, holding them in mine. I stare into HIS_HER_L eyes and try to connect to HIM_HER_L, it's very intimate... NAME blushes and turns away!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I gesture NAME to hold up a paw and HE_SHE_L does as instructed, I grab it and massage it gently... NAME's seems to be enjoying it, it's so nice and soft!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "I put a super comfortable blanket from my tent on my lap and coax NAME to sit on it. HE_SHE can't resist how comfy it looks and lets me pet HIM_HER_L as HE_SHE_L takes a nap on it!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "NAME got HIS_HER_L hair all tangled up again, so I sit down to fix it for HIM_HER_L with a hairbrush. It's a pretty intimate bonding activity, HE_SHE_L's definitely enjoying it!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -1076,32 +663,6 @@ function scr_generate_text_prompt(_type, _name)
 						else 
 						{
 							array_push(_lines, "I run my hands through NAME's soft fur and compliment HIM_HER_L on being incredibly beautiful... HE_SHE flushes up like crazy and lets me pet HIM_HER_L anywhere!");
-						}
-						
-						// Species Specific
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "NAME hops around happily at the sight of HIS_HER_L favourite brush and lets me give HIM_HER_L a thorough petting and grooming session! I always love doing this with HIM_HER_L.");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "I sit NAME down and get on my knees, after which I pretty up HIS_HER_L ear tufts and skirt. When done, HE_SHE_L gets up and does a supermodel pose... Cute!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I've come to learn NAME really loves massages, so I lay HIM_HER_L down and apply some skills I learned to give HIM_HER_L a rejuvinating treatment. HE_SHE's absolutely loving it!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I rub NAME's cheeks and we rest our heads against each other... I let our auras meld and kiss HIM_HER_L on the forehead. It makes HIM_HER_L blush profusely!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I gesture NAME to hold up HIS_HER_L paw and HE_SHE_L does as instructed. I grab it and massage it gently, as well as kissing it a few times... HE_SHE seems to REALLY like it!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME sleepily walks up to me and takes a lovely nap on my lap, while I run my hand over HIS_HER_L soft warm body!\nFire types really are the best cuddle partners...");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I run my hands through NAME's hair and HE_SHE_L caresses mine back in return. Compared to the other 'Mons, this one's very two-sided in terms of petting sessions!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -1149,31 +710,6 @@ function scr_generate_text_prompt(_type, _name)
 						else 
 						{
 							array_push(_lines, "I romantically hold NAME's paw as I caress HIM_HER_L face, telling HIM_HER_L HE_SHE_L's the most beautiful NAME I've ever seen... HE_SHE's absolutely smitten by it!");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I lay NAME down, run my hands through HIS_HER_L tuft and use HIS_HER_L favourite brush to put HIM_HER_L in a zen-like state. HE_SHE cuddles and licks me as thanks afterwards!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "I get some fur product made for fire 'Mons from my tent and massage it into NAME's soft yellow fur... When done, HE_SHE_L inspects it and beams over how pretty it looks!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I lay cinderace down on HIS_HER_L belly and get some hot stones to put on HIS_HER_L back... HE_SHE whines in pleasure as I use the hot stones and massaging to treat HIS_HER_L sore muscles!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I sit down next to the campfire and put NAME on my lap, facing me. We rest our heads against each other while I intimately caress HIM_HER_L all over... This is how love feels!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "NAME's paws looks kinda dirty and sore, so I get a warm sponge bath and give HIM_HER_L a relaxing manicure. HE_SHE's absolutely loving it and almost flops over a few times!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME smiles and hops onto my lap, laying on HIS_HER_L back to ask for tummy scratchies. I run my hands over HIS_HER_L warm body as HE_SHE_L falls soundly asleep against my body!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I reach to pet NAME, but HE_SHE_L stops me and sits me down in front of HIM_HER_L. HE_SHE begins to groom and caress me instead, making me briefly fall asleep laying in HIS_HER_L arms!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -1223,31 +759,6 @@ function scr_generate_text_prompt(_type, _name)
 						else 
 						{
 							array_push(_lines, "I romantically hold NAME's paw as I caress HIM_HER_L face, telling HIM_HER_L HE_SHE_L's the most beautiful NAME I've ever seen... HE_SHE's absolutely smitten by it!");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I lay NAME down, run my hands through HIS_HER_L tuft and use HIS_HER_L favourite brush to put HIM_HER_L in a zen-like state. HE_SHE cuddles and licks me as thanks afterwards!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "I get some fur product made for fire 'Mons from my tent and massage it into NAME's soft yellow fur... When done, HE_SHE_L inspects it and beams over how pretty it looks!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I lay cinderace down on HIS_HER_L belly and get some hot stones to put on HIS_HER_L back... HE_SHE whines in pleasure as I use the hot stones and massaging to treat HIS_HER_L sore muscles!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I sit down next to the campfire and put NAME on my lap, facing me. We rest our heads against each other while I intimately caress HIM_HER_L all over... This is how love feels!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "NAME's paws looks kinda dirty and sore, so I get a warm sponge bath and give HIM_HER_L a relaxing manicure. HE_SHE's absolutely loving it and almost flops over a few times!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "NAME smiles and hops onto my lap, laying on HIS_HER_L back to ask for tummy scratchies. I run my hands over HIS_HER_L warm body as HE_SHE_L falls soundly asleep against my body!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I reach to pet NAME, but HE_SHE_L stops me and sits me down in front of HIM_HER_L. HE_SHE begins to groom and caress me instead, making me briefly fall asleep laying in HIS_HER_L arms!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -1303,31 +814,6 @@ function scr_generate_text_prompt(_type, _name)
 						{
 							array_push(_lines, "I can't help but stare at NAME's cute pussy, so I beg HIM_HER_L to show it to me. HE_SHE rolls HIS_HER_L eyes and sighs before giving me a good look at HIM_HER_L womanhood!");
 						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I compliment NAME on HIS_HER_L beautiful snow white coat and plead HIM_HER_L to show HIS_HER_L backside. HE_SHE looks embarassed, but shows me HIS_HER_L cute white vulpine rear!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "I pretty up NAME's fur skirt and tell HIS_HER_L it looks beautiful, after which I ask if I can see under it. HE_SHE blushes and hesitates, but gives me a naughty peek! ");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I do a quick workout with NAME and offer to wash HIS_HER_L pants after! HE_SHE acts embarassed as HE_SHE_L takes them off, but seems to secretly enjoy doing so!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I get the mood steamy by sharing indecent feelings with NAME through aura, as well as asking to see HIS_HER_L body.\nHIS_HER poise breaks and HE_SHE_L shows me all HIM_HER_L private parts!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I show NAME an item HE_SHE_L stole from me recently, and ask to show me HIM_HER_L rear as compensation. With a guilty look and a blush on HIS_HER_L face HE_SHE_L attones for HIS_HER_L crimes!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "I compliment NAME on HIS_HER_L beautiful soft coat and plead HIM_HER_L to show HIS_HER_L backside too. HE_SHE looks embarassed,\nbut shows me HIS_HER_L cute little vulpine rear!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I tell NAME HE_SHE_L's breathtakingly beautiful, I can tell from HIS_HER_L reaction that HE_SHE_L's never had a mate before!\nI ask for a peek and HE_SHE_L's too flustered to protest...");
-							break;
-						}
 					}
 					// High Arousal Mode
 					else
@@ -1368,35 +854,6 @@ function scr_generate_text_prompt(_type, _name)
 						{
 							array_push(_lines, "Oogling at NAME's hips and rear has me hypnotized and HE_SHE_L's picked up on it... HE_SHE giggles and smiles before giving me an even better look!");
 						}
-						
-						// Species Specific
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I tell NAME HIS_HER_L perfect snow white body makes my knees weak and beg HIM_HER_L to show HIM_HER_Lself off for me...\nHE_SHE smirks in pride and tauntingly showcases HIS_HER_L body!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "I ask NAME if HE_SHE_L can do a more 'grown up' dance for me and HE_SHE_L giggles at the request! HE_SHE sways HIS_HER_L hips and gives me some very arousing dance moves...");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I put my hands on NAME's hips and ask if I can take HIS_HER_L pants off... HE_SHE nods and blushes as I slide it down, after which HE_SHE_L strikes a sexy pose for me!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I gaze into NAME's eyes and communicate my desire to see HIS_HER_L sexy trained body through aura. HE_SHE finds it incredibly intimate and obliges... What a sight!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I gently start lifting NAME's tail and ask HIM_HER_L if I can have a look under it. HE_SHE bashfully nods and after raising it fully HE_SHE_L shows it off for me!");
-							break;
-							case SPECIES.VULPIX:
-								if(_gender == GENDERS.M) 
-									array_push(_lines, "I ask NAME if HE_SHE_L can be a good boy for me and show off HIS_HER_L cute little body. Being called a good boy makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!");
-								else
-									array_push(_lines, "I ask NAME if HE_SHE_L can be a good girl for me and show off HIM_HER_L cute little body. Being called a good girl makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I plead NAME to show off HIS_HER_L incredible beauty for me... HE_SHE smiles warmly and surprises me with incredible posing and seduction skills, it makes me hard instantly...");
-							break;
-						}
 					}
 					// High Arousal Mode
 					else
@@ -1414,34 +871,6 @@ function scr_generate_text_prompt(_type, _name)
 						else 
 						{
 							array_push(_lines, "I kneel and worship NAME's soaking pussy a little before asking if HE_SHE_L can show it off for me. HE_SHE's too prideful to say no and puts it on full display!");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I tell NAME HIS_HER_L perfect snow white body makes my knees weak and beg HIM_HER_L to show HIM_HER_Lself off for me...\nHE_SHE smirks in pride and tauntingly showcases HIS_HER_L body!");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "I ask NAME if HE_SHE_L can do a more 'grown up' dance for me and HE_SHE_L giggles at the request! HE_SHE sways HIS_HER_L hips and gives me some very arousing dance moves...");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "I put my hands on NAME's hips and ask if I can take HIS_HER_L pants off... HE_SHE nods and blushes as I slide it down, after which HE_SHE_L strikes a sexy pose for me!");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "I gaze into NAME's eyes and communicate my desire to see HIS_HER_L sexy trained body through aura. HE_SHE finds it incredibly intimate and obliges... What a sight!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I gently start lifting NAME's tail and ask HIM_HER_L if I can have a look under it. HE_SHE bashfully nods and after raising it fully HE_SHE_L shows it off for me!");
-							break;
-							case SPECIES.VULPIX:
-								if(_gender == GENDERS.M) 
-									array_push(_lines, "I ask NAME if HE_SHE_L can be a good boy for me and show off HIS_HER_L cute little body. Being called a good boy makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!");
-								else
-									array_push(_lines, "I ask NAME if HE_SHE_L can be a good girl for me and show off HIM_HER_L cute little body. Being called a good girl makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "I plead NAME to show off HIS_HER_L incredible beauty for me... HE_SHE smiles warmly and surprises me with incredible posing and seduction skills, it makes me hard instantly...");
-							break;
 						}
 					}
 				break;
@@ -1466,31 +895,6 @@ function scr_generate_text_prompt(_type, _name)
 						else 
 						{
 							array_push(_lines, "I'm hungry for some slit and ass eyecandy, so I ask NAME to help me out. HE_SHE chuckles, poses and sways HIM_HER_L hips to taunt me... I'm hypnotized.");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I'm so incredibly hot for how beautiful NAME's slender white body is, so I plead HIM_HER_L to show it off! HE_SHE poses and I run my hand along HIS_HER_L beautiful body...");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "Since NAME loves to dance, I ask if HE_SHE_L knows how to lap dance as well... HE_SHE gives a naughty look and sits me down, before giving me the performance of a lifetime!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "NAME notices me staring at HIS_HER_L groin area and gives me a taunting look, taking off HIS_HER_L pants and putting HIS_HER_L privates on full display. Man, what an incredible body...");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "NAME reads my mind before I can even ask, shusing me with HIS_HER_L paw and giving me an incredibly sensual showcase of HIS_HER_L body... I'm left speechless!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I remind NAME of something mischievous HE_SHE_L did recently and say I'll clean the record if HE_SHE_L lets me check HIM_HER_L out... HE_SHE giggles, poses and lets me get up close to admire HIM_HER_L!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "I stroke NAME's hips and ask if I can get a closer look at HIS_HER_L body... HE_SHE blushes, nods and poses, letting me get my face real close to HIS_HER_L heat-radiating body!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "In reponse to me asking NAME to show HIS_HER_L sexy body, HE_SHE_L uses illusions to mimic and pose as several other incredibly attractive 'Mons. It's like cosplay, but better!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -1534,31 +938,6 @@ function scr_generate_text_prompt(_type, _name)
 						else 
 						{
 							array_push(_lines, "I'm hungry for some slit and ass eyecandy, so I ask NAME to help me out. HE_SHE chuckles, poses and sways HIM_HER_L hips to taunt me... I'm hypnotized.");
-						}
-						
-						switch(_species)
-						{
-							case SPECIES.ALOLANVULPIX:
-								array_push(_lines, "I'm so incredibly hot for how beautiful NAME's slender white body is, so I plead HIM_HER_L to show it off! HE_SHE poses and I run my hand along HIS_HER_L beautiful body...");
-							break;
-							case SPECIES.BRAIXEN:
-								array_push(_lines, "Since NAME loves to dance, I ask if HE_SHE_L knows how to lap dance as well... HE_SHE gives a naughty look and sits me down, before giving me the performance of a lifetime!");
-							break;
-							case SPECIES.CINDERACE:
-								array_push(_lines, "NAME notices me staring at HIS_HER_L groin area and gives me a taunting look, taking off HIS_HER_L pants and putting HIS_HER_L privates on full display. Man, what an incredible body...");
-							break;
-							case SPECIES.LUCARIO:
-								array_push(_lines, "NAME reads my mind before I can even ask, shusing me with HIS_HER_L paw and giving me an incredibly sensual showcase of HIS_HER_L body... I'm left speechless!");
-							break;
-							case SPECIES.NICKIT:
-								array_push(_lines, "I remind NAME of something mischievous HE_SHE_L did recently and say I'll clean the record if HE_SHE_L lets me check HIM_HER_L out... HE_SHE giggles, poses and lets me get up close to admire HIM_HER_L!");
-							break;
-							case SPECIES.VULPIX:
-								array_push(_lines, "I stroke NAME's hips and ask if I can get a closer look at HIS_HER_L body... HE_SHE blushes, nods and poses, letting me get my face real close to HIS_HER_L heat-radiating body!");
-							break;
-							case SPECIES.ZOROARK:
-								array_push(_lines, "In reponse to me asking NAME to show HIS_HER_L sexy body, HE_SHE_L uses illusions to mimic and pose as several other incredibly attractive 'Mons. It's like cosplay, but better!");
-							break;
 						}
 					}
 					// High Arousal Mode
@@ -1717,122 +1096,6 @@ function scr_generate_text_prompt(_type, _name)
 						_combi_line += "|When HE_SHE_L's close, I push my tongue in deep and feel HIM_HER_L squirt fill my mouth. I cough some up and use it to furiously finish myself off over HIM_HER_L pussy!";
 						array_push(_lines, _combi_line);
 					}
-					
-					switch(_species)
-					{
-						case SPECIES.ALOLANVULPIX:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in hot water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the heated lube onto NAME's ice cold dick and butthole, making it sizzle and rubbing it in. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk both of us off using the hot lube and reapply it regularly, making us both empty our nuts all over each other. That was really hot... Literally!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in hot water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the heated lube onto NAME's ice cold pussy and butthole, making it sizzle and rubbing it in. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk myself off and finger NAME with the hot lube, making both of us release our bodily fluids all over each other. That was really hot... Literally!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.BRAIXEN:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I take NAME's stick from HIS_HER_L tail and hold it against HIS_HER_L nose, pushing HIM_HER_L down onto HIS_HER_L back. I lube the warm side up and swirl it around HIS_HER_L cute little boy hole.";
-								_combi_line += "|I push the thing inside as far as is goes, making HIM_HER_L grit HIS_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIS_HER_L loud moaning as I fuck HIS_HER_L tight hole with the stick.";
-								_combi_line += "|The prostate pounding makes HIM_HER_L orgasm and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIS_HER_L tail... Hot!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I take NAME's stick from HIM_HER_L tail and hold it against HIM_HER_L nose, pushing HIM_HER_L down onto HIM_HER_L back. I lube the warm side up and swirl it around HIM_HER_L swolen wet pussy.";
-								_combi_line += "|I push the thing inside as far as is goes, making HIM_HER_L grit HIM_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIM_HER_L loud moaning as I fuck HIM_HER_L tight hole with the stick.";
-								_combi_line += "|The girth makes HIM_HER_L orgasm multiple times and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIM_HER_L tail... Hot!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.CINDERACE:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.";
-								_combi_line += "|I lube up my hand with some spit and start jerking HIM_HER_L off, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...";
-								_combi_line += "|NAME reaches HIS_HER_L limit at around 155 bpm and cums all over my face, after which I jerk off and cum to the sound of HIS_HER_L heartbeat going crazy. That was strangely hot!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.";
-								_combi_line += "|I lube up my hand with some spit and start rubbing HIM_HER_L clit, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...";
-								_combi_line += "|NAME reaches HIM_HER_L limit at around 155 bpm and squirts all over my face, after which I jerk off and cum to the sound of HIM_HER_L heartbeat going crazy. That was strangely hot!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.LUCARIO:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...";
-								_combi_line += "|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start jerking HIM_HER_L off. I gently tug on the clamps and feel HIS_HER_L aura spike!";
-								_combi_line += "|NAME cums extremely hard and HIS_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...";
-								_combi_line += "|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start fingering HIM_HER_L. I gently tug on the clamps and feel HIM_HER_L aura spike!";
-								_combi_line += "|NAME cums extremely hard and HIM_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.NICKIT:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.";
-								_combi_line += "|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I brought. HE_SHE whines in pleasure when I put the beads in!";
-								_combi_line += "|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums over my body. I look down at poor gagged NAME and finish to the arousing sight!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.";
-								_combi_line += "|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I got. HE_SHE whines in pleasure when I put the beads in!";
-								_combi_line += "|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums. I look down at poor gagged NAME and finish to the arousing sight!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.VULPIX:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the freezing lube onto NAME's searing hot dick and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk both of us off using the cold lube and reapply it regularly, making us both empty our nuts all over each other. That was pretty cool... Literally!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the freezing lube onto NAME's searing hot pussy and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk myself off and finger NAME with the cold lube, making both of us release our bodily fluids all over each other. That was pretty cool... Literally!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.ZOROARK:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "Since NAME always acts so parental, I get a fun idea and get some sex toy eggs from my tent. HIS_HER face beams at the sight of them and I sit HIM_HER_L down with legs spread.";
-								_combi_line += "|I take one of the eggs and push it inside HIS_HER_L ass, making HIM_HER_L huff and grit HIS_HER_L teeth. I add more and more until HE_SHE_L's all filled up, making HIM_HER_L moan and huff.";
-								_combi_line += "|NAME cries out in pleasure and orgasms as HE_SHE_L pushes the eggs out one by one, while I jerk off to the sight of it. I cum over HIS_HER_L abdomen and then spoon with HIM_HER_L!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "Since NAME always acts so motherly, I get a fun idea and get some sex toy eggs from my tent. HIM_HER face beams at the sight of them and I sit HIM_HER_L down with legs spread.";
-								_combi_line += "|I take one of the eggs and push it inside HIM_HER_L pussy, making HIM_HER_L huff and grit HIM_HER_L teeth. I add more and more until they reach HIM_HER_L cervix, making HIM_HER_L moan and huff.";
-								_combi_line += "|NAME cries out in pleasure and orgasms as HE_SHE_L pushes the eggs out one by one, while I jerk off to the sight of it. I cum over HIM_HER_L abdomen and then spoon with HIM_HER_L!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-					}
 				break;
 				
 				case AFFECTION_LEVEL.MAX:
@@ -1937,178 +1200,6 @@ function scr_generate_text_prompt(_type, _name)
 						_combi_line += "|NAME fucks me like an animal, making me moan embarassingly hard! I cum quite intensely hands-free and fall to my chest... That was eye opening.";
 						array_push(_lines, _combi_line);
 					}
-					
-					switch(_species)
-					{
-						case SPECIES.ALOLANVULPIX:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in hot water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the heated lube onto NAME's ice cold dick and butthole, making it sizzle and rubbing it in. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk both of us off using the hot lube and reapply it regularly, making us both empty our nuts all over each other. That was really hot... Literally!";
-								array_push(_lines, _combi_line);
-								
-								_combi_line = "The sensation of fucking ice types is so amazing, I can't stop thinking about it. I make out with NAME and then lay HIM_HER_L on HIS_HER_L belly, spreading HIS_HER_L asscheeks.";
-								_combi_line += "|HE_SHE huffs in pleasure as I lube up and slide my warm cock inside, it makes my entire groin area freeze and tingle! I let out a gutteral moan as I start pumping HIS_HER_L cute hole.";
-								_combi_line += "|I grab HIS_HER_L waist and lift HIM_HER_L to my chest, using HIM_HER_L as a sleeve before cumming deep inside HIS_HER_L ice cold body! I feel NAME's cum drip on my legs as well...";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in hot water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the heated lube onto NAME's ice cold pussy and butthole, making it sizzle and rubbing it in. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk myself off and finger NAME with the hot lube, making both of us release our bodily fluids all over each other. That was really hot... Literally!";
-								array_push(_lines, _combi_line);
-								
-								_combi_line = "The sensation of fucking ice types is so amazing, I can't stop thinking about it. I make out with NAME and then lay HIM_HER_L on HIM_HER_L belly, spreading HIM_HER_L asscheeks.";
-								_combi_line += "|HE_SHE huffs in pleasure as I lube up and slide my warm cock inside, it makes my entire groin area freeze and tingle! I let out a gutteral moan as I start pumping HIM_HER_L cute hole.";
-								_combi_line += "|I grab HIM_HER_L waist and lift HIM_HER_L to my chest, using HIM_HER_L as a sleeve before cumming deep inside HIM_HER_L ice cold body! I feel NAME's pussy drip on my legs as well...";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.BRAIXEN:
-							_combi_line = "Since NAME enjoys dancing and performing, I get some incredibly slutty lingerie from my suitcase and put it on HIM_HER_L. I take a pic and HE_SHE_L flusters when I show HIM_HER_L!";
-							_combi_line += "|I sit down and ask for a special dance, seconds later I'm getting the lapdance of my dreams... I smack HIS_HER_L ass and runs my hands along HIM_HER_L while HE_SHE_L wiggles HIS_HER_L_ ass.";
-							_combi_line += "|After a while we face each other and begin to fuck, sitting cowgirl position. We both orgasm extremely quickly due to the buildup and make out afterwards!";
-							array_push(_lines, _combi_line);
-								
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I take NAME's stick from HIS_HER_L tail and hold it against HIS_HER_L nose, pushing HIM_HER_L down onto HIS_HER_L back. I lube the warm side up and swirl it around HIS_HER_L cute little boy hole.";
-								_combi_line += "|I push the thing inside as far as is goes, making HIM_HER_L grit HIS_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIS_HER_L loud moaning as I fuck HIS_HER_L tight hole with the stick.";
-								_combi_line += "|The prostate pounding makes HIM_HER_L orgasm and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIS_HER_L tail... Hot!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I take NAME's stick from HIM_HER_L tail and hold it against HIM_HER_L nose, pushing HIM_HER_L down onto HIM_HER_L back. I lube the warm side up and swirl it around HIM_HER_L swolen wet pussy.";
-								_combi_line += "|I push the thing inside as far as is goes, making HIM_HER_L grit HIM_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIM_HER_L loud moaning as I fuck HIM_HER_L tight hole with the stick.";
-								_combi_line += "|The girth makes HIM_HER_L orgasm multiple times and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIM_HER_L tail... Hot!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.CINDERACE:
-							if(_mon_count > 3)
-							{
-								_combi_line = "NAME always wins when we play soccer with everyone, so I conspire with my other 'Mons and wait out the game. After NAME heads off to change we ambush HIM_HER_L!";
-								_combi_line += "|Caught with HIM_HER_L pants down in the tent, we coördinate a nice locker room gangbang and dogpile NAME, fucking HIM_HER_L using every available hole, paw and foot!";
-								_combi_line += "|NAME yells out in pleasure and cums multiple times, while me and the assailants keep fucking and finishing on HIS_HER_L ravaged body. The tent smells like sweat and sex!";
-								array_push(_lines, _combi_line);
-							}
-							
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.";
-								_combi_line += "|I lube up my hand with some spit and start jerking HIM_HER_L off, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...";
-								_combi_line += "|NAME reaches HIS_HER_L limit at around 155 bpm and cums all over my face, after which I jerk off and cum to the sound of HIS_HER_L heartbeat going crazy. That was strangely hot!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I have a fun idea for an endurance test and get a heartbeat monitor from my tent, putting the nodes on NAME's chest. HE_SHE looks curious as I lay HIM_HER_L down.";
-								_combi_line += "|I lube up my hand with some spit and start rubbing HIM_HER_L clit, as well as using my mouth to get HIS_HER_L heartrate up. The monitor starts beeping faster and faster as I speed up...";
-								_combi_line += "|NAME reaches HIM_HER_L limit at around 155 bpm and squirts all over my face, after which I jerk off and cum to the sound of HIM_HER_L heartbeat going crazy. That was strangely hot!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.LUCARIO:
-							_combi_line = "All I want is be be deep inside NAME's body and soul at the same time. I get some pretty mild edibles from my secret stash and convince NAME to take one with me.";
-							_combi_line += "|The effects come quick and we both get light-headed! The gentle buzz and making out makes our aura connection so incredibly deep, I can virtually talk with HIM_HER_L!";
-							_combi_line += "|We loudly moan and exchange embarassing 'I love yous' as I mating-press fuck HIM_HER_L and cum deep inside... We roll on our sides and make out while the buzz settles!";
-							array_push(_lines, _combi_line);
-							
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...";
-								_combi_line += "|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start jerking HIM_HER_L off. I gently tug on the clamps and feel HIS_HER_L aura spike!";
-								_combi_line += "|NAME cums extremely hard and HIS_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...";
-								_combi_line += "|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start fingering HIM_HER_L. I gently tug on the clamps and feel HIM_HER_L aura spike!";
-								_combi_line += "|NAME cums extremely hard and HIM_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.NICKIT:
-							if(_mon_count > 3)
-							{
-								_combi_line = "I've kept score on accusations other 'Mons have made against NAME's rampant thievery, so I whistle them over. They don't look pleased and NAME gulps while smiling!";
-								_combi_line += "|I smirk and hold NAME down, inviting the others to have their way with HIM_HER_L! It doesn't take long before all victims are fucking HIM_HER_L senseless to blow off steam!";
-								_combi_line += "|HE_SHE moans helplessly as multiple 'Mons empty their nuts on HIM_HER_L, leaving HIM_HER_L trembling inside a pool of cum... I finish off with my own load, justice was served today!";
-								array_push(_lines, _combi_line);
-							}
-							
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.";
-								_combi_line += "|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I brought. HE_SHE whines in pleasure when I put the beads in!";
-								_combi_line += "|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums over my body. I look down at poor gagged NAME and finish to the arousing sight!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.";
-								_combi_line += "|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I got. HE_SHE whines in pleasure when I put the beads in!";
-								_combi_line += "|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums. I look down at poor gagged NAME and finish to the arousing sight!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.VULPIX:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the freezing lube onto NAME's searing hot dick and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk both of us off using the cold lube and reapply it regularly, making us both empty our nuts all over each other. That was pretty cool... Literally!";
-								array_push(_lines, _combi_line);
-								
-								_combi_line = "The hot sensation of fucking a NAME is so amazing, I can't stop thinking about it. I make out with NAME and then lay HIM_HER_L on HIS_HER_L belly, spreading HIS_HER_L asscheeks.";
-								_combi_line += "|HE_SHE huffs in pleasure as I lube up and slide my warm cock inside, the intense heat is making it sensitive and tingly! I let out a gutteral moan as I start pumping HIS_HER_L cute hole.";
-								_combi_line += "|I grab HIS_HER_L waist and lift HIM_HER_L to my chest, using HIM_HER_L as a sleeve before cumming deep inside HIS_HER_L hot body! I feel NAME's cum drip on my legs as well...";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.";
-								_combi_line += "|I take the bottle and leak the freezing lube onto NAME's searing hot pussy and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!";
-								_combi_line += "|I jerk myself off and finger NAME with the cold lube, making both of us release our bodily fluids all over each other. That was pretty cool... Literally!";
-								array_push(_lines, _combi_line);
-								
-								_combi_line = "The hot sensation of fucking a NAME is so amazing, I can't stop thinking about it. I make out with NAME and then lay HIM_HER_L on HIM_HER_L belly, spreading HIM_HER_L asscheeks.";
-								_combi_line += "|HE_SHE huffs in pleasure as I lube up and slide my warm cock inside, the intense heat is making it sensitive and tingly! I let out a gutteral moan as I start pumping HIM_HER_L cute hole.";
-								_combi_line += "|I grab HIM_HER_L waist and lift HIM_HER_L to my chest, using HIM_HER_L as a sleeve before cumming deep inside HIM_HER_L hot body! I feel NAME's pussy drip on my legs as well...";
-								array_push(_lines, _combi_line);
-							}
-						break;
-						case SPECIES.ZOROARK:
-							if(_gender == GENDERS.M) 
-							{
-								_combi_line = "Since NAME always acts so parental, I get a fun idea and get some sex toy eggs from my tent. HIS_HER face beams at the sight of them and I sit HIM_HER_L down with legs spread.";
-								_combi_line += "|I take one of the eggs and push it inside HIS_HER_L ass, making HIM_HER_L huff and grit HIS_HER_L teeth. I add more and more until HE_SHE_L's all filled up, making HIM_HER_L moan and huff.";
-								_combi_line += "|NAME cries out in pleasure and orgasms as HE_SHE_L pushes the eggs out one by one, while I jerk off to the sight of it. I cum over HIS_HER_L abdomen and then spoon with HIM_HER_L!";
-								array_push(_lines, _combi_line);
-								
-								_combi_line = "I can't get the thought of making NAME a father out of my head, so I propose a little role-play. HE_SHE excitedly casts an illusion that transforms me into a female NAME!";
-								_combi_line += "|After putting a condom on HIM_HER_L and fitting HIS_HER_L cock in my new pussy, NAME begins to lovingly fuck and caress me. Halfway, I remove the condom and beg HIM_HER_L to impregnate me!";
-								_combi_line += "|HE_SHE nods, violently fucks me and then cums deep inside me. HE_SHE pulls out and makes me 'lay eggs' through an illusion, after which we hold each other and pretend they're ours!";
-								array_push(_lines, _combi_line);
-							}
-							else
-							{
-								_combi_line = "Since NAME always acts so motherly, I get a fun idea and get some sex toy eggs from my tent. HIM_HER face beams at the sight of them and I sit HIM_HER_L down with legs spread.";
-								_combi_line += "|I take one of the eggs and push it inside HIM_HER_L pussy, making HIM_HER_L huff and grit HIM_HER_L teeth. I add more and more until they reach HIM_HER_L cervix, making HIM_HER_L moan and huff.";
-								_combi_line += "|NAME cries out in pleasure and orgasms as HE_SHE_L pushes the eggs out one by one, while I jerk off to the sight of it. I cum over HIM_HER_L abdomen and then spoon with HIM_HER_L!";
-								array_push(_lines, _combi_line);
-								
-								_combi_line = "I can't get the thought of putting kids inside NAME out of my head, so I propose a little role-play. HE_SHE excitedly casts an illusion that transforms me into a male NAME!";
-								_combi_line += "|After putting a condom on and fitting my fancy cock in NAME's pussy, I begin to lovingly fuck and caress HIM_HER_L. Halfway, I remove the condom and ask to impregnate HIM_HER_L.";
-								_combi_line += "|HE_SHE begs for it, so I violently fuck HIM_HER_L and cum deep inside HIM_HER_L. I pull out and HE_SHE_L 'lays eggs' through an illusion, after which we hold each other and pretend they're ours!";
-								array_push(_lines, _combi_line);
-							}
-						break;
-					}
 				break;
 			}
 		break;
@@ -2137,38 +1228,6 @@ function scr_generate_text_prompt(_type, _name)
 					array_push(_lines, "Tension rises as the tent closes, but NAME softens up when I pet HIM_HER_L abdomen and gently rub HIM_HER_L pussy until it's nicely wet. At last, the time to breed has come!");
 					array_push(_lines, "NAME and I gaze into each others eyes and express our puppy love by making out passionately! I finger HIM_HER_L yearning pussy until it's all wet and get us position...");
 				}
-						
-				switch(_species)
-				{
-					case SPECIES.ALOLANVULPIX:
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "I lay down NAME's tender white body and gently jerk HIM_HER_L off to get HIM_HER_L hard. First times can be scary, so I gently slide my dick inside HIS_HER_L cold maw...");
-						}
-						else
-						{
-							array_push(_lines, "I lay down NAME's tender white body and gently finger HIM_HER_L to get us started. First times can be scary, so I gently slide my dick inside HIM_HER_L cold maw...");
-						}
-					break;
-					case SPECIES.BRAIXEN:
-						array_push(_lines, "NAME's flamboyant demeanor makes place for nerves as we get ready for our first time! I romantically make out with HIM_HER_L to ease the mood before we begin...");
-					break;
-					case SPECIES.CINDERACE:
-						array_push(_lines, "NAME's confidence dampens now that things are getting real, so I help HIM_HER_L undress and calmingly caress HIS_HER_L body. When HE_SHE_L's ready, I kneel HIM_HER_L down...");
-					break;
-					case SPECIES.LUCARIO:
-						array_push(_lines, "NAME is as nervous as HE_SHE_L's excited when I close the tent, but as I reassure and kiss HIM_HER_L I feel HIS_HER_L aura soften up! I lay HIM_HER_L on top of me and gently introduce my dick...");
-					break;
-					case SPECIES.NICKIT:
-						array_push(_lines, "NAME and I did some kinky stuff already, but I notice HE_SHE_L's anxious about full-on mating a human for the first time... I caress and reassure HIM_HER_L that HE_SHE_L decides the pace!");
-					break;
-					case SPECIES.VULPIX:
-						array_push(_lines, "NAME is shakingly anxious about mating for the first time, so I take it slow by kissing, petting and stroking HIS_HER_L body. When HE_SHE_L's ready for oral, I get HIM_HER_L in position...");
-					break;
-					case SPECIES.ZOROARK:
-						array_push(_lines, "NAME is so worked up over losing HIS_HER_L virginity to me, HE_SHE_L feels some performance pressure! I bolster HIS_HER_L confidence and we intimately make out before we begin to breed...");
-					break;
-				}
 			}
 			else
 			{
@@ -2190,38 +1249,6 @@ function scr_generate_text_prompt(_type, _name)
 				{
 					array_push(_lines, "Stripped naked and on my knees, I give NAME's pussy a good whiff before pressing my leaking dick against HIM_HER_L watering lips... You're mine for the next half hour.");
 					array_push(_lines, "My penis throbs as I lube up NAME's tight little pussy, making HIM_HER_L moan and pant in anticipation... Time to impregnate this needy little slut.");
-				}
-						
-				switch(_species)
-				{
-					case SPECIES.ALOLANVULPIX:
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "I lay down NAME's tender white body and suck HIS_HER_L cold little dick to get it hard. I then mark HIS_HER_L face with my precum, before sliding my dick into HIS_HER_L cold maw...");
-						}
-						else
-						{
-							array_push(_lines, "I lay down NAME's tender white body and eat out HIM_HER_L cold pussy to lube it up. I then mark HIM_HER_L face with my precum, before sliding my dick into HIM_HER_L cold maw...");
-						}
-					break;
-					case SPECIES.BRAIXEN:
-						array_push(_lines, "As soon as I close the tent, NAME's paw guides and undresses me while HE_SHE_L gives me a touchy private dance. By the time HE_SHE_L's done my dick is rock hard and ready!");
-					break;	 
-					case SPECIES.CINDERACE:
-						array_push(_lines, "With the tent closed, NAME seductively strips naked to get me going. HE_SHE_L makes out with me while I grope HIS_HER_L perfect ass, before getting HIM_HER_L on HIS_HER_L knees for me...");
-					break;
-					case SPECIES.LUCARIO:
-						array_push(_lines, "NAME's aura flares up in lust as HE_SHE_L pushes me to the ground and vigorously makes out with me! I finger HIM_HER_L in the meantime and after a while turn around to 69 HIM_HER_L...");
-					break;
-					case SPECIES.NICKIT:
-						array_push(_lines, "NAME gives me a naughty look, as if challenging me to punish HIM_HER_L for being a little asshole. HE_SHE_L gloats as I dirty talk and pull HIM_HER_L towards my dick by HIS_HER_L ears...");
-					break;
-					case SPECIES.VULPIX:
-						array_push(_lines, "When I close the tent, NAME heats up considerably and rubs HIS_HER_L genitals against me. HE_SHE_L huffs and moans as I play with them a bit and press my dick in HIS_HER_L face...");
-					break;
-					case SPECIES.ZOROARK:
-						array_push(_lines, "NAME uses a few illusions of other attractive 'Mons to give me a little slice of heaven... HE_SHE_L taunts me over my raging erection before getting on HIS_HER_L knees to 'treat' it!");
-					break;
 				}
 			}
 		break;	
@@ -2246,38 +1273,6 @@ function scr_generate_text_prompt(_type, _name)
 				{
 					array_push(_lines, "H-hah, sweet Arceus... That was even more intense than I expected! Breeding between 'Mon and humans feel so incredibly special, especially if they're first times...");
 				}
-						
-				switch(_species)
-				{
-					case SPECIES.ALOLANVULPIX:
-						array_push(_lines, "Ah, h-hah... Wow! It's incredible how intimate and romantic mating a small quadruped like NAME can get, especially when it's a first time...")
-						array_push(_lines, "F-fuck, ahh... I'd almost forgotten how amazing the icy sensation of an NAME is. HIS_HER_L holes may be cold, but a warm fuzzy atmosphere lingers in the tent...")
-					break;
-					case SPECIES.BRAIXEN:
-						array_push(_lines, "Ah, h-hah... Wow! It's amazing how real of a connection there is when mating humanoid Mons, especially with first times... It's crazy how close they are to humans.")
-						array_push(_lines, "F-fuck, ahh... I'm telling you, first timing a NAME really feels like losing your virginity to your college crush... Something about it makes you feel young again!")
-					break;
-					case SPECIES.CINDERACE:
-						array_push(_lines, "Ah, h-hah... Wow! It's amazing how real of a connection there is when mating humanoid Mons, especially with first times... It's crazy how close they are to humans.")
-						array_push(_lines, "S-shit, ahh... I am not equipped to describe how it feels to deflower a NAME, the companionship of them just... Makes it feel like we've sealed a true bond for life!")
-					break;
-					case SPECIES.LUCARIO:
-						array_push(_lines, "Ah, h-hah... Wow! It's amazing how real of a connection there is when mating humanoid Mons, especially with first times... It's crazy how close they are to humans.")
-						array_push(_lines, "W-whah... Hah, I-... I'm speechless, the aura stuff... The combination of first timing a NAME and the experience they communicate through it, it changes a man...")
-					break;
-					case SPECIES.NICKIT:
-						array_push(_lines, "Ah, h-hah... Wow! It's incredible how intimate and romantic mating a small quadruped like NAME can get, especially when it's a first time...")
-						array_push(_lines, "H-hah, heh... I'm not used to NAME being so submissive, the poor thing is spent and looking at me with a loving gaze... We normally play around, but this was genuine.")
-					break;
-					case SPECIES.VULPIX:
-						array_push(_lines, "Ah, h-hah... Wow! It's incredible how intimate and romantic mating a small quadruped like NAME can get, especially when it's a first time...")
-						array_push(_lines, "Hah, a-ah... Oh, my heart... The incredible intimacy, the way NAME whined in pleasure and emotion from having HIS_HER_L cherry popped by me... It's too sweet to handle!")
-					break;
-					case SPECIES.ZOROARK:
-						array_push(_lines, "Ah, h-hah... Wow! It's amazing how real of a connection there is when mating humanoid Mons, especially with first times... It's crazy how close they are to humans.")
-						array_push(_lines, "F-fuck, oh sweet Arceus... I came my brains out and NAME did multiple times from officially losing HIS_HER_L virginity. We make out and cuddle as we recover...")
-					break;
-				}
 			}
 			else
 			{
@@ -2299,88 +1294,6 @@ function scr_generate_text_prompt(_type, _name)
 				{
 					array_push(_lines, "A-ah yeah, hah... God I love fucking females, the way they vocalize when you destroy their pussy... It's to die for.");
 					array_push(_lines, "Gahh, hah... NAME's tight pussy and maw absolutely milked every last drop from my nuts...");
-				}
-						
-				switch(_species)
-				{
-					case SPECIES.ALOLANVULPIX:
-						array_push(_lines, "G-grahh, fuck... I can simply not get enough of fucking NAMEes, their little white bodies are perfect cock sleeves and the cold tingly sensation is amazing...");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine dick and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...");
-						}
-						else
-						{
-							array_push(_lines, "H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine pussy and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...");
-						}
-					break;
-					case SPECIES.BRAIXEN:
-						array_push(_lines, "Hah, h-holy shit... It's like NAMEs simply evolved to be dicked by humans, they're too damn perfect. Their cute mannerisms, sexy body and internal temperature... ");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's juicy dick and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-						}
-						else
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's tight pussy and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-						}
-					break;	 
-					case SPECIES.CINDERACE:
-						array_push(_lines, "Huff, hah... S-shit dude, this demon has damn near infinite stamina. I'm gonna have to go to round 2 to satisfy HIM_HER_L, is this why sports jocks were so popular in college?");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's juicy dick and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-						}
-						else
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's tight pussy and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-						}
-					break;
-					case SPECIES.LUCARIO:
-						array_push(_lines, "H-hah... M-my head is spinning... Arceus, the sensation of a NAME's aura during sex is unmatched, it's like having sex twice at the same time...");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's juicy dick and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-						}
-						else
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's tight pussy and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-						}
-					break;
-					case SPECIES.NICKIT:
-						array_push(_lines, "G-grahh yes, take my fat load you smug little bastard... God, aggressive revenge sex with NAMEs is amazing. This menace loves it when I'm rough with HIM_HER_L...");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine dick and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...");
-						}
-						else
-						{
-							array_push(_lines, "H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine pussy and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...");
-						}
-					break;
-					case SPECIES.VULPIX:
-						array_push(_lines, "G-grahh, fuck... I can simply not get enough of fucking NAMEes, their little hot bodies are perfect cock sleeves and the intense heat inside them is amazing.");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine dick and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...");
-						}
-						else
-						{
-							array_push(_lines, "H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine pussy and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...");
-						}
-					break;
-					case SPECIES.ZOROARK:
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's juicy dick and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-							array_push(_lines, "H-hah... I can't with NAME, I'm so stupidly in love with HIM_HER_L... I feel a little sad I can't be HIS_HER_L mate for real, but I'm sure HE_SHE_L'll find one someday!");
-						}
-						else
-						{
-							array_push(_lines, "A-ah, fuck man...... I'm need a breather after that... NAME's tight pussy and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...");
-							array_push(_lines, "H-hah... I can't with NAME, I'm so stupidly in love with HIM_HER_L... I feel a little sad I can't actually put kids in HIM_HER_L, but role-playing impreg is great too!");
-						}
-					break;
 				}
 			}
 		break;	
@@ -2407,38 +1320,6 @@ function scr_generate_text_prompt(_type, _name)
 					array_push(_lines, "NAME is recovering from multiple orgasms, the poor thing is a whimpering mess after a firstie like that! I clean up our body fluids and help HIM_HER_L out of the tent...");
 					array_push(_lines, "NAME already came, but I orally treat HIM_HER_L to another orgasm for this special occasion... I make out with HIM_HER_L after and we trade 'I love you's in our own languages!");
 				}
-						
-				switch(_species)
-				{
-					case SPECIES.ALOLANVULPIX:
-						array_push(_lines, "I stroke and kiss NAME's little quadrupedal body while HE_SHE_L whimpers and moans into my chest... I pick up and carry the poor exhausted thing outside!");
-						array_push(_lines, "NAME cuddles up to me real close with a warm smile on HIM_HER_L face, as to tell me HE_SHE_L's mine forever... It makes me a bit emotional, what an accomplishment!");
-					break;
-					case SPECIES.BRAIXEN:
-						array_push(_lines, "NAME and I full-body spoon while we catch our breaths, my semi-hard dick sandwiched in between HIS_HER_L thighs. After some sultry post-sex intimacy, we crawl outside...");
-						array_push(_lines, "NAME gets sweetly emotional from the hormones and cries crocodile tears with an embarassed smile on HIS_HER_L face! We laugh and hug firmly before going back outside.");
-					break;
-					case SPECIES.CINDERACE:
-						array_push(_lines, "NAME and I full-body spoon while we catch our breaths, my semi-hard dick sandwiched in between HIS_HER_L thighs. After some sultry post-sex intimacy, we crawl outside...");
-						array_push(_lines, "I play with NAME's long bunny ears while we cuddle up and lovingly stare into each other's eyes... It's rare to see HIM_HER_L be this dreamy! We put on our pants and get up.");
-					break;
-					case SPECIES.LUCARIO:
-						array_push(_lines, "NAME and I full-body spoon while we catch our breaths, my semi-hard dick sandwiched in between HIS_HER_L thighs. After some sultry post-sex intimacy, we crawl outside...");
-						array_push(_lines, "We pant and exchange 'I love yous' telepathically while holding hands, like a young couple of soulmates... We kiss deeply before getting up and going outside!");
-					break;
-					case SPECIES.NICKIT:
-						array_push(_lines, "I stroke and kiss NAME's little quadrupedal body while HE_SHE_L whimpers and moans into my chest... I pick up and carry the poor exhausted thing outside!");
-						array_push(_lines, "I run my hands through NAME's big tail and massage HIS_HER_L soft black paws while HE_SHE_L's laying on HIS_HER_L back to recover... I make the little rascal blush with a deep kiss and get up!");
-					break;
-					case SPECIES.VULPIX:
-						array_push(_lines, "I stroke and kiss NAME's little quadrupedal body while HE_SHE_L whimpers and moans into my chest... I pick up and carry the poor exhausted thing outside!");
-						array_push(_lines, "NAME gets sweetly emotional from the hormones and sniffles with an embarassed smile on HIM_HER_L face! I hold HIM_HER_L tight and kiss HIM_HER_L, after which I carry HIM_HER_L out of the tent...");
-					break;
-					case SPECIES.ZOROARK:
-						array_push(_lines, "NAME and I full-body spoon while we catch our breaths, my semi-hard dick sandwiched in between HIS_HER_L thighs. After some sultry post-sex intimacy, we crawl outside...");
-						array_push(_lines, "NAME sits HIM_HER_L ass down on my softening dick and pins my arms to the ground, as to say 'There, you're mine now'! I chuckle and lovingly make out with HIM_HER_L before getting up.");
-					break;
-				}
 			}
 			else
 			{
@@ -2462,66 +1343,6 @@ function scr_generate_text_prompt(_type, _name)
 					array_push(_lines, "I quickly tongue wrestle NAME's clit to orgasm and make HIM_HER_L whine as HE_SHE_L squirts in my mouth. We intimately cuddle for a bit before going back outside...");
 					array_push(_lines, "After a bonus round of human on NAME egg making, HIM_HER_L pussy is leaking my semen everywhere. I go outside satisfied with NAME wobbling after me...");
 					array_push(_lines, "NAME lays on HIM_HER_L chest ass-raised while I finger fuck HIM_HER_L to orgasm. I know how to take good care of my 'Mons, let's clean up this mess and head outside...");
-				}
-						
-				switch(_species)
-				{
-					case SPECIES.ALOLANVULPIX:
-						array_push(_lines, "The sight of my cum oozing out of NAME's little vulpine body causes me to slam-fuck an fill HIM_HER_L other hole as well! H-hah, fuck... I love mating quadrupeds...");
-						array_push(_lines, "I simply can't resist the snow-like glimmer of NAME's beautiful slender body and milk out another load of hot semen over HIM_HER_L belly... HE_SHE_L is irresistable!");
-					break;
-					case SPECIES.BRAIXEN:
-						array_push(_lines, "NAME mischievously grabs my dick and jerks me off until I cum a second time, covering me in my own spunk! I make HIM_HER_L lick it up, after which we go outside...");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIS_HER_L cock bounce while I aggressively fuck and pump another fat load inside HIS_HER_L ass! H-hah, better than humans...");
-						}
-						else
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIM_HER_L tits bounce while I aggressively fuck and pump another fat load inside HIM_HER_L womb! H-hah, better than humans...");
-						}
-					break;
-					case SPECIES.CINDERACE:
-						array_push(_lines, "NAME bolsters HIS_HER_L athletic stamina by riding my dick for 2 more rounds, I'm clinically dead by the time HE_SHE_L's done with me! HE_SHE_L drags my sweaty carcass outside...");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIS_HER_L cock bounce while I aggressively fuck and pump another fat load inside HIS_HER_L ass! H-hah, better than humans...");
-						}
-						else
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIM_HER_L tits bounce while I aggressively fuck and pump another fat load inside HIM_HER_L womb! H-hah, better than humans...");
-						}
-					break;
-					case SPECIES.LUCARIO:
-						array_push(_lines, "NAME's aura still flares and rages in a lustful haze, so I put HIM_HER_L on HIS_HER_L hands and knees and fuck HIM_HER_L anal until we're both a leaking whimpering mess...");
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIS_HER_L cock bounce while I aggressively fuck and pump another fat load inside HIS_HER_L ass! H-hah, better than humans...");
-						}
-						else
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIM_HER_L tits bounce while I aggressively fuck and pump another fat load inside HIM_HER_L womb! H-hah, better than humans...");
-						}
-					break;
-					case SPECIES.NICKIT:
-						array_push(_lines, "The sight of my cum oozing out of NAME's little vulpine body causes me to slam-fuck an fill HIM_HER_L other hole as well! H-hah, fuck... I love mating quadrupeds...");
-						array_push(_lines, "NAME STILL tauntingly smirks... So I get up, grab the little shit and slam-fuck HIS_HER_L ass until HE_SHE_L whines for mercy. I fill HIM_HER_L with a second load and carry HIM_HER_L outside!");
-					break;
-					case SPECIES.VULPIX:
-						array_push(_lines, "The sight of my cum oozing out of NAME's little vulpine body causes me to slam-fuck an fill HIM_HER_L other hole as well! H-hah, fuck... I love mating quadrupeds...");
-						array_push(_lines, "NAME gives me a hazy lustful look, moaning for more! I comply and rearrange HIS_HER_L searing hot insides once more, blasting HIS_HER_L little womb full with my seed...");
-					break;
-					case SPECIES.ZOROARK:
-						array_push(_lines, "NAME is in breed mode and NOT satisfied, so HE_SHE_L gets me hard again with some naughty illusions and rides my dick until I lose count of my orgasms... My head spins...")
-						if(_gender == GENDERS.M)
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIS_HER_L cock bounce while I aggressively fuck and pump another fat load inside HIS_HER_L ass! H-hah, better than humans...");
-						}
-						else
-						{
-							array_push(_lines, "I'm not yet satisfied and grab NAME's hips, making HIM_HER_L tits bounce while I aggressively fuck and pump another fat load inside HIM_HER_L womb! H-hah, better than humans...");
-						}
-					break;
 				}
 			}
 		break;	

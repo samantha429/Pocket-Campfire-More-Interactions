@@ -12,25 +12,288 @@ Lucario
 [bg height]
 0.6
 
+[menu offset]
+0
+
+[berries]
+oran
+[end berries]
+
 [gender]
 mf
 
-[[Scene Modes:]]
+[[Sprites:]]
 
-[mode]
-[name]
-Oral
-[prefix]
-oral
-[phases]
-5
-[end mode]
+[spr camp]
+lucario\Camp.png
 
-[mode]
-[name]
-Sex
-[prefix]
-sex
-[phases]
-5
-[end mode]
+[male]
+[spr interact new]
+lucario\male\spr_new.png
+[spr interact new happy]
+lucario\male\spr_new_happy.png
+[spr interact new angry]
+lucario\male\spr_new_angry.png
+[spr interact]
+lucario\male\spr_neutral.png
+[spr interact x cover]
+lucario\male\spr_low_x.png
+[spr interact x]
+lucario\male\spr_neutral_x.png
+[spr interact happy]
+lucario\male\spr_neutral_happy.png
+[spr interact happy x cover]
+lucario\male\spr_low_happy_x.png
+[spr interact happy x]
+lucario\male\spr_neutral_happy_x.png
+[spr interact angry]
+lucario\male\spr_neutral_angry.png
+[spr showoff]
+lucario\male\spr_showoff_low.png
+[spr showoff x]
+lucario\male\spr_showoff_low_x.png
+[spr play 1]
+lucario\male\spr_intimate.png
+[spr play 2]
+lucario\male\spr_intimate_2.png
+[spr interact max]
+lucario\male\spr_high.png
+[spr interact max x]
+lucario\male\spr_high_x.png
+[spr interact max happy]
+lucario\male\spr_high_happy.png
+[spr interact max happy x]
+lucario\male\spr_high_happy_x.png
+[spr interact max angry]
+lucario\male\spr_high_angry.png
+[spr showoff max]
+lucario\male\spr_showoff.png
+[spr showoff max x]
+lucario\male\spr_showoff_x.png
+[spr play max 1]
+lucario\male\spr_intimate_high.png
+[spr play max 2]
+lucario\male\spr_intimate_high_2.png
+
+
+[female]
+[spr interact new]
+lucario\female\spr_new.png
+[spr interact new happy]
+lucario\female\spr_new_happy.png
+[spr interact new angry]
+lucario\female\spr_new_angry.png
+[spr interact]
+lucario\female\spr_neutral.png
+[spr interact x cover]
+lucario\female\spr_low_x.png
+[spr interact x]
+lucario\female\spr_neutral_x.png
+[spr interact happy]
+lucario\female\spr_neutral_happy.png
+[spr interact happy x cover]
+lucario\female\spr_low_happy_x.png
+[spr interact happy x]
+lucario\female\spr_neutral_happy_x.png
+[spr interact angry]
+lucario\female\spr_neutral_angry.png
+[spr showoff]
+lucario\female\spr_showoff_low.png
+[spr showoff x]
+lucario\female\spr_showoff_low_x.png
+[spr play 1]
+lucario\female\spr_intimate.png
+[spr play 2]
+lucario\female\spr_intimate_2.png
+[spr interact max]
+lucario\female\spr_high.png
+[spr interact max x]
+lucario\female\spr_high_x.png
+[spr interact max happy]
+lucario\female\spr_high_happy.png
+[spr interact max happy x]
+lucario\female\spr_high_happy_x.png
+[spr interact max angry]
+lucario\female\spr_high_angry.png
+[spr showoff max]
+lucario\female\spr_showoff.png
+[spr showoff max x]
+lucario\female\spr_showoff_x.png
+[spr play max 1]
+lucario\female\spr_intimate_high.png
+[spr play max 2]
+lucario\female\spr_intimate_high_2.png
+
+
+[nongendered]
+
+
+[[Localisation:]]
+
+
+[txt chat new]
+I see NAME do some yoga poses and I join in. HE_SHE looks at me weird at first, but quickly starts to sync up to my calm aura and grows a bit friendlier!
+FAIL I try to sync up with NAME's aura, but apparently a bit too eagerly... HE_SHE sends a shock to tell me to back off!
+[end txt chat new]
+
+[txt chat low]
+I notice NAME practising some stances and movements.\nI try to join in but it ends in disaster, much to NAME's uproarious amusement!
+NAME and I sit down to meditate at the pond together. We share a nice moment of quiet and we can feel our auras meld together for just a moment!
+[end txt chat low]
+
+[txt chat medium]
+I offer NAME to train together and HE_SHE_L hesitantly agrees! We trade held-back punches and kicks, but it's obvious I don't stand a chance. NAME treats my injuries after!
+NAME and I sit down to meditate at the pond together. We share a nice moment of quiet, and we can feel our auras meld intimately! It makes NAME blush profusely...
+[end txt chat medium]
+
+[txt chat high]
+I offer NAME to train together and HE_SHE_L hesitantly agrees! We trade held-back punches and kicks, but it's obvious I don't stand a chance. NAME treats my injuries after!
+NAME and I communicate better physically, so I put on a yoga workout tape on my phone and do a 20 minute session with HIM_HER_L! It's a very relaxing shared experience.
+[end txt chat high]
+
+[txt chat max]
+I offer NAME to train together and HE_SHE_L hesitantly agrees! We trade held-back punches and kicks, but it's obvious I don't stand a chance. NAME treats my injuries after!
+NAME and I communicate better physically, so I put on a yoga workout tape on my phone and do a 20 minute session with HIM_HER_L! It's a very relaxing shared experience.
+[end txt chat max]
+
+
+[txt examine new]
+NAME can sense the auras of 'Mons and humans, it's like a less accurate form of telepathy. HE_SHE's giving me the stink eye when dirty thoughts about HIM_HER_L pop up...
+NAME is acting quite territorial, which is normal for them. It does mean HE_SHE_L doesn't trust me yet though, I should take it easy with HIM_HER_L and show I'm no threat.
+SPECIES are quite rare, especially in the wild! Such a shame, they make for amazing sexual partners. They can use their aura to share their own pleasure with you!
+[end txt examine new]
+
+[txt examine low]
+NAME can sense the auras of 'Mons and humans, it's like a less accurate form of telepathy. HE_SHE's giving me the stink eye when dirty thoughts about HIM_HER_L pop up...
+I've been continuing to meditate so NAME can attune to me, HE_SHE_L's joined in a few times now! I'm no NAME, but I can kind of feel our auras starting to play nice!
+SPECIES are quite rare, especially in the wild! Such a shame, they make for amazing sexual partners. They can use their aura to share their own pleasure with you!
+[end txt examine low]
+
+[txt examine medium]
+Me and NAME have started to form a really strong bond, it feels like such an honor for a SPECIES to respect you like this! Lucarios are known for being quite judgemental.
+Meditation sessions have become a frequent pastime for me and NAME. I imagine jamming with a band gives a similar non-verbal sensation, it's a very special feeling!
+[end txt examine medium]
+
+[txt examine high]
+I can feel a strange warm feeling come over me when NAME comes up to me... I think that's HIS_HER_L way of saying HE_SHE_L loves me using telepathy!
+I've become so in tune with NAME, I actually feel like we can communicate non-verbally now! I don't really hear anything, but can understand NAME's thoughts somehow.
+I've really fallen in love with NAME, I get butterflies in my stomach thinking about feeling each other's auras while I make love to HIM_HER_L... It's such an intimate experience!
+[end txt examine high]
+
+[txt examine max]
+I can feel a strange warm feeling come over me when NAME comes up to me... I think that's HIS_HER_L way of saying HE_SHE_L loves me using telepathy!
+I've become so in tune with NAME, I actually feel like we can communicate non-verbally now! I don't really hear anything, but can understand NAME's thoughts somehow.
+I've really fallen in love with NAME, I get butterflies in my stomach thinking about feeling each other's auras while I make love to HIM_HER_L... It's such an intimate experience!
+[end txt examine max]
+
+
+[txt pet new]
+I try some meditation to calm my aura for NAME and it seems to work. HE_SHE carefully comes to inspect me and lets me briefly scritch HIS_HER_L head!
+[end txt pet new]
+
+[txt pet low]
+I pet NAME and then gently reach for HIS_HER_L hands, holding them in mine. I stare into HIS_HER_L eyes and try to connect to HIM_HER_L, it's very intimate... NAME blushes and turns away!
+[end txt pet low]
+
+[txt pet medium]
+I rub NAME's cheeks and we rest our heads against each other... I let our auras meld and kiss HIM_HER_L on the forehead. It makes HIM_HER_L blush profusely!
+[end txt pet medium]
+
+[txt pet high]
+I sit down next to the campfire and put NAME on my lap, facing me. We rest our heads against each other while I intimately caress HIM_HER_L all over... This is how love feels!
+[end txt pet high]
+
+[txt pet max]
+I sit down next to the campfire and put NAME on my lap, facing me. We rest our heads against each other while I intimately caress HIM_HER_L all over... This is how love feels!
+[end txt pet max]
+
+
+[txt showoff low]
+I get the mood steamy by sharing indecent feelings with NAME through aura, as well as asking to see HIS_HER_L body.\nHIS_HER poise breaks and HE_SHE_L shows me all HIM_HER_L private parts!
+[end txt showoff low]
+
+[txt showoff medium]
+I gaze into NAME's eyes and communicate my desire to see HIS_HER_L sexy trained body through aura. HE_SHE finds it incredibly intimate and obliges... What a sight!
+[end txt showoff medium]
+
+[txt showoff medium x]
+I gaze into NAME's eyes and communicate my desire to see HIS_HER_L sexy trained body through aura. HE_SHE finds it incredibly intimate and obliges... What a sight!
+[end txt showoff medium x]
+
+[txt showoff high]
+NAME reads my mind before I can even ask, shusing me with HIS_HER_L paw and giving me an incredibly sensual showcase of HIS_HER_L body... I'm left speechless!
+[end txt showoff high]
+
+[txt showoff max]
+NAME reads my mind before I can even ask, shusing me with HIS_HER_L paw and giving me an incredibly sensual showcase of HIS_HER_L body... I'm left speechless!
+[end txt showoff max]
+
+
+[txt intimate high]
+[male]
+I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start jerking HIM_HER_L off. I gently tug on the clamps and feel HIS_HER_L aura spike!|NAME cums extremely hard and HIS_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!
+[female]
+I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start fingering HIM_HER_L. I gently tug on the clamps and feel HIM_HER_L aura spike!|NAME cums extremely hard and HIM_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!
+[end txt intimate high]
+
+[txt intimate max]
+[nongendered]
+All I want is be be deep inside NAME's body and soul at the same time. I get some pretty mild edibles from my secret stash and convince NAME to take one with me.|The effects come quick and we both get light-headed! The gentle buzz and making out makes our aura connection so incredibly deep, I can virtually talk with HIM_HER_L!|We loudly moan and exchange embarassing 'I love yous' as I mating-press fuck HIM_HER_L and cum deep inside... We roll on our sides and make out while the buzz settles!
+[male]
+I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start jerking HIM_HER_L off. I gently tug on the clamps and feel HIS_HER_L aura spike!|NAME cums extremely hard and HIS_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!
+[female]
+I know NAME's aura sensors are incredibly sensitive, so I get some nipple clamps I brought and sit HIM_HER_L down on my lap. HE_SHE looks slightly concerned, but trusts me on this...|NAME yelps as I clamp them on, but the shock quickly turns into uncontrolable moaning as I start fingering HIM_HER_L. I gently tug on the clamps and feel HIM_HER_L aura spike!|NAME cums extremely hard and HIM_HER_L aura sends a shock of pleasure through me, making me instantly cum as well. I take off the clamps and make out with HIM_HER_L for a bit!
+[end txt intimate max]
+
+[nongendered]
+
+
+[txt scene start high]
+NAME is as nervous as HE_SHE_L's excited when I close the tent, but as I reassure and kiss HIM_HER_L I feel HIS_HER_L aura soften up! I lay HIM_HER_L on top of me and gently introduce my dick...
+[end txt scene start high]
+
+[txt scene start max]
+NAME's aura flares up in lust as HE_SHE_L pushes me to the ground and vigorously makes out with me! I finger HIM_HER_L in the meantime and after a while turn around to 69 HIM_HER_L...
+[end txt scene start max]
+
+[txt scene end a high]
+Ah, h-hah... Wow! It's amazing how real of a connection there is when mating humanoid Mons, especially with first times... It's crazy how close they are to humans.
+W-whah... Hah, I-... I'm speechless, the aura stuff... The combination of first timing a SPECIES and the experience they communicate through it, it changes a man...
+[end txt scene end a high]
+
+[txt scene end a max]
+H-hah... M-my head is spinning... Arceus, the sensation of a SPECIES's aura during sex is unmatched, it's like having sex twice at the same time...
+[male]
+A-ah, fuck man...... I need a breather after that... NAME's juicy dick and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...
+[female]
+A-ah, fuck man...... I need a breather after that... NAME's tight pussy and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...
+[end txt scene end a max]
+
+[nongendered]
+
+[txt scene end b high]
+NAME and I full-body spoon while we catch our breaths, my semi-hard dick sandwiched in between HIS_HER_L thighs. After some sultry post-sex intimacy, we crawl outside...
+We pant and exchange 'I love yous' telepathically while holding hands, like a young couple of soulmates... We kiss deeply before getting up and going outside!
+[end txt scene end b high]
+
+[txt scene end b max]
+NAME's aura still flares and rages in a lustful haze, so I put HIM_HER_L on HIS_HER_L hands and knees and fuck HIM_HER_L anal until we're both a leaking whimpering mess...
+[male]
+I'm not yet satisfied and grab NAME's hips, making HIS_HER_L cock bounce while I aggressively fuck and pump another fat load inside HIS_HER_L ass! H-hah, better than humans...
+[female]
+I'm not yet satisfied and grab NAME's hips, making HIM_HER_L tits bounce while I aggressively fuck and pump another fat load inside HIM_HER_L womb! H-hah, better than humans...
+[end txt scene end b max]
+
+
+[nongendered]
+
+[[Sounds:]]
+
+[cry]
+lucario\snd_lucario_default.ogg
+[cry happy]
+lucario\snd_lucario_happy.ogg
+[cry x]
+lucario\snd_lucario_aroused.ogg
+[cry sad]
+lucario\snd_lucario_sad.ogg

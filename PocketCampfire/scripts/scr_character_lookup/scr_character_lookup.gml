@@ -62,7 +62,7 @@ function GetMonHeight(_species)
 		var _c = GetCharacterForSpecies(_species);
 		return is_undefined(_c) ? 0 : _c.mon_height;
 	}
-	return global.mon_height[? _species];
+	return global.mon_height[? _species.key];
 }
 
 function GetMonScale(_species)
@@ -72,7 +72,7 @@ function GetMonScale(_species)
 		var _c = GetCharacterForSpecies(_species);
 		return is_undefined(_c) ? 1 : _c.mon_scale;
 	}
-	return global.mon_scale[? _species];
+	return global.mon_scale[? _species.key];
 }
 
 function GetMonBgHeight(_species)
@@ -82,7 +82,7 @@ function GetMonBgHeight(_species)
 		var _c = GetCharacterForSpecies(_species);
 		return is_undefined(_c) ? 0 : _c.bg_height;
 	}
-	return global.interact_bg_height[? _species];
+	return global.interact_bg_height[? _species.key];
 }
 
 function SameSpecies(_a, _b)

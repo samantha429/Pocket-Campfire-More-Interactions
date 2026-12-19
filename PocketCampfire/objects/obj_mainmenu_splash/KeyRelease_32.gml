@@ -8,7 +8,7 @@ if(mon_count > 0) mon = ds_list_find_value(global.ds_mon, mon_id);
 
 if(mon == noone || mon == -1)
 {
-	mon_species = SPECIES.NICKIT;
+	mon_species = global.characters[0];
 	mon_gender = irandom_range(0, 1) == 0 ? GENDERS.F : GENDERS.M;
 }
 else
@@ -44,6 +44,8 @@ gender_text = mon_gender == GENDERS.M ? "m" : "f";
 mon_sprite = scr_get_mon_sprite(mon_species, mon_gender)
 
 var _y_offset = 0;
+// TODO: Figure out what this offset means
+/*
 switch(mon_species)
 {
 	case SPECIES.NICKIT:
@@ -51,6 +53,7 @@ switch(mon_species)
 	case SPECIES.VULPIX:
 		_y_offset = 10;
 }
+*/
 
 mon_x = (global.game_width * 0.7);
 mon_y = global.game_height + _y_offset; // - (global.game_height * mon_height)

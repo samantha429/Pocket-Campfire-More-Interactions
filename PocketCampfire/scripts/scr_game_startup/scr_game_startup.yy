@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_game_startup",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_game_startup",
+  "parent":{
+    "name":"_Core",
+    "path":"folders/Scripts/_Core.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

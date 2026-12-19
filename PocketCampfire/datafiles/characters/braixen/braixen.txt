@@ -12,34 +12,287 @@ Braixen
 [bg height]
 0.5
 
+[menu offset]
+0
+
+[berries]
+cheri
+[end berries]
+
 [gender]
 mf
 
-[[Scene Modes:]]
+[[Sprites:]]
 
-[mode]
-[name]
-Oral
-[prefix]
-oral
-[phases]
-5
-[end mode]
+[spr camp]
+braixen\Camp.png
 
-[mode]
-[name]
-Sex
-[prefix]
-sex
-[phases]
-5
-[end mode]
+[male]
+[spr interact new]
+braixen\male\spr_new.png
+[spr interact new happy]
+braixen\male\spr_new_happy.png
+[spr interact new angry]
+braixen\male\spr_new_angry.png
+[spr interact]
+braixen\male\spr_neutral.png
+[spr interact x cover]
+braixen\male\spr_low_x.png
+[spr interact x]
+braixen\male\spr_neutral_x.png
+[spr interact happy]
+braixen\male\spr_neutral_happy.png
+[spr interact happy x cover]
+braixen\male\spr_low_happy_x.png
+[spr interact happy x]
+braixen\male\spr_neutral_happy_x.png
+[spr interact angry]
+braixen\male\spr_neutral_angry.png
+[spr showoff]
+braixen\male\spr_showoff_low.png
+[spr showoff x]
+braixen\male\spr_showoff_low_x.png
+[spr play 1]
+braixen\male\spr_intimate.png
+[spr play 2]
+braixen\male\spr_intimate_2.png
+[spr interact max]
+braixen\male\spr_high.png
+[spr interact max x]
+braixen\male\spr_high_x.png
+[spr interact max happy]
+braixen\male\spr_high_happy.png
+[spr interact max happy x]
+braixen\male\spr_high_happy_x.png
+[spr interact max angry]
+braixen\male\spr_high_angry.png
+[spr showoff max]
+braixen\male\spr_showoff.png
+[spr showoff max x]
+braixen\male\spr_showoff_x.png
+[spr play max 1]
+braixen\male\spr_intimate_high.png
+[spr play max 2]
+braixen\male\spr_intimate_high_2.png
 
-[mode]
-[name]
-Anal
-[prefix]
-anal
-[phases]
-5
-[end mode]
+
+[female]
+[spr interact new]
+braixen\female\spr_new.png
+[spr interact new happy]
+braixen\female\spr_new_happy.png
+[spr interact new angry]
+braixen\female\spr_new_angry.png
+[spr interact]
+braixen\female\spr_neutral.png
+[spr interact x cover]
+braixen\female\spr_low_x.png
+[spr interact x]
+braixen\female\spr_neutral_x.png
+[spr interact happy]
+braixen\female\spr_neutral_happy.png
+[spr interact happy x cover]
+braixen\female\spr_low_happy_x.png
+[spr interact happy x]
+braixen\female\spr_neutral_happy_x.png
+[spr interact angry]
+braixen\female\spr_neutral_angry.png
+[spr showoff]
+braixen\female\spr_showoff_low.png
+[spr showoff x]
+braixen\female\spr_showoff_low_x.png
+[spr play 1]
+braixen\female\spr_intimate.png
+[spr play 2]
+braixen\female\spr_intimate_2.png
+[spr interact max]
+braixen\female\spr_high.png
+[spr interact max x]
+braixen\female\spr_high_x.png
+[spr interact max happy]
+braixen\female\spr_high_happy.png
+[spr interact max happy x]
+braixen\female\spr_high_happy_x.png
+[spr interact max angry]
+braixen\female\spr_high_angry.png
+[spr showoff max]
+braixen\female\spr_showoff.png
+[spr showoff max x]
+braixen\female\spr_showoff_x.png
+[spr play max 1]
+braixen\female\spr_intimate_high.png
+[spr play max 2]
+braixen\female\spr_intimate_high_2.png
+
+
+[nongendered]
+
+
+[[Localisation:]]
+
+
+[txt chat new]
+I pick up a stick and make some sweeping motions with it. NAME looks puzzled at first, but joins in to mimic me! This trick is a great way to bond with their species.
+FAIL I try and reach my hand to NAME so HE_SHE_L can sniff it, but HE_SHE_L whacks it with HIM_HER_L stick! Ouch, rude!
+[end txt chat new]
+
+[txt chat low]
+NAME is doing a little dance rehearsal and I join in.\nShe giggles and we have a silly little dance session!
+I find a stick from the woods and challenge NAME to a swordfight! HE_SHE accepts and proceeds to kick my ass at it... The bruises were worth the fun!
+[end txt chat low]
+
+[txt chat medium]
+NAME stares at my portable speaker and looks at me with puppy eyes... I turn the thing on, put on a playlist and dance to a few songs with HIM_HER_L!
+I find a stick from the woods and challenge NAME to a swordfight! HE_SHE accepts and proceeds to kick my ass at it... The bruises were worth the fun!
+[end txt chat medium]
+
+[txt chat high]
+NAME stares at my portable speaker and looks at me with puppy eyes... I turn the thing on, put on a playlist and dance to a few songs with HIM_HER_L!
+I remember I brought this fictional spellbook I borrowed and study it with NAME. We play pretend wizards, but NAME ACTUALLY manages to pulls off a few fire spells!
+[end txt chat high]
+
+[txt chat max]
+NAME stares at my portable speaker and looks at me with puppy eyes... I turn the thing on, put on a playlist and dance to a few songs with HIM_HER_L!
+I remember I brought this fictional spellbook I borrowed and study it with NAME. We play pretend wizards, but NAME ACTUALLY manages to pulls off a few fire spells!
+[end txt chat max]
+
+
+[txt examine new]
+I definitely know what people mean with NAME generally having a fiery temper at first... HE_SHE scolds me constantly!
+NAME is sitting alone on a treestump, drawing some scribbles in the sand with HIS_HER_L stick. Maybe I should go chat a bit with HIM_HER_L.
+SPECIES are somewhat common around these woods. I've had sex with them before, something about their charismatic energy is so incredibly captivating...
+[end txt examine new]
+
+[txt examine low]
+NAME and I occasionally get together for little dance performances now! We're not on hugging terms yet, but we're bonding rapidly!
+NAME is sitting alone on a treestump, drawing some scribbles in the sand with HIS_HER_L stick. Maybe I should go chat a bit with HIM_HER_L.
+SPECIES are somewhat common around these woods. I've had sex with them before, something about their charismatic energy is so incredibly captivating...
+[end txt examine low]
+
+[txt examine medium]
+NAME has become very prolific at hugging me and dragging me off to show things! It's incredibly cute.
+It's becoming increasingly obvious that NAME has a crush on me! HIM_HER species shows signs of attraction very similarly to humans, but with more energy and excitement.
+[end txt examine medium]
+
+[txt examine high]
+NAME is constantly excited to do things with me and lights up whenever I'm near. I think HE_SHE_L's my biggest fan, it's incredibly flattering!
+I'm absolutely positively sure NAME is into me now, HE_SHE_L's asking for my attention constantly and holds my hand whenever HE_SHE_L can!
+I've really fallen in love with NAME's bubbly personality and I'm melting at the thought of slamming my fat dick inside such a charismatic sweetheart...
+[end txt examine high]
+
+[txt examine max]
+NAME is constantly excited to do things with me and lights up whenever I'm near. I think HE_SHE_L's my biggest fan, it's incredibly flattering!
+I'm absolutely positively sure NAME is into me now, HE_SHE_L's asking for my attention constantly and holds my hand whenever HE_SHE_L can!
+I've really fallen in love with NAME's bubbly personality and I'm melting at the thought of slamming my fat dick inside such a charismatic sweetheart...
+[end txt examine max]
+
+
+[txt pet new]
+NAME dropped HIS_HER_L stick, so I walk up to HIM_HER_L to return it. I put it back in HIS_HER_L tail and give HIM_HER_L a head pat. HE_SHE looks both embarrassed and grateful!
+[end txt pet new]
+
+[txt pet low]
+I gently stroke NAME's long ears and ruffle HIS_HER_L white cheek fur, HE_SHE_L's trying hard to not show HE_SHE_L's loving it!
+[end txt pet low]
+
+[txt pet medium]
+I sit NAME down and get on my knees, after which I pretty up HIS_HER_L ear tufts and skirt. When done, HE_SHE_L gets up and does a supermodel pose... Cute!
+[end txt pet medium]
+
+[txt pet high]
+I get some fur product made for fire 'Mons from my tent and massage it into NAME's soft yellow fur... When done, HE_SHE_L inspects it and beams over how pretty it looks!
+[end txt pet high]
+
+[txt pet max]
+I get some fur product made for fire 'Mons from my tent and massage it into NAME's soft yellow fur... When done, HE_SHE_L inspects it and beams over how pretty it looks!
+[end txt pet max]
+
+
+[txt showoff low]
+I pretty up NAME's fur skirt and tell HIS_HER_L it looks beautiful, after which I ask if I can see under it. HE_SHE blushes and hesitates, but gives me a naughty peek!
+[end txt showoff low]
+
+[txt showoff medium]
+I ask NAME if HE_SHE_L can do a more 'grown up' dance for me and HE_SHE_L giggles at the request! HE_SHE sways HIS_HER_L hips and gives me some very arousing dance moves...
+[end txt showoff medium]
+
+[txt showoff medium x]
+I ask NAME if HE_SHE_L can do a more 'grown up' dance for me and HE_SHE_L giggles at the request! HE_SHE sways HIS_HER_L hips and gives me some very arousing dance moves...
+[end txt showoff medium x]
+
+[txt showoff high]
+Since NAME loves to dance, I ask if HE_SHE_L knows how to lap dance as well... HE_SHE gives a naughty look and sits me down, before giving me the performance of a lifetime!
+[end txt showoff high]
+
+[txt showoff max]
+Since NAME loves to dance, I ask if HE_SHE_L knows how to lap dance as well... HE_SHE gives a naughty look and sits me down, before giving me the performance of a lifetime!
+[end txt showoff max]
+
+
+[txt intimate high]
+[male]
+I take NAME's stick from HIS_HER_L tail and hold it against HIS_HER_L nose, pushing HIM_HER_L down onto HIS_HER_L back. I lube the warm side up and swirl it around HIS_HER_L cute little boy hole.|I push the thing inside as far as is goes, making HIM_HER_L grit HIS_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIS_HER_L loud moaning as I fuck HIS_HER_L tight hole with the stick.|The prostate pounding makes HIM_HER_L orgasm and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIS_HER_L tail... Hot!
+[female]
+I take NAME's stick from HIM_HER_L tail and hold it against HIM_HER_L nose, pushing HIM_HER_L down onto HIM_HER_L back. I lube the warm side up and swirl it around HIM_HER_L swollen wet pussy.|I push the thing inside as far as is goes, making HIM_HER_L grit HIM_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIM_HER_L loud moaning as I fuck HIM_HER_L tight hole with the stick.|The girth makes HIM_HER_L orgasm multiple times and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIM_HER_L tail... Hot!
+[end txt intimate high]
+
+[txt intimate max]
+[nongendered]
+Since NAME enjoys dancing and performing, I get some incredibly slutty lingerie from my suitcase and put it on HIM_HER_L. I take a pic and HE_SHE_L flusters when I show HIM_HER_L!|I sit down and ask for a special dance, seconds later I'm getting the lapdance of my dreams... I smack HIS_HER_L ass and runs my hands along HIM_HER_L while HE_SHE_L wiggles HIS_HER_L_ ass.|After a while we face each other and begin to fuck, sitting cowgirl position. We both orgasm extremely quickly due to the buildup and make out afterwards!
+[male]
+I take NAME's stick from HIS_HER_L tail and hold it against HIS_HER_L nose, pushing HIM_HER_L down onto HIS_HER_L back. I lube the warm side up and swirl it around HIS_HER_L cute little boy hole.|I push the thing inside as far as is goes, making HIM_HER_L grit HIS_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIS_HER_L loud moaning as I fuck HIS_HER_L tight hole with the stick.|The prostate pounding makes HIM_HER_L orgasm and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIS_HER_L tail... Hot!
+[female]
+I take NAME's stick from HIM_HER_L tail and hold it against HIM_HER_L nose, pushing HIM_HER_L down onto HIM_HER_L back. I lube the warm side up and swirl it around HIM_HER_L swollen wet pussy.|I push the thing inside as far as is goes, making HIM_HER_L grit HIM_HER_L teeth while HE_SHE_L adjusts to it. I start jerking off to HIM_HER_L loud moaning as I fuck HIM_HER_L tight hole with the stick.|The girth makes HIM_HER_L orgasm multiple times and I remove the stick, cumming on it and letting it drip on HIS_HER_L cute face. HE_SHE then takes it back in puts it in HIM_HER_L tail... Hot!
+[end txt intimate max]
+
+[nongendered]
+
+
+[txt scene start high]
+NAME's flamboyant demeanor makes place for nerves as we get ready for our first time! I romantically make out with HIM_HER_L to ease the mood before we begin...
+[end txt scene start high]
+
+[txt scene start max]
+As soon as I close the tent, NAME's paw guides and undresses me while HE_SHE_L gives me a touchy private dance. By the time HE_SHE_L's done my dick is rock hard and ready!
+[end txt scene start max]
+
+[txt scene end a high]
+Ah, h-hah... Wow! It's amazing how real of a connection there is when mating humanoid Mons, especially with first times... It's crazy how close they are to humans.
+F-fuck, ahh... I'm telling you, first timing a SPECIES really feels like losing your virginity to your college crush... Something about it makes you feel young again!
+[end txt scene end a high]
+
+[txt scene end a max]
+Hah, h-holy shit... It's like SPECIESs simply evolved to be dicked by humans, they're too damn perfect. Their cute mannerisms, sexy body and internal temperature...
+[male]
+A-ah, fuck man...... I need a breather after that... NAME's juicy dick and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...
+[female]
+A-ah, fuck man...... I need a breather after that... NAME's tight pussy and mouth-watering figure are so fucking hot, I could keep railing HIM_HER_L all day...
+[end txt scene end a max]
+
+[nongendered]
+
+[txt scene end b high]
+NAME and I full-body spoon while we catch our breaths, my semi-hard dick sandwiched in between HIS_HER_L thighs. After some sultry post-sex intimacy, we crawl outside...
+NAME gets sweetly emotional from the hormones and cries crocodile tears with an embarrassed smile on HIS_HER_L face! We laugh and hug firmly before going back outside.
+[end txt scene end b high]
+
+[txt scene end b max]
+NAME mischievously grabs my dick and jerks me off until I cum a second time, covering me in my own spunk! I make HIM_HER_L lick it up, after which we go outside...
+[male]
+I'm not yet satisfied and grab NAME's hips, making HIS_HER_L cock bounce while I aggressively fuck and pump another fat load inside HIS_HER_L ass! H-hah, better than humans...
+[female]
+I'm not yet satisfied and grab NAME's hips, making HIM_HER_L tits bounce while I aggressively fuck and pump another fat load inside HIM_HER_L womb! H-hah, better than humans...
+[end txt scene end b max]
+
+[nongendered]
+
+[[Sounds:]]
+
+[cry]
+braixen\snd_braixen_default.ogg
+[cry happy]
+braixen\snd_braixen_happy.ogg
+[cry x]
+braixen\snd_braixen_aroused.ogg
+[cry sad]
+braixen\snd_braixen_sad.ogg

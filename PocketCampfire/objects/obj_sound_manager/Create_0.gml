@@ -62,6 +62,8 @@ ds_map_add(_mon_cries_zoroark, MON_CRIES.SAD, snd_zoroark_sad);
 
 
 mon_cries = ds_map_create();
+// TODO: Add sounds variable
+/*
 ds_map_add(mon_cries, SPECIES.NICKIT, _mon_cries_nickit);
 ds_map_add(mon_cries, SPECIES.VULPIX, _mon_cries_vulpix);
 ds_map_add(mon_cries, SPECIES.ALOLANVULPIX, _mon_cries_vulpix);
@@ -69,6 +71,7 @@ ds_map_add(mon_cries, SPECIES.LUCARIO, _mon_cries_lucario);
 ds_map_add(mon_cries, SPECIES.CINDERACE, _mon_cries_cinderace);
 ds_map_add(mon_cries, SPECIES.BRAIXEN, _mon_cries_braixen);
 ds_map_add(mon_cries, SPECIES.ZOROARK, _mon_cries_zoroark);
+*/
 
 
 music_playing = snd_music_camp;

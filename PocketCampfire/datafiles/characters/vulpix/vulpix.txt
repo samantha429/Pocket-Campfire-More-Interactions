@@ -12,25 +12,297 @@ Vulpix
 [bg height]
 0
 
+[menu offset]
+10
+
+[berries]
+cheri
+[end berries]
+
 [gender]
 mf
 
-[[Scene Modes:]]
+[[Sprites:]]
 
-[mode]
-[name]
-Oral
-[prefix]
-oral
-[phases]
-5
-[end mode]
+[spr camp]
+vulpix\Camp.png
 
-[mode]
-[name]
-Sex
-[prefix]
-sex
-[phases]
-5
-[end mode]
+[male]
+[spr interact new]
+vulpix\male\spr_new.png
+[spr interact new happy]
+vulpix\male\spr_new_happy.png
+[spr interact new angry]
+vulpix\male\spr_new_angry.png
+[spr interact]
+vulpix\male\spr_neutral.png
+[spr interact x cover]
+vulpix\male\spr_low_x.png
+[spr interact x]
+vulpix\male\spr_neutral_x.png
+[spr interact happy]
+vulpix\male\spr_neutral_happy.png
+[spr interact happy x cover]
+vulpix\male\spr_low_happy_x.png
+[spr interact happy x]
+vulpix\male\spr_neutral_happy_x.png
+[spr interact angry]
+vulpix\male\spr_neutral_angry.png
+[spr showoff]
+vulpix\male\spr_showoff_low.png
+[spr showoff x]
+vulpix\male\spr_showoff_low_x.png
+[spr play 1]
+vulpix\male\spr_intimate.png
+[spr play 2]
+vulpix\male\spr_intimate_2.png
+[spr interact max]
+vulpix\male\spr_high.png
+[spr interact max x]
+vulpix\male\spr_high_x.png
+[spr interact max happy]
+vulpix\male\spr_high_happy.png
+[spr interact max happy x]
+vulpix\male\spr_high_happy_x.png
+[spr interact max angry]
+vulpix\male\spr_high_angry.png
+[spr showoff max]
+vulpix\male\spr_showoff.png
+[spr showoff max x]
+vulpix\male\spr_showoff_x.png
+[spr play max 1]
+vulpix\male\spr_intimate_high.png
+[spr play max 2]
+vulpix\male\spr_intimate_high_2.png
+
+
+[female]
+[spr interact new]
+vulpix\female\spr_new.png
+[spr interact new happy]
+vulpix\female\spr_new_happy.png
+[spr interact new angry]
+vulpix\female\spr_new_angry.png
+[spr interact]
+vulpix\female\spr_neutral.png
+[spr interact x cover]
+vulpix\female\spr_low_x.png
+[spr interact x]
+vulpix\female\spr_neutral_x.png
+[spr interact happy]
+vulpix\female\spr_neutral_happy.png
+[spr interact happy x cover]
+vulpix\female\spr_low_happy_x.png
+[spr interact happy x]
+vulpix\female\spr_neutral_happy_x.png
+[spr interact angry]
+vulpix\female\spr_neutral_angry.png
+[spr showoff]
+vulpix\female\spr_showoff_low.png
+[spr showoff x]
+vulpix\female\spr_showoff_low_x.png
+[spr play 1]
+vulpix\female\spr_intimate.png
+[spr play 2]
+vulpix\female\spr_intimate_2.png
+[spr interact max]
+vulpix\female\spr_high.png
+[spr interact max x]
+vulpix\female\spr_high_x.png
+[spr interact max happy]
+vulpix\female\spr_high_happy.png
+[spr interact max happy x]
+vulpix\female\spr_high_happy_x.png
+[spr interact max angry]
+vulpix\female\spr_high_angry.png
+[spr showoff max]
+vulpix\female\spr_showoff.png
+[spr showoff max x]
+vulpix\female\spr_showoff_x.png
+[spr play max 1]
+vulpix\female\spr_intimate_high.png
+[spr play max 2]
+vulpix\female\spr_intimate_high_2.png
+
+
+[nongendered]
+
+
+[[Localisation:]]
+
+
+[txt chat new]
+I give a spicy berry to NAME, their species loves them. Giving one is a token of appreciation, and it seems to work like a charm! This should definitely help us bond.
+FAIL I try to approach NAME with my hand, but HE_SHE_L shoots cinders at it! Ouch, quick! Lukewarm water!
+[end txt chat new]
+
+[txt chat low]
+I give NAME a ball of red yarn for the occasion a one would show up, HE_SHE_L starts playing with it immediately! They're not really feline, but SPECIESes love this stuff.
+I ask NAME to help me light up the campfire and HE_SHE_L takes care of it without much effort. HE_SHE gloats proudly, that saves a lot of work!
+[end txt chat low]
+
+[txt chat medium]
+I give NAME a ball of red yarn for the occasion a one would show up, HE_SHE_L starts playing with it immediately! They're not really feline, but SPECIESes love this stuff.
+I get a fantasy book I've been reading from my tent and narrate for NAME while HE_SHE_L lays on my lap. HE_SHE pays close attention at first, but starts nodding off after a while!
+[end txt chat medium]
+
+[txt chat high]
+NAME seems more interested in playing rather than talking, so I get a feather-like string toy from my tent and play with HIM_HER_L! Man, SPECIESes really are just fire cats...
+I get a fantasy book I've been reading from my tent and narrate for NAME while HE_SHE_L lays on my lap. HE_SHE pays close attention at first, but starts nodding off after a while!
+[end txt chat high]
+
+[txt chat max]
+NAME seems more interested in playing rather than talking, so I get a feather-like string toy from my tent and play with HIM_HER_L! Man, SPECIESes really are just fire cats...
+I get a fantasy book I've been reading from my tent and narrate for NAME while HE_SHE_L lays on my lap. HE_SHE pays close attention at first, but starts nodding off after a while!
+[end txt chat max]
+
+
+[txt examine new]
+SPECIESes are known for being vain and skittish in the wild, but they can become very faithful mates if given time. This one? Yeah, definitely still vain.
+NAME is spewing cinders at the grass in boredom... \nI should distract HIM_HER_L with some attention before my camp goes up in flames.
+SPECIESes are common around here and a personal favourite of mine! Their internal body heat always makes me cum almost instantly, it's like they're MADE to be fucked...
+[end txt examine new]
+
+[txt examine low]
+NAME has recently shown a tendency to sit on my lap when I pull out the comfy blanket. Taking naps together has been a great bonding experience!
+NAME is spewing cinders at the grass in boredom...\nI should distract HIM_HER_L with some attention before my camp goes up in flames.
+SPECIESes are common around here and a personal favourite of mine! Their internal body heat always makes me cum almost instantly, it's like they're MADE to be fucked...
+[end txt examine low]
+
+[txt examine medium]
+NAME has started to sneak into my tent at night to lay together with me on my comfy bed! HE_SHE's just like a cat, and HE_SHE_L's so warm... I absolutely love it.
+NAME has started to help out with maintaining the campfire more often. SPECIESes are normally pretty lazy,\nso HIM_HER_L putting in the effort like that is a sign of respect!
+[end txt examine medium]
+
+[txt examine high]
+NAME no longer has to sneak into my tent anymore, it's now normal for HIM_HER_L to sleep against my naked body during the night or naps. It's so incredibly cute and pleasant!
+I'm pretty sure I've fully earned NAME's respect, which is no small feat considering HIM_HER_L species' usually vain temper!
+I've really fallen in love with NAME, I feel like I can't sleep without HIS_HER_L soft warm body anymore! That, and I'm REALLY excited to stick my dick in it as well...
+[end txt examine high]
+
+[txt examine max]
+NAME no longer has to sneak into my tent anymore, it's now normal for HIM_HER_L to sleep against my naked body during the night or naps. It's so incredibly cute and pleasant!
+I'm pretty sure I've fully earned NAME's respect, which is no small feat considering HIM_HER_L species' usually vain temper!
+I've really fallen in love with NAME, I feel like I can't sleep without HIS_HER_L soft warm body anymore! That, and I'm REALLY excited to stick my dick in it as well...
+[end txt examine max]
+
+
+[txt pet new]
+NAME's fur has been rough and tangled since HE_SHE_L came to the camp! HE_SHE lets me carefully fix it up with a comb... Rare for a SPECIES to be this trusting right away!
+[end txt pet new]
+
+[txt pet low]
+I put a super comfortable blanket from my tent on my lap and coax NAME to sit on it. HE_SHE can't resist how comfy it looks and lets me pet HIM_HER_L as HE_SHE_L takes a nap on it!
+[end txt pet low]
+
+[txt pet medium]
+NAME sleepily walks up to me and takes a lovely nap on my lap, while I run my hand over HIS_HER_L soft warm body!\nFire types really are the best cuddle partners...
+[end txt pet medium]
+
+[txt pet high]
+NAME smiles and hops onto my lap, laying on HIS_HER_L back to ask for tummy scratchies. I run my hands over HIS_HER_L warm body as HE_SHE_L falls soundly asleep against my body!
+[end txt pet high]
+
+[txt pet max]
+NAME smiles and hops onto my lap, laying on HIS_HER_L back to ask for tummy scratchies. I run my hands over HIS_HER_L warm body as HE_SHE_L falls soundly asleep against my body!
+[end txt pet max]
+
+
+[txt showoff low]
+I compliment NAME on HIS_HER_L beautiful soft coat and plead HIM_HER_L to show HIS_HER_L backside too. HE_SHE looks embarassed,\nbut shows me HIS_HER_L cute little vulpine rear!
+[end txt showoff low]
+
+[txt showoff medium]
+[male]
+I ask NAME if HE_SHE_L can be a good boy for me and show off HIS_HER_L cute little body. Being called a good boy makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!
+[female]
+I ask NAME if HE_SHE_L can be a good girl for me and show off HIM_HER_L cute little body. Being called a good girl makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!
+[nongendered]
+[end txt showoff medium]
+
+[txt showoff medium x]
+[male]
+I ask NAME if HE_SHE_L can be a good boy for me and show off HIS_HER_L cute little body. Being called a good boy makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!
+[female]
+I ask NAME if HE_SHE_L can be a good girl for me and show off HIM_HER_L cute little body. Being called a good girl makes HIM_HER_L reel and HE_SHE_L strikes me a really nice pose to look at!
+[nongendered]
+[end txt showoff medium x]
+
+[txt showoff high]
+I stroke NAME's hips and ask if I can get a closer look at HIS_HER_L body... HE_SHE blushes, nods and poses, letting me get my face real close to HIS_HER_L heat-radiating body!
+[end txt showoff high]
+
+[txt showoff max]
+I stroke NAME's hips and ask if I can get a closer look at HIS_HER_L body... HE_SHE blushes, nods and poses, letting me get my face real close to HIS_HER_L heat-radiating body!
+[end txt showoff max]
+
+
+[txt intimate high]
+[male]
+I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.|I take the bottle and leak the freezing lube onto NAME's searing hot dick and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!|I jerk both of us off using the cold lube and reapply it regularly, making us both empty our nuts all over each other. That was pretty cool... Literally!
+[female]
+I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.|I take the bottle and leak the freezing lube onto NAME's searing hot pussy and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!|I jerk myself off and finger NAME with the cold lube, making both of us release our bodily fluids all over each other. That was pretty cool... Literally!
+[end txt intimate high]
+
+[txt intimate max]
+[male]
+I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.|I take the bottle and leak the freezing lube onto NAME's searing hot dick and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!|I jerk both of us off using the cold lube and reapply it regularly, making us both empty our nuts all over each other. That was pretty cool... Literally!
+The hot sensation of fucking a SPECIES is so amazing, I can't stop thinking about it. I make out with NAME and then lay HIM_HER_L on HIS_HER_L belly, spreading HIS_HER_L asscheeks.|HE_SHE huffs in pleasure as I lube up and slide my warm cock inside, the intense heat is making it sensitive and tingly! I let out a gutteral moan as I start pumping HIS_HER_L cute hole.|I grab HIS_HER_L waist and lift HIM_HER_L to my chest, using HIM_HER_L as a sleeve before cumming deep inside HIS_HER_L hot body! I feel NAME's cum drip on my legs as well...
+[female]
+I think of something fun to do with NAME and decide on trying some temperature play. I plunge a sealed bottle of water-based lube in ice water and get HIM_HER_L ready.|I take the bottle and leak the freezing lube onto NAME's searing hot pussy and butthole, making it sizzle and evaporate. NAME shrieks in pleasure!|I jerk myself off and finger NAME with the cold lube, making both of us release our bodily fluids all over each other. That was pretty cool... Literally!
+The hot sensation of fucking a SPECIES is so amazing, I can't stop thinking about it. I make out with NAME and then lay HIM_HER_L on HIM_HER_L belly, spreading HIM_HER_L asscheeks.|HE_SHE huffs in pleasure as I lube up and slide my warm cock inside, the intense heat is making it sensitive and tingly! I let out a gutteral moan as I start pumping HIM_HER_L cute hole.|I grab HIM_HER_L waist and lift HIM_HER_L to my chest, using HIM_HER_L as a sleeve before cumming deep inside HIM_HER_L hot body! I feel NAME's pussy drip on my legs as well...
+[end txt intimate max]
+
+[nongendered]
+
+
+[txt scene start high]
+NAME is shakingly anxious about mating for the first time, so I take it slow by kissing, petting and stroking HIS_HER_L body. When HE_SHE_L's ready for oral, I get HIM_HER_L in position...
+[end txt scene start high]
+
+[txt scene start max]
+When I close the tent, NAME heats up considerably and rubs HIS_HER_L genitals against me. HE_SHE_L huffs and moans as I play with them a bit and press my dick in HIS_HER_L face...
+[end txt scene start max]
+
+[txt scene end a high]
+Ah, h-hah... Wow! It's incredible how intimate and romantic mating a small quadruped like NAME can get, especially when it's a first time...
+Hah, a-ah... Oh, my heart... The incredible intimacy, the way NAME whined in pleasure and emotion from having HIS_HER_L cherry popped by me... It's too sweet to handle!
+[end txt scene end a high]
+
+[txt scene end a max]
+G-grahh, fuck... I can simply not get enough of fucking SPECIESes, their little hot bodies are perfect cock sleeves and the intense heat inside them is amazing.
+[male]
+H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine dick and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...
+[female]
+H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine pussy and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...
+[end txt scene end a max]
+
+[nongendered]
+
+[txt scene end b high]
+I stroke and kiss NAME's little quadrupedal body while HE_SHE_L whimpers and moans into my chest... I pick up and carry the poor exhausted thing outside!
+NAME gets sweetly emotional from the hormones and sniffles with an embarassed smile on HIM_HER_L face! I hold HIM_HER_L tight and kiss HIM_HER_L, after which I carry HIM_HER_L out of the tent...
+[end txt scene end b high]
+
+[txt scene end b max]
+The sight of my cum oozing out of NAME's little vulpine body causes me to slam-fuck and fill HIM_HER_L other hole as well! H-hah, fuck... I love mating quadrupeds...
+[male]
+NAME gives me a hazy lustful look, moaning for more! I comply and rearrange HIS_HER_L searing hot insides once more, blasting HIS_HER_L little ass full with my seed...
+[female]
+NAME gives me a hazy lustful look, moaning for more! I comply and rearrange HIS_HER_L searing hot insides once more, blasting HIS_HER_L little womb full with my seed...
+[nongendered]
+[end txt scene end b max]
+
+[[Sounds:]]
+
+[cry]
+vulpix\snd_vulpix_default.ogg
+[cry happy]
+vulpix\snd_vulpix_happy.ogg
+[cry x]
+vulpix\snd_vulpix_aroused.ogg
+[cry sad]
+vulpix\snd_vulpix_sad.ogg
+
+
+[nongendered]

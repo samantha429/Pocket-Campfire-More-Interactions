@@ -9,7 +9,7 @@ function scr_cook(_ingredients)
 	
 	// Set up the species list and total meal effects
 	var _ds_mon_scores = ds_map_create();
-	for(var _i = 0; _i < SPECIES.AMOUNT; _i++) ds_map_add(_ds_mon_scores, _i, 1);
+	for(var _i = 0; _i < array_length(global.characters); _i++) ds_map_add(_ds_mon_scores, (global.characters[_i].key), 1);
 	var _unique_ingredients = array_unique(_ingredients);
 	var _unique_ingredient_count = array_length(_unique_ingredients);
 	if(array_contains(_ingredients, 0)) _unique_ingredient_count--;
@@ -47,17 +47,24 @@ function scr_cook(_ingredients)
 				break;
 				
 			case ITEM.ORAN_BERRY:
+				// TODO: Mon tracking bonuses
+				/*
 				_ds_mon_scores[? SPECIES.ALOLANVULPIX] += 1;
 				_ds_mon_scores[? SPECIES.LUCARIO] += 1;
+				*/
 				break;
 			case ITEM.CHERI_BERRY:
+				/*
 				_ds_mon_scores[? SPECIES.CINDERACE] += 1;
 				_ds_mon_scores[? SPECIES.VULPIX] += 1;
 				_ds_mon_scores[? SPECIES.BRAIXEN] += 1;
+				*/
 				break;
 			case ITEM.COLBUR_BERRY:
+				/*
 				_ds_mon_scores[? SPECIES.NICKIT] += 1;
 				_ds_mon_scores[? SPECIES.ZOROARK] += 1;
+				*/
 				break;
 			case ITEM.KEBIA_BERRY:
 				_female += 2;
@@ -76,8 +83,10 @@ function scr_cook(_ingredients)
 				_affection += 6;
 				break;
 			case ITEM.ENIGMA_BERRY:
+				/*
 				switch(_i_item)
 				{
+					
 					case 0: _guarantied_species = SPECIES.ALOLANVULPIX; break;
 					case 1: _guarantied_species = SPECIES.BRAIXEN; break;
 					case 2: _guarantied_species = SPECIES.CINDERACE; break;
@@ -92,7 +101,9 @@ function scr_cook(_ingredients)
 						_guarantied_species = _spawnable[irandom(array_length(_spawnable) - 1)];
 						break;
 					}
+				
 				}
+				*/
 				break;
 		}
 	}
@@ -103,7 +114,7 @@ function scr_cook(_ingredients)
 	for(var _c = 0; _c < array_length(global.characters); _c++)
 	{
 		var _char = global.characters[_c];
-		var _char_species = GetSpeciesFromKey(_char.key);
+		var _char_species = GetCharacterByKey(_char.key);
 
 		if(!is_string(_char_species)) { continue; }   // built-in species are scored above
 
@@ -170,11 +181,11 @@ function scr_cook(_ingredients)
 		// Go over each species and based on points scored, add X times to the species list
 		for(var _i_species = 0; _i_species < ds_map_size(_ds_mon_scores); _i_species++)
 		{
-			var _points = _ds_mon_scores[? _i_species];
+			var _points = _ds_mon_scores[? global.characters[_i_species].key];
 			if(_points == 0) continue;
 			
 			// For each point, add 'Mon X times
-			for(var _x = 0; _x < _points; _x++) array_push(_species_list, _i_species);
+			for(var _x = 0; _x < _points; _x++) array_push(_species_list, global.characters[_i_species].key);
 		}
 		
 		// MODDED: modded characters join the list with the points worked out above
@@ -186,7 +197,7 @@ function scr_cook(_ingredients)
 		// Try again on duplicate, scales with how many mon already obtained
 		var _retries = 1 + floor(ds_list_size(global.ds_mon) / 2.5);
 		var _found_duplicate = true;
-		var _species = SPECIES.NICKIT;
+		var _species = global.characters[0].key;
 		var _gender = GENDERS.M;
 		
 		randomize();
@@ -240,11 +251,10 @@ function scr_cook(_ingredients)
 	var _target_room = _encounter_success ? rm_encounter : rm_camp;
 	scr_fade_scene(_target_room, 0.5, _fade_time);
 
-	// MODDED: the score map was never destroyed, so it leaked a little memory on every cook
-	ds_map_destroy(_ds_mon_scores);
+
 	
 	// Debug report for checking chances and results
-	/*
+	
 	show_debug_message("");
 	show_debug_message("-- COOKING REPORT -----------------");
 	show_debug_message("");
@@ -265,21 +275,25 @@ function scr_cook(_ingredients)
 	
 	show_debug_message("");
 	
-	show_debug_message("Nickit: " + string(_ds_mon_scores[? SPECIES.NICKIT]));
-	show_debug_message("Vulpix: " + string(_ds_mon_scores[? SPECIES.VULPIX]));
-	show_debug_message("AlolanVulpix: " + string(_ds_mon_scores[? SPECIES.ALOLANVULPIX]));
-	show_debug_message("Lucario: " + string(_ds_mon_scores[? SPECIES.LUCARIO]));
-	show_debug_message("Cinderace: " + string(_ds_mon_scores[? SPECIES.CINDERACE]));
-	show_debug_message("Braixen: " + string(_ds_mon_scores[? SPECIES.BRAIXEN]));
-	show_debug_message("Zoroark: " + string(_ds_mon_scores[? SPECIES.ZOROARK]));
+	show_debug_message(ds_map_size(_ds_mon_scores))
+	
+	for (var i=0; i < array_length(global.characters); i++)
+	{
+		var _character = global.characters[i];
+		show_debug_message(_character.key + ": " + string(_ds_mon_scores[? _character.key]));
+	}
+
 	
 	show_debug_message("");
+	
+	// MODDED: the score map was never destroyed, so it leaked a little memory on every cook
+	ds_map_destroy(_ds_mon_scores);
 	
 	show_debug_message("Success? " + string(_encounter_success));
 	if(_encounter_success && !is_undefined(global.active_mon))
 	{
-		var _new_spawned_species = scr_get_species_name(global.active_mon[? "species"]);
+		var _new_spawned_species = global.active_mon[? "species"];
 		show_debug_message("Encounter:" + _new_spawned_species);
 	}
-	*/
+	
 }
