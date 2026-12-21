@@ -45,27 +45,6 @@ function scr_cook(_ingredients)
 				_arousal += 30;
 				_swap_genders = true;
 				break;
-				
-			case ITEM.ORAN_BERRY:
-				// TODO: Mon tracking bonuses
-				/*
-				_ds_mon_scores[? SPECIES.ALOLANVULPIX] += 1;
-				_ds_mon_scores[? SPECIES.LUCARIO] += 1;
-				*/
-				break;
-			case ITEM.CHERI_BERRY:
-				/*
-				_ds_mon_scores[? SPECIES.CINDERACE] += 1;
-				_ds_mon_scores[? SPECIES.VULPIX] += 1;
-				_ds_mon_scores[? SPECIES.BRAIXEN] += 1;
-				*/
-				break;
-			case ITEM.COLBUR_BERRY:
-				/*
-				_ds_mon_scores[? SPECIES.NICKIT] += 1;
-				_ds_mon_scores[? SPECIES.ZOROARK] += 1;
-				*/
-				break;
 			case ITEM.KEBIA_BERRY:
 				_female += 2;
 				break;
@@ -83,17 +62,16 @@ function scr_cook(_ingredients)
 				_affection += 6;
 				break;
 			case ITEM.ENIGMA_BERRY:
-				/*
 				switch(_i_item)
 				{
 					
-					case 0: _guarantied_species = SPECIES.ALOLANVULPIX; break;
-					case 1: _guarantied_species = SPECIES.BRAIXEN; break;
-					case 2: _guarantied_species = SPECIES.CINDERACE; break;
-					case 3: _guarantied_species = SPECIES.LUCARIO; break;
-					case 4: _guarantied_species = SPECIES.NICKIT; break;
-					case 5: _guarantied_species = SPECIES.VULPIX; break;
-					case 6: _guarantied_species = SPECIES.ZOROARK; break;
+					case 0: _guarantied_species = "alolanvulpix"; break;
+					case 1: _guarantied_species = "braixen"; break;
+					case 2: _guarantied_species = "cinderace"; break;
+					case 3: _guarantied_species = "lucario"; break;
+					case 4: _guarantied_species = "nickit"; break;
+					case 5: _guarantied_species = "vulpix"; break;
+					case 6: _guarantied_species = "zoroark"; break;
 					case 7:
 					{
 						// MODDED: the random slot now picks from every character that can appear
@@ -103,8 +81,23 @@ function scr_cook(_ingredients)
 					}
 				
 				}
-				*/
 				break;
+			// If the berry isn't one from above, it will look for favorite berries per mon
+			default:
+				for (var i=0; i < array_length(global.characters); i++)
+				{
+					var _character = global.characters[i];
+					var _fav_berries = scr_get_berries(_character.key);
+					for (var _i_berry=0; _i_berry < array_length(_fav_berries); _i_berry++)
+					{
+						if (GetBerryName(_ingredients[_i_item]) == _fav_berries[_i_berry])
+						{
+							_ds_mon_scores[? _character.key] += 1;	
+						}
+					}
+			
+				}
+			;
 		}
 	}
 	
@@ -254,7 +247,7 @@ function scr_cook(_ingredients)
 
 	
 	// Debug report for checking chances and results
-	
+	/*
 	show_debug_message("");
 	show_debug_message("-- COOKING REPORT -----------------");
 	show_debug_message("");
@@ -285,15 +278,17 @@ function scr_cook(_ingredients)
 
 	
 	show_debug_message("");
+	*/
 	
 	// MODDED: the score map was never destroyed, so it leaked a little memory on every cook
 	ds_map_destroy(_ds_mon_scores);
 	
+	/*
 	show_debug_message("Success? " + string(_encounter_success));
 	if(_encounter_success && !is_undefined(global.active_mon))
 	{
 		var _new_spawned_species = global.active_mon[? "species"];
 		show_debug_message("Encounter:" + _new_spawned_species);
 	}
-	
+	*/
 }

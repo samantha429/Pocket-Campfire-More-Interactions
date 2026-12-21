@@ -20,7 +20,8 @@ if(mon_count > 0) mon = ds_list_find_value(global.ds_mon, mon_id);
 
 if(mon == noone || mon == -1)
 {
-	mon_character = global.characters[0];
+	// Nullish coalesce operator picks the first mon in the list if there's no Cinderace (the default)
+	mon_character = GetCharacterByKey("cinderace") ?? global.characters[0];
 	mon_species = mon_character.key;
 	mon_gender = GENDERS.M;
 }

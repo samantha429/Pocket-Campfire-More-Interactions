@@ -12,7 +12,6 @@ for (var i = 0; i < array_length(global.characters); i++)
 {	
 	var character = global.characters[i]
 	var name = character.display_name
-	//show_debug_message(character.loaded_sprites[$ "camp"])
 	var _camp_sprite = is_undefined(character) ? noone : GetModdedCampSprite(character);
 
 	if(_camp_sprite == noone)

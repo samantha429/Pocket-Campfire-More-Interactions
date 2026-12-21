@@ -878,6 +878,7 @@
     {"id":{"name":"scr_get_affection_level_value","path":"scripts/scr_get_affection_level_value/scr_get_affection_level_value.yy",},},
     {"id":{"name":"scr_get_affection_level","path":"scripts/scr_get_affection_level/scr_get_affection_level.yy",},},
     {"id":{"name":"scr_get_arousal_level","path":"scripts/scr_get_arousal_level/scr_get_arousal_level.yy",},},
+    {"id":{"name":"scr_get_berries","path":"scripts/scr_get_berries/scr_get_berries.yy",},},
     {"id":{"name":"scr_get_intimate","path":"scripts/scr_get_intimate/scr_get_intimate.yy",},},
     {"id":{"name":"scr_get_item_description","path":"scripts/scr_get_item_description/scr_get_item_description.yy",},},
     {"id":{"name":"scr_get_item_rarity","path":"scripts/scr_get_item_rarity/scr_get_item_rarity.yy",},},

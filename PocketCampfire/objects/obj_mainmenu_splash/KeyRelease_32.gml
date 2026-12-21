@@ -32,7 +32,7 @@ else
 	}
 }
 
-mon_name = scr_get_species_name(mon_species);
+mon_name = scr_mon_species(mon_species);
 mon_height = GetMonHeight(mon_species);
 mon_height *= 0.3; // Reduce offset for smaller mons
 
