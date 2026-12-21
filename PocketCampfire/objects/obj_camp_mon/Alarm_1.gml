@@ -1,5 +1,4 @@
 /// @description Set sprite subimage.
-
 if(is_string(species_id))
 {
 	// Modded character: use the camp sprite from their own folder
@@ -16,5 +15,6 @@ if(is_string(species_id))
 }
 else
 {
+	// Old version code. Phase this out
 	image_index = species_id;
 }

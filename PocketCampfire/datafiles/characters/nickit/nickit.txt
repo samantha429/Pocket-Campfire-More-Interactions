@@ -12,8 +12,18 @@ Nickit
 [bg height]
 0
 
+[menu offset]
+10
+
+[berries]
+colbur
+[end berries]
+
 [gender]
 mf
+
+[rarity]
+200
 
 [[Scene Modes:]]
 
@@ -34,3 +44,282 @@ sex
 [phases]
 5
 [end mode]
+
+
+[[Sprites:]]
+
+[spr camp]
+nickit\Camp.png
+
+[male]
+[spr interact new]
+nickit\male\spr_new.png
+[spr interact new happy]
+nickit\male\spr_new_happy.png
+[spr interact new angry]
+nickit\male\spr_new_angry.png
+[spr interact]
+nickit\male\spr_neutral.png
+[spr interact x cover]
+nickit\male\spr_low_x.png
+[spr interact x]
+nickit\male\spr_neutral_x.png
+[spr interact happy]
+nickit\male\spr_neutral_happy.png
+[spr interact happy x cover]
+nickit\male\spr_low_happy_x.png
+[spr interact happy x]
+nickit\male\spr_neutral_happy_x.png
+[spr interact angry]
+nickit\male\spr_neutral_angry.png
+[spr showoff]
+nickit\male\spr_showoff_low.png
+[spr showoff x]
+nickit\male\spr_showoff_low_x.png
+[spr play 1]
+nickit\male\spr_intimate.png
+[spr play 2]
+nickit\male\spr_intimate_2.png
+[spr interact max]
+nickit\male\spr_high.png
+[spr interact max x]
+nickit\male\spr_high_x.png
+[spr interact max happy]
+nickit\male\spr_high_happy.png
+[spr interact max happy x]
+nickit\male\spr_high_happy_x.png
+[spr interact max angry]
+nickit\male\spr_high_angry.png
+[spr showoff max]
+nickit\male\spr_showoff.png
+[spr showoff max x]
+nickit\male\spr_showoff_x.png
+[spr play max 1]
+nickit\male\spr_intimate_high.png
+[spr play max 2]
+nickit\male\spr_intimate_high_2.png
+
+
+[female]
+[spr interact new]
+nickit\female\spr_new.png
+[spr interact new happy]
+nickit\female\spr_new_happy.png
+[spr interact new angry]
+nickit\female\spr_new_angry.png
+[spr interact]
+nickit\female\spr_neutral.png
+[spr interact x cover]
+nickit\female\spr_low_x.png
+[spr interact x]
+nickit\female\spr_neutral_x.png
+[spr interact happy]
+nickit\female\spr_neutral_happy.png
+[spr interact happy x cover]
+nickit\female\spr_low_happy_x.png
+[spr interact happy x]
+nickit\female\spr_neutral_happy_x.png
+[spr interact angry]
+nickit\female\spr_neutral_angry.png
+[spr showoff]
+nickit\female\spr_showoff_low.png
+[spr showoff x]
+nickit\female\spr_showoff_low_x.png
+[spr play 1]
+nickit\female\spr_intimate.png
+[spr play 2]
+nickit\female\spr_intimate_2.png
+[spr interact max]
+nickit\female\spr_high.png
+[spr interact max x]
+nickit\female\spr_high_x.png
+[spr interact max happy]
+nickit\female\spr_high_happy.png
+[spr interact max happy x]
+nickit\female\spr_high_happy_x.png
+[spr interact max angry]
+nickit\female\spr_high_angry.png
+[spr showoff max]
+nickit\female\spr_showoff.png
+[spr showoff max x]
+nickit\female\spr_showoff_x.png
+[spr play max 1]
+nickit\female\spr_intimate_high.png
+[spr play max 2]
+nickit\female\spr_intimate_high_2.png
+
+
+[nongendered]
+
+
+[[Localisation:]]
+
+
+[txt chat new]
+I get a broom from my tent and start sweeping the campsite, mimicking NAME cleaning HIS_HER_L tracks with HIS_HER_L tail. HE_SHE enjoys the exchange, it's almost like a little dance!
+FAIL I reach my hand for NAME to get HIM_HER_L used to my smell. I was too fast and got my face whacked with HIS_HER_L big tail!
+[end txt chat new]
+
+[txt chat low]
+I catch NAME red-handed stealing snacks from my tent again... I decide to be nice and let HIM_HER_L keep it and HE_SHE_L's grateful enough to do a cat-like love headbutt!
+NAME and I continue our habit of sweeping the camping grounds together and playfully whip some sand at each other! It's a very fun ritual.
+[end txt chat low]
+
+[txt chat medium]
+I challenge NAME to a game of cops and robbers:\nI let HIM_HER_L keep berries HE_SHE_L steals if HE_SHE_L can get past me untouched! HE_SHE's quite fast and keeps winning though...
+NAME and I continue our habit of sweeping the camping grounds together and playfully whip some sand at each other! It's a very fun pastime.
+[end txt chat medium]
+
+[txt chat high]
+I challenge NAME to a game of cops and robbers: I let HIM_HER_L keep the berries HE_SHE_L steals if HE_SHE_L can get past me untouched! HE_SHE's quite fast and keeps winning though...
+I try to chatter with NAME for a bit, but HE_SHE_L's too energetic! We just end up play-wrestling a bit and I get a few light bite marks out of it. Good fun!
+[end txt chat high]
+
+[txt chat max]
+I challenge NAME to a game of cops and robbers: I let HIM_HER_L keep the berries HE_SHE_L steals if HE_SHE_L can get past me untouched! HE_SHE's quite fast and keeps winning though...
+I try to chatter with NAME for a bit, but HE_SHE_L's too energetic! We just end up play-wrestling a bit and I get a few light bite marks out of it. Good fun!
+[end txt chat max]
+
+
+[txt examine new]
+SPECIESs are known for being little thieves, I already caught HIM_HER_L stealing from my tent... It's a sign HE_SHE_L doesn't respect me yet, I should interact with HIM_HER_L more.
+NAME is sniffing around the campsite, looking for stuff to store in HIS_HER_L big tail. Maybe by interacting with HIM_HER_L I can distract HIM_HER_L from stealing my stuff...
+SPECIESs are super common in these woods, but that doesn't make them any less fun! I love having angry sex with them as punishment for stealing my shit...
+[end txt examine new]
+
+[txt examine low]
+NAME has started helping out with cleaning up and sweeping around the campsite. Doing chores together is a fun way to bond, and the help is appreciated!
+NAME is sniffing around the campsite, looking for stuff to store in HIS_HER_L big tail. Maybe by interacting with HIM_HER_L I can distract HIM_HER_L from stealing my stuff...
+SPECIESs are super common in these woods, but that doesn't make them any less fun! I love having angry sex with them as punishment for stealing my shit...
+[end txt examine low]
+
+[txt examine medium]
+NAME has actually made me look forward to sweeping and cleaning up the campsite! The way HE_SHE_L helps out with chores is so cute, I could watch it for hours...
+NAME has started to bring me little gifts from the forest!\nI always fear they haven't been obtained ethically, but this behavior is a pretty clear sign a SPECIES really likes you!
+[end txt examine medium]
+
+[txt examine high]
+NAME is definitely the most mischievous of the 'Mons I've had at my camp so far, but I can never stay mad at a face like that...
+One time, NAME left for a few hours and returned with a wedding ring of all things... I don't want to know where or how HE_SHE_L got it, but the gesture is clear!
+I've really fallen in love with NAME, the little troublemaker has poetically stolen my heart... Though I can't wait to 'punish' HIM_HER_L for all the OTHER stuff HE_SHE_L's stolen!
+[end txt examine high]
+
+[txt examine max]
+NAME is definitely the most mischievous of the 'Mons I've had at my camp so far, but I can never stay mad at a face like that...
+One time, NAME left for a few hours and returned with a wedding ring of all things... I don't want to know where or how HE_SHE_L got it, but the gesture is clear!
+I've really fallen in love with NAME, the little troublemaker has poëtically stolen my heart... Though I can't wait to 'punish' HIM_HER_L for all the OTHER stuff HE_SHE_L's stolen!
+[end txt examine max]
+
+
+[txt pet new]
+NAME has a piece of garbage stuck in HIS_HER_L tail and I offer to help. HE_SHE's very wary, but lets me remove it and gently pet HIS_HER_L tail. Seems like HE_SHE_L's starting to trust me!
+[end txt pet new]
+
+[txt pet low]
+I gesture NAME to hold up a paw and HE_SHE_L does as instructed, I grab it and massage it gently... NAME's seems to be enjoying it, it's so nice and soft!
+[end txt pet low]
+
+[txt pet medium]
+I gesture NAME to hold up HIS_HER_L paw and HE_SHE_L does as instructed. I grab it and massage it gently, as well as kissing it a few times... HE_SHE seems to REALLY like it!
+[end txt pet medium]
+
+[txt pet high]
+NAME's paws looks kinda dirty and sore, so I get a warm sponge bath and give HIM_HER_L a relaxing manicure. HE_SHE's absolutely loving it and almost flops over a few times!
+[end txt pet high]
+
+[txt pet max]
+NAME's paws looks kinda dirty and sore, so I get a warm sponge bath and give HIM_HER_L a relaxing manicure. HE_SHE's absolutely loving it and almost flops over a few times!
+[end txt pet max]
+
+
+[txt showoff low]
+I show NAME an item HE_SHE_L stole from me recently, and ask to show me HIM_HER_L rear as compensation. With a guilty look and a blush on HIS_HER_L face HE_SHE_L attones for HIS_HER_L crimes!
+[end txt showoff low]
+
+[txt showoff medium]
+I gently start lifting NAME's tail and ask HIM_HER_L if I can have a look under it. HE_SHE bashfully nods and after raising it fully HE_SHE_L shows it off for me!
+[end txt showoff medium]
+
+[txt showoff medium x]
+I gently start lifting NAME's tail and ask HIM_HER_L if I can have a look under it. HE_SHE bashfully nods and after raising it fully HE_SHE_L shows it off for me!
+[end txt showoff medium x]
+
+[txt showoff high]
+I remind NAME of something mischievous HE_SHE_L did recently and say I'll clean the record if HE_SHE_L lets me check HIM_HER_L out... HE_SHE giggles, poses and lets me get up close to admire HIM_HER_L!
+[end txt showoff high]
+
+[txt showoff max]
+I remind NAME of something mischievous HE_SHE_L did recently and say I'll clean the record if HE_SHE_L lets me check HIM_HER_L out... HE_SHE giggles, poses and lets me get up close to admire HIM_HER_L!
+[end txt showoff max]
+
+
+[txt intimate high]
+[male]
+I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I brought. HE_SHE whines in pleasure when I put the beads in!|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums over my body. I look down at poor gagged NAME and finish to the arousing sight!
+[female]
+I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I got. HE_SHE whines in pleasure when I put the beads in!|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums. I look down at poor gagged NAME and finish to the arousing sight!
+[end txt intimate high]
+
+[txt intimate max]
+[nongendered]
+[group]
+3
+I've kept score on accusations other 'Mons have made against NAME's rampant thievery, so I whistle them over. They don't look pleased and NAME gulps while smiling!|I smirk and hold NAME down, inviting the others to have their way with HIM_HER_L! It doesn't take long before all victims are fucking HIM_HER_L senseless to blow off steam!|HE_SHE moans helplessly as multiple 'Mons empty their nuts on HIM_HER_L, leaving HIM_HER_L trembling inside a pool of cum... I finish off with my own load, justice was served today!
+[male]
+I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I brought. HE_SHE whines in pleasure when I put the beads in!|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums over my body. I look down at poor gagged NAME and finish to the arousing sight!
+[female]
+I still haven't forgotten all the times NAME stole my shit and acted like a menace, so I decide to teach the little rat a lesson. NAME audibly gulps as I blindfold and gag HIM_HER_L.|I get a vibrator wand and anal beads from my tent and pin NAME between my knees, teasing HIM_HER_L with the toys I got. HE_SHE whines in pleasure when I put the beads in!|After denying HIM_HER_L orgasm for a while, the toys become too much and HE_SHE_L violently cums. I look down at poor gagged NAME and finish to the arousing sight!
+[end txt intimate max]
+
+[nongendered]
+
+
+[txt scene start high]
+NAME and I did some kinky stuff already, but I notice HE_SHE_L's anxious about full-on mating a human for the first time... I caress and reassure HIM_HER_L that HE_SHE_L decides the pace!
+[end txt scene start high]
+
+[txt scene start max]
+NAME gives me a naughty look, as if challenging me to punish HIM_HER_L for being a little asshole. HE_SHE_L gloats as I dirty talk and pull HIM_HER_L towards my dick by HIS_HER_L ears...
+[end txt scene start max]
+
+[txt scene end a high]
+Ah, h-hah... Wow! It's incredible how intimate and romantic mating a small quadruped like NAME can get, especially when it's a first time...
+H-hah, heh... I'm not used to NAME being so submissive, the poor thing is spent and looking at me with a loving gaze... We normally play around, but this was genuine.
+[end txt scene end a high]
+
+[txt scene end a max]
+G-grahh yes, take my fat load you smug little bastard... God, aggressive revenge sex with SPECIESs is amazing. This menace loves it when I'm rough with HIM_HER_L...
+[male]
+H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine dick and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...
+[female]
+H-hah, holy shit...... I'm panting like a dog after that. NAME's little vulpine pussy and tiny frame are so fucking cute, I could keep railing HIM_HER_L all day...
+[end txt scene end a max]
+
+[nongendered]
+
+[txt scene end b high]
+I stroke and kiss NAME's little quadrupedal body while HE_SHE_L whimpers and moans into my chest... I pick up and carry the poor exhausted thing outside!
+I run my hands through NAME's big tail and massage HIS_HER_L soft black paws while HE_SHE_L's laying on HIS_HER_L back to recover... I make the little rascal blush with a deep kiss and get up!
+[end txt scene end b high]
+
+[txt scene end b max]
+The sight of my cum oozing out of NAME's little vulpine body causes me to slam-fuck and fill HIM_HER_L other hole as well! H-hah, fuck... I love mating quadrupeds...
+[male]
+NAME STILL tauntingly smirks... So I get up, grab the little shit and slam-fuck HIS_HER_L ass until HE_SHE_L whines for mercy. I fill HIM_HER_L with a second load and carry HIM_HER_L outside!
+[female]
+NAME gives me a hazy lustful look, moaning for more! I comply and rearrange HIS_HER_L searing hot insides once more, blasting HIS_HER_L little womb full with my seed...
+[end txt scene end b max]
+
+
+[nongendered]
+
+[[Sounds:]]
+
+[cry]
+nickit\snd_nickit_default.ogg
+[cry happy]
+nickit\snd_nickit_happy.ogg
+[cry x]
+nickit\snd_nickit_aroused.ogg
+[cry sad]
+nickit\snd_nickit_sad.ogg

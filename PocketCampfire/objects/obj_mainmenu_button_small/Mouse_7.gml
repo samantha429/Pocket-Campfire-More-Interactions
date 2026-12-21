@@ -9,5 +9,7 @@ switch(mode)
 	break;
 	case 1:
 		url_open("https://twitter.com/PawPunch");
+	case 2:
+		scr_generate_mod_list()
 	break;
 }

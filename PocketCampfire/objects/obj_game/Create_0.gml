@@ -42,18 +42,7 @@ enum ITEM
 	HEIGHT			= 13
 }
 
-enum SPECIES
-{
-	NICKIT			= 0,
-	VULPIX			= 1,
-	ALOLANVULPIX	= 2,
-	LUCARIO			= 3,
-	CINDERACE		= 4,
-	BRAIXEN			= 5,
-	ZOROARK			= 6,
-	AMOUNT			= 7
-}
-
+// TODO (Add N gender for whoever needs it)
 enum GENDERS
 {
 	M				= 0,
@@ -66,34 +55,8 @@ global.ds_mon = ds_list_create();
 #region //Mon interaction placement lookup maps
 
 global.mon_height = ds_map_create();
-
-ds_map_add(global.mon_height, SPECIES.NICKIT, 0.12);
-ds_map_add(global.mon_height, SPECIES.VULPIX, 0.12);
-ds_map_add(global.mon_height, SPECIES.ALOLANVULPIX, 0.12);
-ds_map_add(global.mon_height, SPECIES.LUCARIO, 0);
-ds_map_add(global.mon_height, SPECIES.CINDERACE, 0);
-ds_map_add(global.mon_height, SPECIES.BRAIXEN, 0);
-ds_map_add(global.mon_height, SPECIES.ZOROARK, 0);
-
 global.mon_scale = ds_map_create();
-
-ds_map_add(global.mon_scale, SPECIES.NICKIT, 0.93);
-ds_map_add(global.mon_scale, SPECIES.VULPIX, 0.93);
-ds_map_add(global.mon_scale, SPECIES.ALOLANVULPIX, 0.93);
-ds_map_add(global.mon_scale, SPECIES.LUCARIO, 1.05);
-ds_map_add(global.mon_scale, SPECIES.CINDERACE, 1.05);
-ds_map_add(global.mon_scale, SPECIES.BRAIXEN, 1.1);
-ds_map_add(global.mon_scale, SPECIES.ZOROARK, 1.05);
-
 global.interact_bg_height = ds_map_create();
-
-ds_map_add(global.interact_bg_height, SPECIES.NICKIT, 0);
-ds_map_add(global.interact_bg_height, SPECIES.VULPIX, 0);
-ds_map_add(global.interact_bg_height, SPECIES.ALOLANVULPIX, 0);
-ds_map_add(global.interact_bg_height, SPECIES.LUCARIO, 0.6);
-ds_map_add(global.interact_bg_height, SPECIES.CINDERACE, 0.65);
-ds_map_add(global.interact_bg_height, SPECIES.BRAIXEN, 0.5);
-ds_map_add(global.interact_bg_height, SPECIES.ZOROARK, 0.6);
 
 #endregion
 
@@ -135,6 +98,10 @@ alarm[0] = 5;
 randomize();
 
 LoadCharacters();
+
+scr_set_mon_scales();
+scr_set_mon_heights();
+scr_set_backgrounds_heights();
 
 // TEMPORARY — remove once confirmed working
 for(var _i = 0; _i < array_length(global.characters); _i++)

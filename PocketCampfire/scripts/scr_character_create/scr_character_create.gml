@@ -110,6 +110,9 @@ function LoadCharacters()
 	}
 
 	file_find_close();
+	show_debug_message("Working Directory: " + working_directory);
+	show_debug_message("Program Directory: " + program_directory);
+	show_debug_message("Characters Folder Exists: " + string(directory_exists("characters/")));
 
 	show_debug_message("LoadCharacters: " + string(array_length(global.characters)) + " character(s) loaded.");
 }

@@ -1,0 +1,466 @@
+[[Variables:]]
+
+[name]
+Eevee
+
+
+[mon height]
+0.12
+
+[mon scale]
+0.93
+
+[bg height]
+0
+
+[menu offset]
+10
+
+[berries]
+oran
+[end berries]
+
+[gender]
+mf
+
+[rarity]
+20
+
+[[Sprites:]]
+
+[spr camp]
+eevee\Camp.png
+
+[male]
+[spr interact new]
+eevee\male\spr_new.png
+[spr interact new happy]
+eevee\male\spr_new_happy.png
+[spr interact new angry]
+eevee\male\spr_new_angry.png
+[spr interact]
+eevee\male\spr_neutral.png
+[spr interact x cover]
+eevee\male\spr_low_x.png
+[spr interact x]
+eevee\male\spr_neutral_x.png
+[spr interact happy]
+eevee\male\spr_neutral_happy.png
+[spr interact happy x cover]
+eevee\male\spr_low_happy_x.png
+[spr interact happy x]
+eevee\male\spr_neutral_happy_x.png
+[spr interact angry]
+eevee\male\spr_neutral_angry.png
+[spr showoff]
+eevee\male\spr_showoff_low.png
+[spr showoff x]
+eevee\male\spr_showoff_low_x.png
+[spr play 1]
+eevee\male\spr_intimate.png
+[spr play 2]
+eevee\male\spr_intimate_2.png
+[spr interact max]
+eevee\male\spr_high.png
+[spr interact max x]
+eevee\male\spr_high_x.png
+[spr interact max happy]
+eevee\male\spr_high_happy.png
+[spr interact max happy x]
+eevee\male\spr_high_happy_x.png
+[spr interact max angry]
+eevee\male\spr_high_angry.png
+[spr showoff max]
+eevee\male\spr_showoff.png
+[spr showoff max x]
+eevee\male\spr_showoff_x.png
+[spr play max 1]
+eevee\male\spr_intimate_high.png
+[spr play max 2]
+eevee\male\spr_intimate_high_2.png
+
+
+[female]
+[spr interact new]
+eevee\female\spr_new.png
+[spr interact new happy]
+eevee\female\spr_new_happy.png
+[spr interact new angry]
+eevee\female\spr_new_angry.png
+[spr interact]
+eevee\female\spr_neutral.png
+[spr interact x cover]
+eevee\female\spr_low_x.png
+[spr interact x]
+eevee\female\spr_neutral_x.png
+[spr interact happy]
+eevee\female\spr_neutral_happy.png
+[spr interact happy x cover]
+eevee\female\spr_low_happy_x.png
+[spr interact happy x]
+eevee\female\spr_neutral_happy_x.png
+[spr interact angry]
+eevee\female\spr_neutral_angry.png
+[spr showoff]
+eevee\female\spr_showoff_low.png
+[spr showoff x]
+eevee\female\spr_showoff_low_x.png
+[spr play 1]
+eevee\female\spr_intimate.png
+[spr play 2]
+eevee\female\spr_intimate_2.png
+[spr interact max]
+eevee\female\spr_high.png
+[spr interact max x]
+eevee\female\spr_high_x.png
+[spr interact max happy]
+eevee\female\spr_high_happy.png
+[spr interact max happy x]
+eevee\female\spr_high_happy_x.png
+[spr interact max angry]
+eevee\female\spr_high_angry.png
+[spr showoff max]
+eevee\female\spr_showoff.png
+[spr showoff max x]
+eevee\female\spr_showoff_x.png
+[spr play max 1]
+eevee\female\spr_intimate_high.png
+[spr play max 2]
+eevee\female\spr_intimate_high_2.png
+
+
+[nongendered]
+
+
+[[Localisation:]]
+
+
+[txt chat new]
+I see NAME hiding behind a tree, so I gently coax HIM_HER_L out by squatting down. NAME walked over to me and we played for a moment!
+FAIL I try to get NAME’s attention, but HE_SHE_L wouldn’t let HIS_HER_L guard down! Guess I need to be more sensitive... 
+[end txt chat new]
+
+
+[txt chat low]
+I brought a ball with me, so I brought it out to play with NAME! While HE_SHE_L didn’t seem to understand any rules, we still had fun!
+If there’s one thing an SPECIES likes, it’s treats! I set some out, and NAME happily munched on some!
+NAME seemed interested in the other ‘mons in camp, so I introduced HIM_HER_L to some! I could tell they had fun playing together!
+[end txt chat low]
+
+[txt chat low x]
+I brought the ball out for NAME, but HE_SHE_L looked embarrassed about something! I bet it’s related to their heat down there…
+[male]
+NAME seemed eager to chat with me, but I couldn’t help but notice his erection juuuust peeking out! I wanna touch it so bad...
+[female]
+NAME seemed eager to chat with me, but I couldn’t help but notice her trying to adjust her hips to handle her arousal...
+[end txt chat low x]
+
+
+[txt chat medium]
+I tried out a new game with NAME. I toss our ball in the air and ask NAME to bounce it back with their head! NAME seemed to be a natural!
+I’ve been training NAME to respond to me, so I tried calling HIM_HER_L to come over. NAME obediently skipped toward me!
+I joined in with a game that NAME and some other mons were playing. I wore myself out plenty trying to keep up with them!
+[end txt chat medium]
+
+[txt chat medium x]
+NAME started humping my leg all of a sudden! I offered to help, but HE_SHE_L doesn’t seem ready yet!
+[male]
+NAME wants to play, but can’t seem to focus with his erection down there! Poor thing... Maybe he’ll let me help if I ask?
+[female]
+NAME wants to play, but can’t seem to focus with her dampness down there! Poor thing... Maybe she’ll let me help if I ask?
+[end txt chat medium x]
+
+
+[txt chat high]
+I called over NAME, and HE_SHE_L cutely bounded toward me! Even though I haven’t ‘caught’ HIM_HER_L yet, HE_SHE_L’s becoming very obedient!
+NAME was out practicing moves to help it evolve, and I helped coach HIM_HER_L! Truth be told, I like HIM_HER_L the way HE_SHE_L is!
+NAME was out playing with the other ‘mons but happily left once HE_SHE_L saw me! I can’t believe how cute HIS_HER_L smile is...
+[end txt chat high]
+
+[txt chat high x]
+NAME REALLY had to stop HIS_HER_L own game to come cry to me about their arousal! Guess this is no time for talking…
+NAME is friends with so many of the other mons, that they got first dibs when NAME was feeling horny! Guess I’ll get HIM_HER_L next time...
+[male]
+To think that NAME is just lying on the ground, throbbing dick out for everyone to see! I can’t even think of anything else...
+[female]
+To think that NAME is just lying on the ground, dripping pussy out for everyone to see! I can’t even think of anything else...
+[end txt chat high x]
+
+
+[txt chat max]
+I called over NAME, and HE_SHE_L cutely bounded toward me! Even though I haven’t ‘caught’ HIM_HER_L yet, HE_SHE_L’s becoming very obedient!
+NAME was out practicing moves to help it evolve, and I helped coach HIM_HER_L! Truth be told, I like HIM_HER_L the way HE_SHE_L is!
+NAME was out playing with the other ‘mons but happily left once HE_SHE_L saw me! I can’t believe how cute HIS_HER_L smile is...
+[end txt chat max]
+
+[txt chat max x]
+NAME REALLY had to stop HIS_HER_L own game to come cry to me about their arousal! Guess this is no time for talking…
+NAME is friends with so many of the other mons, that they got first dibs when NAME was feeling horny! I’ll get HIM_HER_L next time...
+[male]
+To think that NAME is just lying on the ground, throbbing dick out for everyone to see! I can’t even think of anything else...
+[female]
+To think that NAME is just lying on the ground, dripping pussy out for everyone to see! I can’t even think of anything else...
+[end txt chat max x]
+
+
+
+[txt examine new]
+SPECIES are normally very cheery and playful, but this one doesn’t seem to trust me yet. Gotta change that...
+The first thing on most people’s minds when they see an SPECIES is to ask what it’ll evolve into, but this one is pretty cute as is!
+I heard that SPECIES can be very well trained as a partner ‘mon. I wonder if I can do the same for this one?
+[end txt examine new]
+
+
+[txt examine low]
+It didn’t take long for NAME to be comfortable in the camp! Even though SPECIESs are generally social, that’s still a good early sign for me!
+I think NAME is responding to my voice! It’s just a few simple commands, but that’s progress, right?
+NAME quickly became everyone’s friend at camp! It’s gotta be because of HIS_HER_L friendly personality and cute smile...
+[end txt examine low]
+
+[txt examine low x]
+Hmm, NAME isn’t THAT comfortable at camp yet. I need to let HIM_HER_L know it’s okay to let the other see what HE_SHE_L’s hiding!
+The other ‘mons have already started to catch on when NAME gets hot and bothered like this! I better move quickly!
+[male]
+NAME hasn’t been responding to my voice and I think I know why. That erection peeking out must be really distracting!
+[female]
+NAME hasn’t been responding to my voice and I think I know why. Those drops of arousal must be really distracting!
+[end txt examine low x]
+
+
+[txt examine medium]
+NAME seems to think about what it’ll evolve into. I’ll respect HIS_HER_L choice, but I really like HIM_HER_L just the way HE_SHE_L is!
+I’ve taught NAME some trickier commands, and NAME is doing well! Soon I can try out some spicier ones…
+While it’s great that NAME is such good friends with the other mons, I can’t help but get a bit jealous of how close they are to HIM_HER_L!
+[end txt examine medium]
+
+[txt examine medium x]
+NAME is so comfortable around the camp, that HE_SHE_L barely notices whenever HE_SHE_L’s showing HIS_HER_L heat! Mind if I take a look?
+The other ‘mons like to find NAME when HE_SHE_L gets like this and take HIM_HER_L for themselves! I wanna watch it so badly...
+[male]
+NAME has real trouble obeying my voice when his meat’s sticking out like this. If he does well, I should reward him!
+[female]
+NAME has real trouble obeying my voice when her heat’s glowing like this. If she does well, I should reward her! 
+[end txt examine medium x]
+
+
+[txt examine high]
+NAME is quite a handful with HIS_HER_L boundless energy and cheeriness! At least the cuddles and nice and calming...
+NAME might be the most obedient wild ‘mon I’ve ever met! I can tell it’s because HE_SHE_L is in love with me...
+Now that I’ve got NAME to listen to me, it’s time I teach HIM_HER_L how to pleasure me... I can’t wait to try!
+I can tell NAME chose me as HIS_HER_L mate, because HE_SHE_L always comes to me over everyone else! Too bad guys...
+[end txt examine high]
+
+[txt examine high x]
+NAME is properly trained now, so it shouldn’t be too hard to get HIM_HER_L to please me with that heat! Good SPECIES...
+Now, whenever NAME is feeling horny, HE_SHE_L’ll come find me first! Guess HE_SHE_L knows what’s best for HIM_HER_L...
+[male]
+The sight of NAME flopping about, hardened dick in the air, makes me so aroused! I can’t wait to plow that cute hole...
+[female]
+The sight of NAME flopping about, dripping pussy in the air, makes me so aroused! I can’t wait to plow that cute hole...
+[end txt examine high x]
+
+
+[txt examine max]
+NAME is quite a handful with HIS_HER_L boundless energy and cheeriness! At least the cuddles and nice and calming...
+NAME might be the most obedient wild ‘mon I’ve ever met! I can tell it’s because HE_SHE_L is in love with me...
+I’ve got NAME to listen to me, and I’ve even taught HIM_HER_L how to pleasure me... I can’t wait to try more with HIM_HER_L!
+I can tell NAME chose me as HIS_HER_L mate, because HE_SHE_L always comes to me over everyone else! Too bad guys...
+[end txt examine max]
+
+[txt examine max x]
+NAME is properly trained now, and HE_SHE_L will even please me with that heat! Good SPECIES...
+Now, whenever NAME is feeling horny, HE_SHE_L’ll come find me first! Guess HE_SHE_L knows what’s best for HIM_HER_L...
+[male]
+The sight of NAME flopping about, hardened dick in the air, makes me so aroused! I can’t wait to plow that cute hole...
+[female]
+The sight of NAME flopping about, dripping pussy in the air, makes me so aroused! I can’t wait to plow that cute hole...
+[end txt examine max x]
+
+
+
+[txt pet new]
+I approached NAME carefully, asking if I could pet HIM_HER_L. HE_SHE_L approaches me shyly, but smiles when I reward HIM_HER_L with pets!
+FAIL I tried calling for NAME for some pets, but NAME ignored me and went elsewhere. Guess HE_SHE_L doesn’t respond to HIS_HER_L name yet...
+[end txt pet new]
+
+
+[txt pet low]
+I call for NAME to come over. HE_SHE_L lets me pet the top of HIS_HER_L head, and I finish with some scritches behind the ears!
+[group]
+3
+NAME got a bit dirty after playing with HIS_HER_L friends, so I brushed HIS_HER_L fur. NAME enjoyed the pets that came after, too!
+[end txt pet low]
+
+[txt pet low x]
+Despite me calling NAME for pets, HE_SHE_L wouldn’t come! I thought it was simple disobedience till I saw HIS_HER_L heat making HIM_HER_L confused.
+[end txt pet low x]
+
+
+[txt pet medium]
+NAME now understands a ‘fist bump’! I have NAME do one for me, and reward HIM_HER_L with some pets up and down HIS_HER_L body!
+[end txt pet medium]
+
+[txt pet medium x]
+NAME melts under my hands when I give HIM_HER_L a full body massage. HE_SHE gets a bit embarrassed when I brush HIS_HER_L genitals!
+[end txt pet medium x]
+
+
+[txt pet high]
+I ask NAME to roll over, and HE_SHE_L presents HIS_HER_L little feet to me! I give HIM_HER_L a deep foot massage, and NAME is beyond relaxed and happy!
+[end txt pet high]
+
+[txt pet high x]
+NAME found me and begged for some relief from HIS_HER_L heat! I helped out with some fondling, but all it did was make me horny too...
+Poor NAME had to stop HIS_HER_L game to take care of HIS_HER_L heat! I just had to massage it out. It was the least I could do!
+[male]
+NAME knows to come to me for his erections now! I gently tease his dick enough so he precums a bit. He can finish later...
+[female]
+NAME knows to come to me for her arousal now! I gently tease her pussy enough so she tingles a bit. She can finish later...
+[end txt pet high x]
+
+
+[txt pet max]
+I ask NAME to roll over, and HE_SHE_L presents HIS_HER_L little feet to me! I give HIM_HER_L a deep foot massage, and NAME is beyond relaxed and happy!
+After a lengthy training session, NAME performed well enough for a contest! I give NAME an extended petting session to show my appreciation...
+[end txt pet max]
+
+[txt pet max x]
+NAME found me and begged for some relief from HIS_HER_L heat! I helped out with some fondling, but all it did was make me horny too...
+Poor NAME had to stop HIS_HER_L game to take care of HIS_HER_L heat! I just had to massage it out. It was the least I could do!
+[male]
+NAME knows to come to me for his erections now! I gently tease his dick enough so he precums a bit. He can finish later...
+[female]
+NAME knows to come to me for her arousal now! I gently tease her pussy enough so she tingles a bit. She can finish later...
+[end txt pet max x]
+
+
+
+[txt showoff low]
+I spend a few minutes teaching NAME to turn around for me. Eventually it works, and NAME gives me a good view of HIS_HER_L backside!
+[end txt showoff low]
+
+[txt showoff low x]
+Despite being embarrassed, I ask NAME to turn around for me. I can tell HE_SHE_L was blushing when I got a good look and HIS_HER_L arousal!
+[end txt showoff low x]
+
+
+[txt showoff medium]
+NAME loves it when I praise HIM_HER_L, so I offer to do so if I get to see HIS_HER_L backside. NAME lets me see and blushes when I praise HIS_HER_L body!
+[end txt showoff medium]
+
+[txt showoff medium x]
+I demand for NAME to show me their heat! NAME obeys quickly this time. HIS_HER_L dripping crotch is really affecting me...
+I’ve got a few of NAME’s friends around, so I ask NAME to put on a quick show for them! NAME blushes hard, but can’t resist!
+[end txt showoff medium x]
+
+
+[txt showoff high]
+[male]
+Without hesitation, NAME shows me HIS_HER_L cute backside as soon as I ask! Good boy...
+[female]
+Without hesitation, NAME shows me HIS_HER_L cute backside as soon as I ask! Good girl...
+[end txt showoff high]
+
+[txt showoff high x]
+I ask all of NAME’s friends to get as close to NAME as they could while HE_SHE_L showed off! Ahh... we were such a horny mess... 
+[male]
+NAME seemed eager to show me his erection this time! This command is almost getting too easy for him...
+[female]
+NAME seemed eager to show me his erection this time! This command is almost getting too easy for HIM_HER_L...
+[end txt showoff high x]
+
+
+[txt showoff max]
+NAME can understand me so well, HE_SHE_L didn’t even wait for my command! HE_SHE simply showed me the goods, just how I wanted...
+[end txt showoff max]
+
+[txt showoff max x]
+[male]
+NAME begged to show me his little erection, but I couldn’t simply stare. I jerk myself off to his cock and he cleans me and himself with his tongue!
+[female]
+NAME begged to show me her little honeypot, but I couldn’t simply stare. I jerk myself off to her pussy, and she cleans me and herself with her mouth!
+[end txt showoff max x]
+
+
+[txt intimate high]
+[male]
+It’s time I gave NAME some more... spicy commands to learn. I tell him to sit as still as he can to get a reward!| I lay him down and massage his cock and balls with my hands. NAME looks strained trying so hard not to move or be overcome by pleasure!| Finally, I tell him he can cum, and he releases all over himself! He cleans himself up with a smile. Now that’s some good behavior!
+[female]
+It’s time I gave NAME some more... spicy commands to learn. I tell her to sit as still as she can to get a reward!| I lay her down and massage her lower lips with my hands. NAME looks strained trying so hard not to move or be overcome by pleasure!| Finally, I tell her she can cum, and she orgasms, her whole body trembling! She cleans herself up with a smile. Now that’s some good behavior!
+[end txt intimate high]
+
+
+[txt intimate max]
+[male]
+It’s time I gave NAME some more... spicy commands to learn. I tell him to sit as still as he can to get a reward!| I lay him down and massage his cock and balls with my hands. NAME looks strained trying so hard not to move or be overcome by pleasure!| Finally, I tell him he can cum, and he releases all over himself! He cleans himself up with a smile. Now that’s some good behavior!
+It’s time I fully trained this SPECIES... I grab a collar from my tent and slip it around NAME’s neck. I tell him to sit as I strip down and kneel...|I command NAME to blow me while I stroke his junk. I warn him not to finish first! At this, he focuses as he sucks my dick nice and clean...| Turns out he won, as I sprayed his face with cum first! I praise him as I finish stoking his dick to give him needed satisfaction…
+It’s time I fully trained this SPECIES... I grab a collar from my tent and slip it around NAME’s neck. I tell him to sit as I strip down and kneel...|I command NAME to blow me while I stroke his junk. I warn him not to finish first! At this, he focuses as he sucks my dick nice and clean...| NAME cums first! As punishment, I force my dick down his throat before I release! NAME might be gasping, but his smile tells me it was hardly a punishment...
+[female]
+It’s time I gave NAME some more... spicy commands to learn. I tell her to sit as still as she can to get a reward!| I lay her down and massage her lower lips with my hands. NAME looks strained trying so hard not to move or be overcome by pleasure!| Finally, I tell her she can cum, and she orgasms, her whole body trembling! She cleans herself up with a smile. Now that’s some good behavior!
+It’s time I fully trained this SPECIES... I grab a collar from my tent and slip it around NAME’s neck. I tell her to sit as I strip down and kneel...|I command NAME to blow me while I finger her pussy. I warn her not to finish first! At this, she focuses as she sucks my dick nice and clean...| Turns out she won, as I sprayed her face with cum first! I praise her as I finish fingering her to give her needed satisfaction…
+It’s time I fully trained this SPECIES... I grab a collar from my tent and slip it around NAME’s neck. I tell her to sit as I strip down and kneel...|I command NAME to blow me while I finger her pussy. I warn her not to finish first! At this, she focuses as she sucks my dick nice and clean...| NAME orgasms first! As punishment, I force my dick down her throat before I release! NAME might be gasping, but her smile tells me it was hardly a punishment...
+[end txt intimate max]
+
+
+[txt scene start high]
+Before I close the tent, NAME is already excited and hopping on my legs! I have to pick HIM_HER_L up and sit HIM_HER_L in front of my dick to get started...
+[male]
+NAME’s been such a good boy so far, it’s time I treated him with the best reward yet! I praise NAME and make him hard before guiding him to my dick...
+[female]
+NAME’s been such a good girl so far, it’s time I treated her with the best reward yet! I praise NAME and make her wet before guiding her to my dick...
+[end txt scene start high]
+
+[txt scene start max]
+Barely inside, NAME is already trying to paw down my pants! NAME sits on command as I pull out my dick and bring it to HIS_HER_L waiting mouth...
+[male]
+NAME was DESPERATE for some loving time, given how hard his dick was! I tease him a bit before promising to finish once he helps me...
+[female]
+NAME was DESPERATE for some loving time, given how wet her pussy was! I tease her a bit before promising to finish once she helps me...
+[end txt scene start max]
+
+[txt scene end a high]
+A-ahh...! Man... Mating a quadruped like NAME is nothing else, especially when it’s a first time! We’re both shaking like leaves...
+[male]
+G-gahh...! Wow... Something about NAME being my perfect pet made me explode in there! Either that or his cute little dick...
+[female]
+G-gahh...! Wow... Something about NAME being my perfect pet made me explode in there! Either that or her cute little pussy...
+[end txt scene end a high]
+
+[txt scene end a max]
+H-hah, sweet Arceus... NAME doesn’t miss a beat anymore. HE_SHE_L knows EXACTLY how to please a guy, just like I trained HIM_HER_L to...
+[male]
+Wh-whaugh... NAME is just incredible! Who knew that tiny body of his could be so hot and arousing! I’m more tired than he is...
+[female]
+Wh-whaugh... NAME is just incredible! Who knew that tiny body of his could be so hot and arousing! I’m more tired than he is...
+[end txt scene end a max]
+
+[txt scene end b high]
+NAME is exhausted, so I give HIM_HER_L plenty of pets and praise before we doze off... Well, good morning NAME!
+[male]
+NAME is so tired, he dozes off, my fluids still dripping from his hole, but he deserves his rest. NAME really is such a good boy...
+[female]
+NAME is so tired, she dozes off, my fluids still dripping from her hole, but she deserves her rest. NAME really is such a good girl...
+[end txt scene end b high]
+
+[txt scene end b max]
+NAME looks pleased as I pick HIM_HER_L back up and shove HIM_HER_L back on my dick for round 2. We’ll go all night long if we have to...
+[male]
+NAME needs a reward for such good work. I bring him to ejaculate before we start all over again, going all night long... 
+[female]
+NAME needs a reward for such good work. I bring her to orgasm before we start all over again, going all night long... 
+[end txt scene end b max]
+
+
+
+[nongendered]
+
+[[Sounds:]]
+
+[cry]
+eevee\snd_eevee_default.ogg
+[cry happy]
+eevee\snd_eevee_happy.ogg
+[cry x]
+eevee\snd_eevee_aroused.ogg
+[cry sad]
+eevee\snd_eevee_sad.ogg
