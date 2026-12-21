@@ -22,6 +22,36 @@ colbur
 [gender]
 mf
 
+[[Scene Modes:]]
+
+[mode]
+[name]
+Oral
+[prefix]
+oral
+[phases]
+5
+[end mode]
+
+[mode]
+[name]
+Sex
+[prefix]
+sex
+[phases]
+5
+[end mode]
+
+[mode]
+[name]
+Test
+[prefix]
+oral
+[phases]
+5
+[end mode]
+
+
 [[Sprites:]]
 
 [spr camp]
