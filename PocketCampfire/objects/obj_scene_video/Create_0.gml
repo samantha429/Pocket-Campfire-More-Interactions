@@ -73,6 +73,8 @@
 		for(var _i = 0; _i < array_length(char_data.scene_mode_defs); _i++)
 		{
 			var _def = char_data.scene_mode_defs[_i];
+			var _mode_has_gender = string_pos(gender_string, _def.genders) > 0;
+			if (!_mode_has_gender) {continue}; 
 			var _clips = array_create(_def.phases);
 			var _clip_base = char_data.folder_path + char_data.key + "_" + _def.prefix + "_";
 
@@ -92,8 +94,7 @@
 
 				_clips[_p] = file_exists(_clip) ? _clip : "INVALID";
 			}
-
-			scene_modes[_i] = SceneMode(_def.name, GetModeIcon(_def.name, char_data, _def), _clips);
+			array_push(scene_modes, SceneMode(_def.name, GetModeIcon(_def.name, char_data, _def), _clips))
 		}
 	}
 
